@@ -88,7 +88,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 17k; models 4k; open 2k; results 3k; deep/einstein-boltzmann-system 10k; deep/gauge-transformations-and-invariants 10k; deep/zeta-conservation 9k.
+Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 17k; models 4k; open 2k; results 3k; deep/einstein-boltzmann-system 11k; deep/gauge-transformations-and-invariants 10k; deep/zeta-conservation 9k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 
