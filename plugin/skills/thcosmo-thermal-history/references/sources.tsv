@@ -1,0 +1,43 @@
+key	id	version	first_author	year	title	role
+Pitrou2018	1801.08023	v3	Pitrou	2018	Precision big bang nucleosynthesis with improved Helium-4 predictions	review
+Husdal2016	1609.04979	v3	Husdal	2016	On Effective Degrees of Freedom in the Early Universe	review
+Saikawa2018	1803.01038	v2	Saikawa	2018	Primordial gravitational waves, precisely: The role of thermodynamics in the Standard Model	results
+Binder2017	1706.07433	v3	Binder	2017	Early kinetic decoupling of dark matter: when the standard way of calculating the thermal relic density fails	method
+Arcadi2026	2611.28230	v1	Arcadi	2026	Higgs-portal dark matter beyond kinetic equilibrium	results
+Cyburt2015	1505.01076	v1	Cyburt	2015	Big Bang Nucleosynthesis: 2015	review
+Pisanti2007	0705.0290	v2	Pisanti	2007	PArthENoPE: Public Algorithm Evaluating the Nucleosynthesis of Primordial Elements	code
+Consiglio2017	1712.04378	v1	Consiglio	2017	PArthENoPE reloaded	code
+Gariazzo2021	2103.05027	v1	Gariazzo	2021	PArthENoPE Revolutions	code
+Arbey2018	1806.11095	v2	Arbey	2018	AlterBBN v2: A public code for calculating Big-Bang nucleosynthesis constraints in alternative cosmologies	code
+Burns2023	2307.07061	v2	Burns	2023	PRyMordial: The First Three Minutes, Within and Beyond the Standard Model	code
+Giovanetti2024	2408.14538	v2	Giovanetti	2024	LINX: A Fast, Differentiable, and Extensible Big Bang Nucleosynthesis Package	code
+Pitrou2021	2104.11148	v1	Pitrou	2021	Resolving conclusions about the early Universe requires accurate nuclear measurements	critique
+Pisanti2021	2011.11537	v1	Pisanti	2021	Primordial Deuterium after LUNA: concordances and error budget	results
+Burns2026	2603.22414	v2	Burns	2026	Inside the Black Box of Big Bang Nucleosynthesis: A Comprehensive Sensitivity Atlas for the Precision Era	results
+Taioli2026	2601.12438	v3	Taioli	2026	Revisiting $^7$Be Weak and Radiative Transition Rates in Big Bang Nucleosynthesis: Implications for the Primordial Lithium Problem	results
+Voronchev2025	2511.15158	v1	Voronchev	2025	Non-thermal processes in standard big bang nucleosynthesis: III. Reactions with slow nuclei and the overall effect	results
+AliHaimoud2010	1011.3758	v2	Ali-Haïmoud	2010	HyRec: A fast and highly accurate primordial hydrogen and helium recombination code	code
+Lee2020	2007.14114	v2	Lee	2020	HYREC-2: a highly accurate sub-millisecond recombination code	code
+Chluba2010	1010.3631	v3	Chluba	2010	Towards a complete treatment of the cosmological recombination problem	method
+Seager1999	astro-ph/9909275	v2	Seager	1999	A New Calculation of the Recombination Epoch	foundation
+Seager1999b	astro-ph/9912182	v2	Seager	1999	How exactly did the Universe become neutral?	foundation
+Wong2007	0711.1357	v2	Wong	2007	How well do we understand cosmological recombination?	method
+Shaw2011	1102.3683	v1	Shaw	2011	Precise cosmological parameter estimation using CosmoRec	results
+Lynch2024	2404.05715	v3	Lynch	2024	Reconstructing the recombination history by combining early and late cosmological probes	results
+Krasnov2026	2610.21992	v1	Krasnov	2026	Modified hydrogen recombination rate due to non-Hubble redshift effects	model
+Adak2026	2611.17209	v1	Adak	2026	Shedding light on modified recombination scenarios with Rayleigh scattering of the CMB	forecast
+Galli2013	1211.3319	v1	Galli	2013	The Dawn of Chemistry	review
+Paul2025	2510.21633	v2	Paul	2025	Exploring the Co-SIMP dark matter model using the 21-cm signal from the dark ages	model
+Pober2025	2507.22993	v1	Pober	2025	The Impact of Foregrounds on Dark Ages Measurements with the Highly Redshifted 21 cm Line	forecast
+Weiner2026	2610.12552	v1	Weiner	2026	A Burst of Reionization in the Dark Ages	model
+Allahverdi2020	2006.16182	v2	Allahverdi	2020	The First Three Seconds: a Review of Possible Expansion Histories of the Early Universe	review
+Hasegawa2019	1908.10189	v2	Hasegawa	2019	MeV-scale reheating temperature and thermalization of oscillating neutrinos by radiative and hadronic decays of massive particles	constraint
+Bennett2020	2012.02726	v3	Bennett	2020	Towards a precision calculation of $N_{\rm eff}$ in the Standard Model II: Neutrino decoupling in the presence of flavour oscillations and finite-temperature QED	results
+Bianco2026	2605.26824	v1	Bianco	2026	Improved Big Bang Nucleosynthesis constraints on decaying massive relics	constraint
+Hart2017	1705.03925	v3	Hart	2017	New constraints on time-dependent variations of fundamental constants using Planck data	constraint
+Hart2019	1912.03986	v2	Hart	2019	Updated fundamental constant constraints from Planck 2018 data and possible relations to the Hubble tension	constraint
+Sekiguchi2020	2007.03381	v1	Sekiguchi	2020	Early recombination as a solution to the $H_0$ tension	model
+Lee2026	2606.06495	v1	Lee	2026	What it takes to solve the Hubble tension through Modifications of Cosmological Recombination II: in light of ACT DR6 and DESI DR2	critique
+Cooray2026	2611.38373	v1	Cooray	2026	Energy injection versus scaling symmetry as solutions to the Hubble tension after ACT DR6 and DESI DR2	results
+Padmanabhan2005	astro-ph/0503486	v1	Padmanabhan	2005	Detecting Dark Matter Annihilation with CMB Polarization : Signatures and Experimental Prospects	foundation
+Slatyer2015	1506.03811	v2	Slatyer	2015	Indirect Dark Matter Signatures in the Cosmic Dark Ages I. Generalizing the Bound on s-wave Dark Matter Annihilation from Planck	constraint
