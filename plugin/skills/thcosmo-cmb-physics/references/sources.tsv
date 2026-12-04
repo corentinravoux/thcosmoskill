@@ -1,0 +1,35 @@
+key	id	version	first_author	year	title	role
+HuDodelson2002	astro-ph/0110414	v1	Hu	2001	Cosmic Microwave Background Anisotropies	review
+HuWhite1997	astro-ph/9609079	v1	Hu	1996	The Damping Tail of CMB Anisotropies	method
+Zaldarriaga1997	astro-ph/9609170	v2	Zaldarriaga	1996	An All-Sky Analysis of Polarization in the Microwave Background	foundation
+Kamionkowski1997	astro-ph/9611125	v1	Kamionkowski	1996	Statistics of Cosmic Microwave Background Polarization	foundation
+Komatsu2022	2202.13919	v4	Komatsu	2022	New physics from the polarised light of the cosmic microwave background	review
+DAmico2026	2607.27318	v1	D'Amico	2026	Wading the String Bog: CMB Birefringence in the Swampland	critique
+Sirletti2026	2610.29764	v1	Sirletti	2026	Alleviating CMB-BAO tension with a large cosmic birefringence angle during reionization induced by energy injection to axion-like particles	model
+Namikawa2026	2610.39449	v1	Namikawa	2026	Cosmic birefringence tomography with radio galaxies I: Testing birefringence solutions to the CMB-BAO tension	constraint
+Rahimi2024	2412.04099	v1	Rahimi	2024	Polarization of the Cosmic Microwave Background	review
+Bianchini2025	2501.13913	v1	Bianchini	2025	The Cosmic Microwave Background -- Secondary Anisotropies	review
+Lewis2006	astro-ph/0601594	v4	Lewis	2006	Weak Gravitational Lensing of the CMB	review
+Elbers2025	2508.21069	v2	Elbers	2025	Rapid late-time reionization: constraints and cosmological implications	results
+Sailer2025	2504.16932	v2	Sailer	2025	Dispu$τ$able: the high cost of a low optical depth	critique
+MonteroCamacho2026	2607.26373	v2	Montero-Camacho	2026	No way ou$τ$: Epoch of Reionization Observations Do not Support Large Values of the Optical Depth to Reionization	results
+Cain2025	2505.15899	v1	Cain	2025	The CMB optical depth constrains the duration of reionization	results
+Chluba2025	2502.05188	v1	Chluba	2025	The Cosmic Microwave Background: Spectral Distortions	review
+ChlubaSunyaev2012	1109.6552	v1	Chluba	2011	The evolution of CMB spectral distortions in the early Universe	method
+Hu2026	2611.38173	v1	Hu	2026	Spectral-Distortion Anisotropies: Gauge-Covariant Formulation and Physical Interpretation	results
+Chluba2026a	2602.14963	v2	Chluba	2026	Improved frequency hierarchy treatment for anisotropic spectral distortions	method
+Chluba2026b	2608.09457	v1	Chluba	2026	CMB Spectral Distortion Anisotropies from Acoustic Damping with primordial non-Gaussianity	results
+Baker2026	2604.24838	v2	Baker	2026	spectroxide: A code package for computing cosmic microwave background spectral distortions	code
+Li2025	2510.04684	v1	Li	2025	Neutrinogenic CMB spectral distortions	model
+Gorce2026	2608.30766	v1	Gorce	2026	A consistent, physical, and analytical model for CMB observables of reionisation I. Derivation, constraining power, and detectability of the auto-spectra	model
+Raikman2026	2609.15750	v1	Raikman	2026	Toward Precision Kinetic Sunyaev-Zel'dovich Cosmology---1. The Matter - Momentum Bispectrum at One-Loop Order	method
+Lonappan2026	2606.19337	v1	Lonappan	2026	Constraints on Cosmic Strings from the Curl-Mode CMB Lensing Power Spectrum measured by ACT DR6	constraint
+Zhou2026	2611.32120	v1	Zhou	2026	Robust Measurements of the Cosmic Microwave Background Lensing Power Spectrum in the Presence of Anisotropic Cosmic Birefringence	systematics
+Seljak1996	astro-ph/9603033	v1	Seljak	1996	A Line of Sight Approach to Cosmic Microwave Background Anisotropies	foundation
+Nishizawa2014	1404.5102	v1	Nishizawa	2014	Integrated Sachs Wolfe Effect and Rees Sciama Effect	review
+Itoh1998	astro-ph/9712289	v2	Itoh	1997	Relativistic Corrections to the Sunyaev-Zel'dovich Effect for Clusters of Galaxies	foundation
+Kwok2026	2610.39977	v1	Kwok	2026	Mapping cluster angular momentum with the rotational kinetic Sunyaev-Zel'dovich effect	model
+Yang2026	2603.14494	v2	Yang	2026	A possible detection of gas rotation in galaxy groups via the kinetic Sunyaev-Zeldovich effect	constraint
+Kamionkowski2016	1510.06042	v1	Kamionkowski	2015	The Quest for B Modes from Inflationary Gravitational Waves	review
+Cuozzo2026	2602.15688	v2	Cuozzo	2026	Detecting the neutrino mass via the cross-correlation between matter tracers and the ISWRS effect?	forecast
+Kumar2026	2611.40423	v1	Kumar	2026	Constraining Attohertz Gravitational Waves with the Integrated Sachs-Wolfe Effect	model
