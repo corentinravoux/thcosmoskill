@@ -33,7 +33,7 @@ Snapshot: 2026-12-03
 ## Perturbative expansion of the lensing remapping
 <!-- key: perturbative-expansion-of-the-lensing-remapping -->
 
-- The remapping of Eq. 3 is "not an exact remapping" but "sufficiently accurate for most applications" (Bianchini & Maniyar, arXiv:2501.13913) [src: Sect. 2.1, footnote 2]. The Taylor expansion "is not accurate on all scales, especially for lensing at scales comparable to the deflection angles" [src: Sect. 2.1, footnote 4]. Lewis & Challinor: "we cannot expect a second-order truncation to be very accurate on all scales" (arXiv:astro-ph/0601594) [src: Sect. 5.3.1, text after Eq. 5.25]; their Sects. 4.2 and 5.3.2 treat lensed correlation functions instead.
+- The remapping of Eq. 3 is "not an exact remapping" but "sufficiently accurate for most applications", a claim Bianchini & Maniyar credit to Lewis et al. 2017 (arXiv:2501.13913) [src: Sect. 2.1, footnote 2]. The Taylor expansion "is not accurate on all scales, especially for lensing at scales comparable to the deflection angles" [src: Sect. 2.1, footnote 4]. Lewis & Challinor: "we cannot expect a second-order truncation to be very accurate on all scales" (arXiv:astro-ph/0601594) [src: Sect. 5.3.1, text after Eq. 5.25]; their Sects. 4.2 and 5.3.2 treat lensed correlation functions instead.
 - Their Eqs. 5.31–5.32 hold "to lowest order in $C_{l}^{\psi}$", on the flat sky, with the unlensed B set to zero (arXiv:astro-ph/0601594) [src: Sect. 5.3.1].
 
 ## Flat-sky limit
@@ -93,7 +93,7 @@ Snapshot: 2026-12-03
 - **Chemical-potential sign.** Chluba's μ has a sign "different from the normal convention used in thermodynamics" and is dimensionless (arXiv:2502.05188) [src: Sect. 4.2, footnote 12].
 - **Which y.** Bianchini & Maniyar's cluster y integrates $k_{B}T_{e}/m_{e}c^{2}$ (arXiv:2501.13913) [src: Sect. 3.1.1, Eq. 16]; Chluba's integrates $k(T_{\rm e}-T_{z})/m_{\rm e}c^{2}$ (arXiv:2502.05188) [src: Sect. 4.1, Eq. 17]. No paper read states a relation between the two; quote each with its definition.
 - **Which y in the relativistic SZ literature.** In Itoh, Kohyama & Nozawa the symbol y is the Thomson optical depth, $y\equiv\sigma_{T}\int d\ell N_{e}\,,$ (arXiv:astro-ph/9712289) [src: Sect. 2, Eq. 2.31]; their Eq. 2.25 multiplies the bracket by $y\,\theta_{e}$ (arXiv:astro-ph/9712289) [src: Sect. 2, Eq. 2.25].
-- **Which spectral function.** The bracket $f(x)$ multiplies $\Delta T/T$ and $g(x)$ multiplies $yI_0$ in Bianchini & Maniyar (arXiv:2501.13913) [src: Sect. 3.1.1, Eqs. 15–19], while Chluba's $Y(x)$ multiplies y in the occupation number (arXiv:2502.05188) [src: Sect. 4.1, Eqs. 15–16]. `[der]` Read each definition before substituting one for another.
+- **Which spectral function.** In Bianchini & Maniyar $f(x)\,y$ gives $\Delta T/T$ and $g(x)$ multiplies $yI_0$ (arXiv:2501.13913) [src: Sect. 3.1.1, Eqs. 15–19], while in Chluba's occupation number $Y(x)$ multiplies $\Delta\tau(\theta_{\rm e}-\theta_z)$ (arXiv:2502.05188) [src: Sect. 4.1, Eqs. 15–16], y entering through Eq. 17 [src: Sect. 4.1, Eq. 17]. `[der]` Read each definition before substituting one for another.
 
 ## What a referee checks in a theory paper of the domain
 <!-- key: what-a-referee-checks-in-a-theory-paper-of-the -->

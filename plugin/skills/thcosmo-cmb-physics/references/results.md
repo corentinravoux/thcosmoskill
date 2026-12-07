@@ -45,7 +45,7 @@ Snapshot: 2026-12-03
 | 2006 | Review of CMB lensing: lensed spectra, correlation-function method, reconstruction, delensing | Lewis & Challinor (arXiv:astro-ph/0601594) | reference; post-Born corrections to the convergence spectrum, "approximately 0.2%", credited by arXiv:2501.13913 to Krause & Hirata 2010 and Pratten & Lewis 2016 [src: Sect. 2.1, text after Eq. 6] |
 | 2011 | CosmoTherm; negative μ from adiabatic cooling | Chluba & Sunyaev (arXiv:1109.6552) [src: abstract] | standard; its "effective low-frequency photon-production source" corrected in 2026, a correction "small in amplitude" (arXiv:2611.38173) [src: abstract] |
 | 2012–2015 | Rigorous treatment of distortions from acoustic dissipation | Chluba (arXiv:2502.05188) [src: Sect. 6.2, first paragraph], credited to Chluba et al. 2012b, Khatri et al. 2012b, Pajer & Zaldarriaga 2013 and Inogamov & Sunyaev 2015 | the process "was only recently described rigorously" [src: Sect. 6.2, first paragraph] |
-| 2022 (review) | Hint of isotropic birefringence in Planck | Komatsu (arXiv:2202.13919) [src: section "Results from the Planck polarisation data"] | "not yet sufficient to claim a convincing detection" |
+| 2022 (review) | Hint of isotropic birefringence in Planck | reported by Minami & Komatsu 2020, then Diego-Palazuelos et al. and Eskilt, as credited by Komatsu (arXiv:2202.13919), Refs. 31–33 [src: section "Results from the Planck polarisation data"] | "not yet sufficient to claim a convincing detection" |
 | 2026 | Gauge-covariant frequency hierarchy for distortion anisotropies | Hu, Chluba & Zegeye (arXiv:2611.38173) [src: abstract] | new |
 
 
