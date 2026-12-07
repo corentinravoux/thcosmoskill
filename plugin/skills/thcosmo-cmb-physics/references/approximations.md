@@ -74,7 +74,7 @@ Snapshot: 2026-12-03
 - **Potential from density:** "for a flat universe in matter or dark energy domination", $\mathcal{P}_{\Psi}(k;\eta)=\frac{9\Omega_{m}^{2}(\eta)H^{4}(\eta)}{4}\frac{\mathcal{P}_{\bar{\delta}}(k;\eta)}{k^{4}}=\frac{9\Omega_{m}^{2}(\eta)H^{4}(\eta)}{8\pi^{2}}\frac{P(k;\eta)}{k},$ (arXiv:astro-ph/0601594) [src: Sect. 3.2, Eq. 3.15].
 - `[der]` Radiation is therefore neglected in that relation.
 
-- For the ISW spectrum, Nishizawa: "The Limber's approximation is used in the literature but it is accurate only up to ∼10% on scales larger than l<10", crediting Francis & Peacock 2010b with "e.g.", and says the Hankel (Fourier–Bessel) transform "can be helpful instead of the direct integration" of the oscillatory Bessel kernel (arXiv:1404.5102) [src: Sect. 2.3, inline, text after Eq. 20].
+- For the ISW spectrum, Nishizawa: "The Limber's approximation is used in the literature but it is accurate only up to ∼10% on scales larger than l<10", crediting Francis & Peacock 2010b with "e.g.", and says the Hankel (Fourier–Bessel) transform "can be helpful instead of the direct integration", citing his Refs. 51 and 97, (arXiv:1404.5102) [src: Sect. 2.3, inline, text after Eq. 20].
 
 ## Convention traps
 <!-- key: convention-traps -->
