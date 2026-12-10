@@ -1,0 +1,65 @@
+key	id	version	first_author	year	title	role
+Asgari2023	2303.08752	v2	Asgari	2023	The halo model for cosmology: A pedagogical review	review
+AnguloHahn2022	2112.05165	v1	Angulo	2021	Large-scale dark matter simulations	review
+Sheth2001	astro-ph/9907024	v1	Sheth	1999	Ellipsoidal collapse and an improved model for the number and spatial distribution of dark matter haloes	foundation
+ShethTormen1999	astro-ph/9901122	v2	Sheth	1999	Large scale bias and the peak background split	foundation
+MoWhite1996	astro-ph/9512127	v1	Mo	1995	An analytic model for the spatial clustering of dark matter haloes	foundation
+Maggiore2010	0903.1249	v3	Maggiore	2009	The Halo Mass Function from Excursion Set Theory. I. Gaussian fluctuations with non-markovian dependence on the smoothing scale	method
+Zentner2007	astro-ph/0611454	v1	Zentner	2006	The Excursion Set Theory of Halo Mass Functions, Halo Clustering, and Halo Growth	review
+Navarro1997	astro-ph/9611107	v4	Navarro	1996	A Universal Density Profile from Hierarchical Clustering	foundation
+Seljak2000	astro-ph/0001493	v1	Seljak	2000	Analytic model for galaxy and dark matter clustering	foundation
+MaFry2000	astro-ph/0003343	v2	Ma	2000	Deriving the Nonlinear Cosmological Power Spectrum and Bispectrum from Analytic Dark Matter Halo Profiles and Mass Functions	foundation
+PeacockSmith2000	astro-ph/0005010	v2	Peacock	2000	Halo occupation numbers and galaxy bias	foundation
+CooraySheth2002	astro-ph/0206508	v1	Cooray	2002	Halo Models of Large Scale Structure	review
+Power2003	astro-ph/0201544	v2	Power	2002	The Inner Structure of LambdaCDM Halos I: A Numerical Convergence Study	foundation
+WangWhite2007	astro-ph/0702575	v2	Wang	2007	Discreteness effects in simulations of Hot/Warm dark matter	critique
+Hui2021	2101.11735	v1	Hui	2021	Wave Dark Matter	review
+Schive2014b	1407.7762	v2	Schive	2014	Understanding the Core-Halo Relation of Quantum Wave Dark Matter, $ψ$DM, from 3D Simulations	foundation
+Schive2014a	1406.6586	v1	Schive	2014	Cosmic Structure as the Quantum Interference of a Coherent Dark Wave	foundation
+Chan2022	2110.11882	v2	Chan	2021	The Diversity of Core Halo Structure in the Fuzzy Dark Matter Model	critique
+TaruyaSaga2022	2208.06562	v3	Taruya	2022	Analytical approach to core-halo structure of fuzzy dark matter	method
+Wardana2026	2603.07175	v3	Wardana	2026	Fuzzy Dark Matter and the Impact of Core--Halo Diversity on Its Particle Mass Constraints	constraint
+LopezSanchez2025	2512.07020	v2	López-Sánchez	2025	Core-halo scaling relations in self-interacting scalar field dark matter	model
+May2025	2509.02781	v1	May	2025	Updated bounds on ultra-light dark matter from the tiniest galaxies	constraint
+Hu2000	astro-ph/0003365	v2	Hu	2000	Cold and Fuzzy Dark Matter	foundation
+Hui2017	1610.08297	v2	Hui	2016	Ultralight scalars as cosmological dark matter	review
+Mead2021	2009.01858	v2	Mead	2020	HMcode-2020: Improved modelling of non-linear cosmological power spectra with baryonic feedback	model
+Mead2015	1505.07833	v3	Mead	2015	An accurate halo model for fitting non-linear cosmological power spectra and baryonic feedback models	model
+SchneiderTeyssier2015	1510.06034	v2	Schneider	2015	A new method to quantify the effects of baryons on the matter power spectrum	model
+vanDaalen2020	1906.00968	v2	van Daalen	2019	Exploring the effects of galaxy formation on matter clustering through a library of simulation power spectra	results
+vanDaalen2011	1104.1174	v2	van Daalen	2011	The effects of galaxy formation on the matter power spectrum: A challenge for precision cosmology	foundation
+Salcido2023	2305.09710	v1	Salcido	2023	SP(k) -- A hydrodynamical simulation-based model for the impact of baryon physics on the non-linear matter power spectrum	model
+Chisari2019	1905.06082	v2	Chisari	2019	Modelling baryonic feedback for survey cosmology	review
+Bigwood2024	2404.06098	v1	Bigwood	2024	Weak lensing combined with the kinetic Sunyaev Zel'dovich effect: A study of baryonic feedback	constraint
+Siegel2025	2512.02954	v1	Siegel	2025	The suppression of the matter power spectrum: strong feedback from X-ray gas mass fractions, kSZ effect profiles, and galaxy-galaxy lensing	constraint
+Kovac2025	2507.07991	v2	Kovač	2025	Baryonification II: Constraining feedback with X-ray and kinematic Sunyaev-Zel'dovich observations	constraint
+Miller2025	2511.10634	v3	Miller	2025	Baryonic Feedback across Halo Mass: Impact on the Matter Power Spectrum	results
+Kammerer2025	2506.08783	v1	Kammerer	2025	syren-baryon: Analytic emulators for the impact of baryons on the matter power spectrum	model
+Smith2003	astro-ph/0207664	v2	Smith	2002	Stable clustering, the halo model and nonlinear cosmological power spectra	foundation
+Takahashi2012	1208.2701	v2	Takahashi	2012	Revising the Halofit Model for the Nonlinear Matter Power Spectrum	model
+Tinker2008	0803.2706	v1	Tinker	2008	Toward a halo mass function for precision cosmology: the limits of universality	results
+MeadVerde2021	2011.08858	v2	Mead	2020	Including beyond-linear halo bias in halo models	method
+PellejeroIbanez2026	2607.09571	v1	Pellejero Ibáñez	2026	CHEFT: A Hybrid Effective Field Theory halo model	model
+Despali2016	1507.05627	v2	Despali	2015	The universality of the virial halo mass function and models for non-universality of other halo definitions	results
+Fiorilli2025	2511.16730	v1	Fiorilli	2025	Evolution mapping III: A new recipe for the halo mass function	model
+DiemerKravtsov2014	1401.1216	v2	Diemer	2014	Dependence of the outer density profiles of halos on their mass accretion rate	results
+DiemerJoyce2019	1809.07326	v2	Diemer	2018	An accurate physical model for halo concentrations	model
+Ludlow2016	1601.02624	v2	Ludlow	2016	The Mass-Concentration-Redshift Relation of Cold and Warm Dark Matter Halos	results
+BanikBhattacharjee2025	2506.02104	v4	Banik	2025	Collisionless relaxation to equilibrium distributions in cold dark matter halos: origin of the Navarro-Frenk-White profile	method
+Mead2017	1606.05345	v2	Mead	2016	Spherical collapse, formation hysteresis and the deeply non-linear cosmological power spectrum	method
+Manera2010	0906.1314	v2	Manera	2009	Large scale bias and the inaccuracy of the peak-background split	critique
+Gao2005	astro-ph/0506510	v2	Gao	2005	The age dependence of halo clustering	critique
+Navarro1996	astro-ph/9508025	v1	Navarro	1995	The Structure of Cold Dark Matter Halos	foundation
+MostoghiuPaun2025	2507.16930	v2	Mostoghiu Paun	2025	Tidal adaptive softening and artificial fragmentation in cosmological simulations	results
+Saga2025	2509.18971	v1	Saga	2025	Post-collapse Lagrangian perturbation theory in three dimensions	method
+Heisler2025	2512.07396	v2	Heisler	2025	Phase-space perturbation theory for cosmic large-scale structure	method
+Cerardi2025	2512.11795	v1	Cerardi	2025	Solving the Cosmological Vlasov-Poisson Equations with Physics-Informed Kolmogorov-Arnold Networks	method
+DelPopolo2026	2611.16026	v1	Del Popolo	2026	Shear, vorticity, and $f(R)$ theories	model
+Teuscher2026	2607.16152	v1	Teuscher	2026	Large deviations for halos and voids: beyond perturbative non-gaussianities	method
+BryanNorman1998	astro-ph/9710107	v1	Bryan	1997	Statistical Properties of X-ray Clusters: Analytic and Numerical Comparisons	foundation
+AmonEfstathiou2022	2206.11794	v1	Amon	2022	A non-linear solution to the $S_8$ tension?	critique
+Ludlow2019	1908.05019	v3	Ludlow	2019	Numerical convergence of hydrodynamical simulations of galaxy formation: the abundance and internal structure of galaxies and their cold dark matter haloes	method
+Han2026	2603.02852	v2	Han	2026	The many boundaries of the stratified dark matter halo	review
+BriedenTipp2026	2607.21334	v2	Brieden	2026	Web-Halo Model Peak-Background Split (WHM-PBS): halo bias as a distribution, not a number	model
+Noorikuhani2026	2611.24632	v1	Noorikuhani	2026	Stratonovich approximation for halo bias: An efficient framework within excursion set theory	method
+Abel2012	1111.3944	v3	Abel	2011	Tracing the Dark Matter Sheet in Phase Space	method
