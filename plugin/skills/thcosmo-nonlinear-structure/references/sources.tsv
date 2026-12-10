@@ -63,3 +63,21 @@ Han2026	2603.02852	v2	Han	2026	The many boundaries of the stratified dark matter
 BriedenTipp2026	2607.21334	v2	Brieden	2026	Web-Halo Model Peak-Background Split (WHM-PBS): halo bias as a distribution, not a number	model
 Noorikuhani2026	2611.24632	v1	Noorikuhani	2026	Stratonovich approximation for halo bias: An efficient framework within excursion set theory	method
 Abel2012	1111.3944	v3	Abel	2011	Tracing the Dark Matter Sheet in Phase Space	method
+ShethTormen2002	astro-ph/0105113	v1	Sheth	2001	An excursion set model of hierarchical clustering: Ellipsoidal collapse and the moving barrier	method
+MussoSheth2012	1201.3876	v1	Musso	2012	One step beyond: The excursion set approach with correlated steps	critique
+Musso2012	1205.3401	v2	Musso	2012	Scale dependent halo bias in the excursion set approach	method
+ParanjapeSheth2012	1206.3506	v2	Paranjape	2012	Peaks theory and the excursion set approach	model
+Paranjape2013	1210.1483	v2	Paranjape	2012	Excursion set peaks: a self-consistent model of dark halo abundances and clustering	model
+Maggiore2010b	0903.1250	v3	Maggiore	2009	The Halo Mass Function from Excursion Set Theory. II. The Diffusing Barrier	method
+Tinker2010	1001.3162	v2	Tinker	2010	The Large Scale Bias of Dark Matter Halos: Numerical Calibration and Model Tests	critique
+Lazeyras2016	1511.01096	v3	Lazeyras	2015	Precision measurement of the local bias of dark matter halos	critique
+Dalal2008	0803.3453	v1	Dalal	2008	Halo Assembly Bias in Hierarchical Structure Formation	critique
+PowerBalu2026	2611.01580	v1	Power	2026	foraois: Fast, Flexible Extended Press-Schechter Merger Trees with a General First-Crossing Solver	code
+MoJingWhite1997	astro-ph/9603039	v1	Mo	1996	High-Order Correlations of Peaks and Halos: a Step toward Understanding Galaxy Biasing	foundation
+Schmidt2016	1511.02231	v3	Schmidt	2015	Towards a self-consistent halo model for the nonlinear large-scale structure	critique
+ChenAfshordi2020	1912.04872	v5	Chen	2019	Amending the halo model to satisfy cosmological conservation laws	model
+Baldauf2013	1305.2917	v1	Baldauf	2013	Halo Stochasticity from Exclusion and non-linear Clustering	critique
+Philcox2020	2004.09515	v3	Philcox	2020	The Effective Halo Model: Creating a Physical and Accurate Model of the Matter Power Spectrum and Cluster Counts	model
+MohammedSeljak2014	1407.0060	v2	Mohammed	2014	Analytic model for the matter power spectrum, its covariance matrix, and baryonic effects	model
+Smith2007	astro-ph/0609547	v3	Smith	2006	The Scale Dependence of Halo and Galaxy Bias: Effects in Real Space	method
+Brieden2025	2508.10902	v2	Brieden	2025	Web-Halo Model (WHM): Accurate non-linear matter power spectrum predictions without free parameters	model

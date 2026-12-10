@@ -21,6 +21,8 @@ an equation or a number enters a manuscript.
 | Validity of spherical and ellipsoidal collapse, Markovian walks, peak-background split, linear halo bias, all-mass-in-haloes, N-body discretisation, Newtonian gravity, Madelung fluid, core–halo power law, baryonic corrections; convention traps; referee checklist | `references/approximations.md` |
 | Strength of baryonic feedback and $S_8$; mass-function universality; transition region of the halo model; whether N-body converges to Vlasov–Poisson; origin of NFW; FDM core–halo relation and mass bounds; stale claims | `references/open-questions.md` |
 | Bibliography with versions read; subtopics and where they come from | `references/sources.tsv`, `references/subtopics.tsv` |
+| How the excursion-set first-crossing distribution is derived, how moving barriers, correlated steps and excursion-set peaks change it; how peak-background-split bias follows from a mass function and how accurate it is | `deep/excursion-sets-and-peak-background-split.md` |
+| How the halo model is built and normalised with a finite mass range; the large-scale one-halo term, compensated profiles, exclusion, beyond-linear bias; what HMcode and its successors do to the transition region | `deep/halo-model-construction-and-consistency.md` |
 
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->
@@ -80,10 +82,10 @@ Answer at the lowest level that answers the question, then stop.
 |---|---|---|
 | L1 | this file only | the headline equations and values, the state of the domain, the checks a referee makes, the errors that recur |
 | L2 | one file of `references/` | what this file does not hold: the formalism and its conventions, the model landscape, other results and their history, the validity of each approximation, open questions |
-| L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
+| L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 6k; approximations 6k; formalism 15k; models 9k; open 4k; results 6k.
+Sizes, in thousands of tokens: L1 6k; approximations 6k; formalism 15k; models 9k; open 4k; results 6k; deep/excursion-sets-and-peak-background-split 12k; deep/halo-model-construction-and-consistency 11k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 
