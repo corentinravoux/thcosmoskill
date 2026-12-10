@@ -1,0 +1,134 @@
+---
+name: thcosmo-relativistic-cosmology
+description: Use when deriving, checking or reviewing relativistic cosmology — relativistic number counts, Doppler, gravitational-redshift and lensing-magnification terms, magnification and evolution bias, odd multipoles and the relativistic dipole, wide-angle and plane-parallel effects, light-cone projection effects in the bispectrum, Born and post-Born lensing, reduced shear, distance averages, backreaction, Buchert equations, timescape, LTB voids, Szekeres, numerical relativity, gevolution, N-body gauge.
+---
+
+# Relativistic cosmology — expert reference
+
+Snapshot 2026-12-10. Every equation and number names its paper and
+the place it was read; no equation or number is derived by an agent.
+Conventions: no common convention; Challinor & Lewis use $(+,-,-,-)$ with $\psi$ in $g_{00}$ and the line of sight ${\hat{\mathbf{n}}}$ (arXiv:1105.5292, Sect. III, Eq. 6), Bonvin & Durrer use $(-,+,+,+)$, conformal time and a direction ${\mathbf{n}}$ along which the photon propagates, the source being "seen under the direction $-{\mathbf{n}}$" (arXiv:1105.5280, Sect. II.1, Eq. 4 and text after), gevolution uses $(-,+,+,+)$ in Poisson gauge with $\Psi$ in $g_{00}$ (arXiv:1604.06065, Sect. 2, Eq. 1); see `references/formalism.md`, Conventions. Re-read the cited paper before
+an equation or a number enters a manuscript.
+
+## File map
+<!-- key: file-map -->
+
+| Question | Load |
+|---|---|
+| Conventions; linear relativistic number counts (Bonvin–Durrer, Challinor–Lewis), magnification and luminosity-function terms, odd multipoles; second-order counts and the bispectrum; wide-angle expansion; Born lensing, amplification matrix, reduced shear, post-Born corrections, Doppler magnification, distance averages; Buchert equations; LTB and Szekeres metrics; ADM split for numerical relativity; relativistic N-body metric, N-body gauge | `references/formalism.md` |
+| Cards: timescape, Buchert scaling cosmologies, LTB giant voids, ΛLTB local voids, Szekeres and Swiss cheese; relativistic simulation schemes (gevolution, GRAMSES, full NR with dust, Newtonian N-body in N-body gauge) | `references/models.md` |
+| Size of relativistic, wide-angle and bispectrum projection effects; post-Born and Born-versus-ray-tracing results; mean magnification and distance biases; Green–Wald theorem and Newtonian backreaction; kSZ exclusion of void models; numerical-relativity and code-comparison findings; history of key results | `references/results.md` |
+| Validity of the plane-parallel limit, the Newtonian limit of N-body, the Born approximation, weak-field schemes, averaging; gauge and convention traps; referee checklist | `references/approximations.md` |
+| Backreaction debate; local voids and $H_0$; relativistic effects versus $f_{\rm NL}$; accuracy of Newtonian simulations; stale claims | `references/open-questions.md` |
+| Bibliography with versions read; subtopics and where they come from | `references/sources.tsv`, `references/subtopics.tsv` |
+
+## What an expert holds in mind
+<!-- key: what-an-expert-holds-in-mind -->
+
+- Linear number counts in Bonvin & Durrer's form: $\Delta({\mathbf{n}},z)=D_{g}+\Phi+\Psi+\frac{1}{{\cal H}}\left[\dot{\Phi}+\partial_{r}({\mathbf{V}}\cdot{\mathbf{n}})\right]+\left(\frac{\dot{{\cal H}}}{{\cal H}^{2}}+\frac{2}{r_{S}{\cal H}}\right)\left(\Psi+{\mathbf{V}}\cdot{\mathbf{n}}+\int_{0}^{r_{S}}d\lambda(\dot{\Phi}+\dot{\Psi})\right)+\frac{1}{r_{S}}\int_{0}^{r_{S}}d\lambda\left[2-\frac{r_{S}-r}{r}\Delta_{\Omega}\right](\Phi+\Psi).$ (arXiv:1105.5280) [src: Sect. II.2, Eq. 31]; the redshift-space distortion "is the largest single correction on intermediate scales" and the lensing term "is especially relevant on large scales" [src: text after Eq. 31].
+- For a magnitude-limited sample on small scales: $\Delta_{N}({\hat{\mathbf{n}}},z,m<m_{*})\approx\delta_{N}-\frac{1}{\mathcal{H}}{\hat{\mathbf{n}}}\cdot\frac{\partial{\mathbf{v}}}{\partial\chi}-\left(\kappa+\frac{{\hat{\mathbf{n}}}\cdotp[{\mathbf{v}}-{\mathbf{v}}_{oA}]}{\mathcal{H}\chi}\right)(2-5s).$ (arXiv:1105.5292) [src: Sect. V, Eq. 39]; the velocity terms "may be non-negligible" "if the sources are close" [src: text after Eq. 39].
+- "Differences between the general-relativistic and Newtonian predictions are in most cases below cosmic variance (depending on exactly what is compared), though potentially a source of bias in cross-correlation studies" (arXiv:1105.5292) [src: Sect. I, third paragraph]; in a **forecast**, neglecting GR effects "can bias $f_{\rm NL}$ constraints at the $1$-$3σ$ level for Euclid and SPHEREx" (arXiv:2607.06697) [src: abstract].
+- Odd multipoles of cross-correlations arise from terms "suppressed by the ratio H/k"; the gravitational-redshift term "is exactly canceled by some of the others, assuming geodesic motion" (arXiv:1309.1321) [src: abstract]; DESI DR1 gives "$A=1.01\pm0.24$ (statistical) $\pm0.07$ (systematic)" for the dipole amplitude relative to linear theory (arXiv:2612.09545) [src: abstract].
+- Wide-angle corrections "start at $\mathcal{O}(x^{2})$", $x$ the ratio of pair separation to line-of-sight distance, "$x\simeq 0.045$" for a BAO-scale pair at $z=1$, with a bisector line of sight (arXiv:1709.09730) [src: Sect. 2.1, inline, text after Eq. 14]; "a specific choice of the line-of-sight that breaks the symmetry between the galaxy pair" produces odd multipoles (arXiv:1810.05051) [src: abstract].
+- In the bispectrum, local light-cone corrections can make it "differ from the Newtonian prediction by $\gtrsim 10\%$" for squeezed shapes at $z\sim1$ with short modes $k\lesssim (50\,{\rm Mpc})^{-1}$, and "could be mistaken for primordial non-Gaussianity" (arXiv:1610.03351) [src: abstract, inline].
+- Born approximation: integrate "the potential gradient along the unperturbed ray" (arXiv:1411.0115) [src: Sect. 3.3]; Born-versus-ray-tracing deviations "are consistent with the smallest non-trivial $O(Φ^3)$ post-Born corrections", the power-spectrum bias "is negligible even for an LSST-like survey, once galaxy shape noise is considered", but skewness and kurtosis are biased "up to 2.5$σ$" (arXiv:1612.00852) [src: abstract].
+- Mean magnification: the area of a constant-redshift surface changes by "roughly a part-in-a-million", but for non-linear functions such as $\langle D\rangle$ "The fractional bias in such quantities is generally of order $\langle κ^2 \rangle$" (arXiv:1503.08506) [src: abstract].
+- Buchert equations, which the review credits to its Ref. [49]: $3\frac{\ddot{a}_{\cal D}}{a_{\cal D}}=-4\pi G_{\mathrm{N}}\langle{\rho}\rangle_{\cal D}+\mathcal{Q}_{\cal D}$ with $\mathcal{Q}_{\cal D}\equiv\frac{2}{3}\left(\langle{\Theta^{2}}\rangle_{\cal D}-\langle{\Theta}\rangle_{\cal D}^{2}\right)-2\langle{\sigma^{2}}\rangle_{\cal D}\ ,$ (arXiv:1112.5335) [src: Sect. 2.2, Eqs. 7 and 10]; on a periodic Newtonian box $\mathcal{Q}_{\cal D}$ "is strictly zero on the periodicity scale" [src: Sect. 2.5].
+- Green & Wald prove, "within our framework" and under the weak energy condition, that small-scale inhomogeneities "cannot mimic the effects of dark energy" (arXiv:1011.4920) [src: abstract]; Buchert et al. argue the theorem "fails to be a mathematically general statement" (arXiv:1505.07800) [src: abstract].
+- Full numerical relativity from CMB-sampled initial data finds global backreaction "of order $10^{-8}$" of the matter density, "unlikely to explain accelerating expansion under our assumptions", results the authors call "preliminary" (arXiv:1807.01711) [src: abstract]; GR and Newtonian calculations "show excellent agreement, even well into the nonlinear regime" (arXiv:1711.06681) [src: abstract].
+- LTB metric for dust with Λ: ${\rm d}s^{2}={\rm d}t^{2}-\frac{R,_{r}^{2}}{1+2E}{\rm d}r^{2}-R^{2}(t,r)\left({\rm d}\vartheta^{2}+\sin^{2}\vartheta{\rm d}\varphi^{2}\right).$ (arXiv:1102.1449) [src: Sect. 2, Eq. 15]; void models large enough to explain dark energy give a kSZ signal "much larger than the ACT/SPT upper limit" (arXiv:1009.3967) [src: abstract].
+- Newtonian N-body read in the $N$-body gauge "includes all first-order relativistic contributions (in the absence of radiation)" (arXiv:1505.04756) [src: abstract]; gevolution solves a weak-field expansion for "all six metric degrees of freedom in Poisson gauge" (arXiv:1604.06065) [src: abstract].
+
+## Checks a referee makes
+<!-- key: checks-a-referee-makes -->
+
+- Number-count expression named, with gauge, signature, sign of the direction vector, bias, evolution and magnification bias, observer terms.
+- Line-of-sight definition and wide-angle terms for ultra-large scales; window function treated with them.
+- Relativistic projection effects modelled before any $f_{\rm NL}$ claim from scale-dependent bias or the squeezed bispectrum.
+- Born and reduced-shear approximations justified for the statistic used.
+- Backreaction and inhomogeneous-model claims: averaging hypersurface, light-cone map, kSZ and CMB constraints. Details: `references/approximations.md`, Referee checklist.
+
+## Errors that recur
+<!-- key: errors-that-recur -->
+
+- Mixing Bonvin & Durrer's ${\mathbf{n}}$ (propagation direction) with Challinor & Lewis's line of sight ${\hat{\mathbf{n}}}$, which flips the sign of Doppler and dipole terms (arXiv:1105.5280, Sect. II.1; arXiv:1105.5292, Sect. III).
+- Combining convergences defined differently: Challinor & Lewis's footnote 3 says other authors include "additional terms that we are including separately" (arXiv:1105.5292).
+- Applying a constant bias to the Newtonian-gauge density on large scales; the simple constant-bias expectation is for the synchronous-gauge number perturbation (arXiv:1105.5292, Sect. III, text after Eq. 30).
+- Keeping only the $\partial{\mathbf{v}}/\partial\chi$ term when integrating over the full redshift distribution, where the velocity terms "nearly cancel" (arXiv:1105.5292, Sect. V.1).
+- Calling the odd-multipole signal a pure test of general relativity while lensing and evolution, "generally considered 'Newtonian'", contribute to it (arXiv:1309.1321, abstract).
+- Copying a multipole $\xi_{\ell}^{(n)}$ with or without the $i^{\ell}$ factor (arXiv:1709.09730, footnote 3).
+- Claiming a large non-Newtonian lensing bias of the mean flux or of constant-redshift areas (arXiv:1503.08506; arXiv:2012.07802).
+- Reading global backreaction off a periodic Newtonian simulation, where it vanishes by construction (arXiv:1112.5335, Sect. 2.5).
+- Stating the LTB void as a live alternative to dark energy (arXiv:1009.3967; arXiv:1108.2222).
+
+## Related skills
+<!-- key: related-skills -->
+
+- `thcosmo-cosmological-perturbations`: FLRW background, distances and horizons, gauge transformations, second-order perturbations and their gauge issues, Bianchi backgrounds, the distance-duality conditions; here their use in observed number counts, lensing and averaging.
+- `thcosmo-lss-perturbation-theory`: standard RSD (Kaiser to EFT) in the plane-parallel limit, bias expansion and scale-dependent bias from $f_{\rm NL}$; here the relativistic and wide-angle corrections beyond it.
+- `thcosmo-cmb-physics`: CMB lensing, its post-Born corrections and conventions. `thcosmo-nonlinear-structure`: Vlasov–Poisson, Newtonian N-body discreteness and convergence; here relativistic N-body. `thcosmo-modified-gravity` and `thcosmo-dark-energy`: modified-gravity simulations and dark-energy models that backreaction or voids would replace.
+- cosmoskill `cosmo-galaxy-clustering` (measured dipoles, odd multipoles, wide-angle data analyses), `cosmo-weak-lensing` (measured shear and magnification), `cosmo-supernovae` (Pantheon+ and timescape data use), `cosmo-distance-ladder-h0` and `cosmo-tensions-anomalies` (local void and $H_0$), `cosmo-cmb-lss-cross-correlations` (kSZ), `cosmo-simulations-mocks` (simulation suites).
+
+<!-- thcosmoskill:block:start — generated by tools/sync_blocks.py, do not edit by hand -->
+## Levels and layers
+<!-- key: levels-and-layers -->
+
+Answer at the lowest level that answers the question, then stop.
+
+| Level | Read | Holds |
+|---|---|---|
+| L1 | this file only | the headline equations and values, the state of the domain, the checks a referee makes, the errors that recur |
+| L2 | one file of `references/` | what this file does not hold: the formalism and its conventions, the model landscape, other results and their history, the validity of each approximation, open questions |
+| L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
+| L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
+
+Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 13k; models 5k; open 3k; results 6k.
+
+Not swept for newer papers since the snapshot at the top of this file.
+
+- L2: when the file map names several files, search them for the term
+  before reading, and read only the passage.
+- L4 starts from the L2 entry: its citation and flag say where to look. Read
+  the paper with
+  `python3 "${CLAUDE_SKILL_DIR}"/../*theoretical-cosmology/scripts/fetch_paper.py <arXiv id>`
+  (`--abstract`, `--outline`, `--section`, `--grep`). `${CLAUDE_SKILL_DIR}` is
+  the folder of this file; if it reaches you unexpanded, write that folder's
+  path in its place. If the script reports that the paper has no HTML
+  rendering, and a tool named `get_paper_latex` or `read_paper` is among
+  your tools (loaded or deferred), read the paper with that tool. Otherwise,
+  if the script cannot run, or reports that arXiv cannot be reached, do not
+  run it again: read `https://arxiv.org/abs/<id>` or
+  `https://arxiv.org/html/<id>` with a web tool if you have one. If the paper
+  cannot be read, say that L4 was required and not done; never give its
+  content from memory.
+- Papers newer than the sweep date above, papers that cite a given paper,
+  and papers not on arXiv are outward tasks. Only when the question asks for
+  them, follow `references/adapters.md` of the hub `theoretical-cosmology`.
+  Never name a tool that is not among your tools.
+- Quote a number or an equation only with its paper and the place it was
+  read (an equation with its equation number), or, for a code fact, its
+  `[doc]` page and read date, as the skill gives them; the skill holds no
+  number and no equation of its own making. State the conventions the
+  equation assumes (metric signature, units, Fourier and normalisation
+  conventions) when the skill gives them. A formula may be applied, or a
+  derivation carried out, for the asker; label the result as derived.
+
+Local layers: if a directory `.thcosmoskill/` exists in the working directory,
+in one of its parents, or in the home directory, or if `THCOSMOSKILL_HOME` is
+set, run
+`python3 "${CLAUDE_SKILL_DIR}"/../*theoretical-cosmology/scripts/layers.py thcosmo-relativistic-cosmology`
+and read what it prints before answering. A note applies when its subject is
+the question's; you need not open the section it is attached to. An
+override replaces its base section for this researcher: use it, and quote
+the base value beside it, both labelled. A suppressed section is left out
+and named as suppressed; use it only when the question asks for that
+section's own content, and then say that the layer hides it. Say which
+statements come from a local layer.
+
+End the answer with one line, `<file>` being `skill` for this file or the
+name of the reference file without extension:
+`[thcosmoskill L<level> · <base, personal, project, or several joined by +> · thcosmo-relativistic-cosmology/<file>#<key>]`
+The key is the comment under the heading of the section used; leave `#<key>`
+out if you did not read that heading. At L4, put the paper and the place
+read instead: `arXiv:<id>, <abstract or section>`.
+<!-- thcosmoskill:block:end -->

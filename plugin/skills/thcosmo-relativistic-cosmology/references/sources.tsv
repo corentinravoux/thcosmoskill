@@ -1,0 +1,61 @@
+key	id	version	first_author	year	title	role
+BonvinDurrer2011	1105.5280	v3	Bonvin	2011	What galaxy surveys really measure	foundation
+ChallinorLewis2011	1105.5292	v2	Challinor	2011	The linear power spectrum of observed source number counts	foundation
+JeongSchmidt2014	1407.7979	v2	Jeong	2014	Large-Scale Structure Observables in General Relativity	review
+Yoo2009	0907.0707	v2	Yoo	2009	New Perspective on Galaxy Clustering as a Cosmological Probe: General Relativistic Effects	foundation
+Bonvin2013	1309.1321	v2	Bonvin	2013	Asymmetric galaxy correlation functions	foundation
+Liu2026	2612.09545	v1	Liu	2026	Evidence for a relativistic dipole in galaxy clustering on linear scales	results
+Wen2026	2607.06697	v1	Wen	2026	Impact and measurability of linear relativistic effects in galaxy surveys	forecast
+Szalay1997	astro-ph/9712007	v1	Szalay	1997	Redshift Space Distortions of the Correlation Function in Wide Angle Galaxy Surveys	foundation
+Reimberg2015	1506.06596	v2	Reimberg	2015	Redshift-space distortions with wide angular separations	method
+CastorinaWhite2017	1709.09730	v2	Castorina	2017	Beyond the plane-parallel approximation for redshift surveys	method
+Beutler2018	1810.05051	v4	Beutler	2018	Interpreting measurements of the anisotropic galaxy power spectrum	method
+Sailer2026	2607.05513	v1	Sailer	2026	Optimal and exact wide-angle power spectrum estimation	method
+Clarkson2026	2605.29806	v2	Clarkson	2026	The observer power spectrum for lightcone statistics, integrated relativistic observables and wide angle effects	method
+Kilbinger2014	1411.0115	v2	Kilbinger	2014	Cosmology with cosmic shear observations: a review	review
+KrauseHirata2009	0910.3786	v2	Krause	2009	Weak lensing power spectra for precision cosmology: Multiple-deflection, reduced shear and lensing bias corrections	results
+Petri2016	1612.00852	v3	Petri	2016	On the validity of the Born approximation for beyond-Gaussian weak lensing observables	results
+Bonvin2008	0810.0180	v3	Bonvin	2008	Effect of Peculiar Motion in Weak Lensing	foundation
+KaiserPeacock2015	1503.08506	v1	Kaiser	2015	On the Bias of the Distance-Redshift Relation from Gravitational Lensing	critique
+BretonFleury2020	2012.07802	v2	Breton	2020	Theoretical and numerical perspectives on cosmic distance averages	review
+Clarkson2011	1109.2314	v1	Clarkson	2011	Does the growth of structure affect our dynamical models of the universe? The averaging, backreaction and fitting problems in cosmology	review
+Buchert1999	gr-qc/9906015	v2	Buchert	1999	On average properties of inhomogeneous fluids in general relativity I: dust cosmologies	foundation
+BuchertRasanen2011	1112.5335	v2	Buchert	2011	Backreaction in late-time cosmology	review
+GreenWald2010	1011.4920	v2	Green	2010	A new framework for analyzing the effects of small scale inhomogeneities in cosmology	foundation
+Buchert2015	1505.07800	v2	Buchert	2015	Is there proof that backreaction of inhomogeneities is irrelevant in cosmology?	critique
+GreenWald2015	1506.06452	v2	Green	2015	Comments on Backreaction	critique
+Kolb2005	astro-ph/0506534	v2	Kolb	2005	On cosmic acceleration without dark energy	model
+Seifert2024	2412.15143	v1	Seifert	2024	Supernovae evidence for foundational change to cosmological models	constraint
+Davari2026	2612.05125	v1	Davari	2026	Can Relativistic Averaging Mimic Dark Energy? Light Propagation and Late-Time Tests of Buchert Scaling Cosmologies	constraint
+Buchert2026	2611.06787	v1	Buchert	2026	Cosmological Backreaction and the Separate Universe Conjecture: Dynamical volume partitioning of Newtonian cosmologies	results
+Bolejko2011	1102.1449	v2	Bolejko	2011	Inhomogeneous cosmological models: exact solutions and their applications	review
+GarciaBellido2008	0802.1523	v3	Garcia-Bellido	2008	Confronting Lemaitre-Tolman-Bondi models with Observational Cosmology	model
+ZhangStebbins2010	1009.3967	v3	Zhang	2010	Confirmation of the Copernican principle at Gpc radial scale and above from the kinetic Sunyaev Zel'dovich effect power spectrum	constraint
+Bull2011	1108.2222	v3	Bull	2011	The kSZ effect as a test of general radial inhomogeneity in LTB cosmology	constraint
+Bolejko2010	1005.2584	v2	Bolejko	2010	Szekeres Swiss-Cheese model and supernova observations	model
+Hoscheit2018	1801.01890	v2	Hoscheit	2018	The KBC Void: Consistency with Supernovae Type Ia and the Kinematic SZ Effect in a $\Lambda$LTB Model	constraint
+Banik2026	2602.03928	v2	Banik	2026	The local void model for the Hubble and BAO tensions	review
+Magklara2026	2611.12556	v2	Magklara	2026	BAO and Type Ia Supernovae in LTB Cosmology: Constraints on Radial Inhomogeneity and Acoustic-Ruler Evolution	constraint
+Zhang2026	2610.05729	v1	Zhang	2026	Testing $\Lambda$LTB as an alternative to dynamical dark energy	constraint
+Celerier2026	2604.16160	v2	Célérier	2026	A ready-to-fit inhomogeneous cosmological model: The axially symmetric Szekeres spacetime	model
+Aurrekoetxea2024	2409.01939	v2	Aurrekoetxea	2024	Cosmology using numerical relativity	review
+Giblin2015	1511.01105	v3	Giblin	2015	Departures from the FLRW Cosmological Model in an Inhomogeneous Universe: A Numerical Examination	foundation
+Bentivegna2015	1511.05124	v3	Bentivegna	2015	Effects of nonlinear inhomogeneity on the cosmic expansion with numerical relativity	foundation
+Macpherson2016	1611.05447	v2	Macpherson	2016	Inhomogeneous Cosmology with Numerical Relativity	method
+Macpherson2018	1807.01711	v2	Macpherson	2018	Einstein's Universe: Cosmological structure formation in numerical relativity	results
+Adamek2020	2003.08014	v2	Adamek	2020	Numerical solutions to Einstein's equations in a shearing-dust Universe: a code comparison	results
+East2017	1711.06681	v2	East	2017	Comparing Fully General Relativistic and Newtonian Calculations of Structure Formation	results
+Adamek2016	1604.06065	v2	Adamek	2016	gevolution: a cosmological N-body code based on General Relativity	code
+Adamek2026	2607.17929	v2	Adamek	2026	gevolution 2.0: GPU-accelerated relativistic N-body simulations for cosmology	code
+BarreraHinojosa2019	1905.08890	v2	Barrera-Hinojosa	2019	GRAMSES: a new route to general relativistic $N$-body simulations in cosmology. Part I. Methodology and code description	code
+Fidler2015	1505.04756	v2	Fidler	2015	General relativistic corrections to $N$-body simulations and the Zel'dovich approximation	foundation
+Chisari2011	1101.3555	v3	Chisari	2011	Connection between Newtonian simulations and general relativity	foundation
+MacphersonValogiannis2026	2606.05479	v1	Macpherson	2026	On the potential for inhomogeneities to mimic an evolving dark energy	results
+MacphersonHeinesen2025	2507.01095	v3	Macpherson	2025	A theoretical prediction for the dipole in nearby distances using cosmography	results
+Oestreicher2025	2505.04731	v2	Oestreicher	2025	Redshift Drift in Relativistic N-Body Simulations	results
+NouriZonoz2025	2511.04676	v1	Nouri-Zonoz	2025	KGB-evolution: a relativistic $N$-body code for kinetic gravity braiding models	code
+YooZaldarriaga2014	1406.4140	v1	Yoo	2014	Beyond the Linear-Order Relativistic Effect in Galaxy Clustering: Second-Order Gauge-Invariant Formalism	foundation
+DiDio2015	1510.04202	v2	Di Dio	2015	The bispectrum of relativistic galaxy number counts	results
+Umeh2016	1610.03351	v4	Umeh	2016	A general relativistic signature in the galaxy bispectrum: the local effects of observing on the lightcone	results
+Maartens2020	2011.13660	v2	Maartens	2020	Local primordial non-Gaussianity in the relativistic galaxy bispectrum	forecast
+Raccanelli2016	1602.03186	v1	Raccanelli	2016	Doppler term in the galaxy two-point correlation function: wide-angle, velocity, Doppler lensing and cosmic acceleration effects	results
