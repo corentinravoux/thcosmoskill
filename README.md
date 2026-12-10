@@ -169,7 +169,7 @@ In build order (plan v2): the pilot, the three domains of milestone 0.2
 | `thcosmo-thermal-history` | thermodynamics, freeze-out, BBN theory, recombination (built) |
 | `thcosmo-cmb-physics` | acoustic physics, polarisation, secondary anisotropies, spectral distortions (built) |
 | `thcosmo-nonlinear-structure` | collapse, mass function, halo model, Vlasov–Poisson, baryonic effects (built) |
-| `thcosmo-relativistic-cosmology` | relativistic observables, lensing formalism, backreaction, numerical relativity |
+| `thcosmo-relativistic-cosmology` | relativistic observables, lensing formalism, backreaction, numerical relativity (built) |
 | `thcosmo-fundamental-theory` | string cosmology, de Sitter, swampland, quantum cosmology, alternatives to inflation |
 | `thcosmo-cosmic-dawn-igm` | IGM, Lyα forest theory, 21 cm, reionisation modelling |
 | `thcosmo-theory-codes` | Boltzmann codes and forks, PT codes, solvers (built only if the evaluation asks for it) |
