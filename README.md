@@ -168,7 +168,7 @@ In build order (plan v2): the pilot, the three domains of milestone 0.2
 | `thcosmo-cosmological-perturbations` | FLRW background, relativistic perturbations, gauges, ζ, δN, Einstein–Boltzmann hierarchy (built) |
 | `thcosmo-thermal-history` | thermodynamics, freeze-out, BBN theory, recombination (built) |
 | `thcosmo-cmb-physics` | acoustic physics, polarisation, secondary anisotropies, spectral distortions (built) |
-| `thcosmo-nonlinear-structure` | collapse, mass function, halo model, Vlasov–Poisson, baryonic effects |
+| `thcosmo-nonlinear-structure` | collapse, mass function, halo model, Vlasov–Poisson, baryonic effects (built) |
 | `thcosmo-relativistic-cosmology` | relativistic observables, lensing formalism, backreaction, numerical relativity |
 | `thcosmo-fundamental-theory` | string cosmology, de Sitter, swampland, quantum cosmology, alternatives to inflation |
 | `thcosmo-cosmic-dawn-igm` | IGM, Lyα forest theory, 21 cm, reionisation modelling |
