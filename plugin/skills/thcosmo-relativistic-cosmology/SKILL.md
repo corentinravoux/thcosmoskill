@@ -20,6 +20,9 @@ an equation or a number enters a manuscript.
 | Size of relativistic, wide-angle and bispectrum projection effects; post-Born and Born-versus-ray-tracing results; mean magnification and distance biases; Green–Wald theorem and Newtonian backreaction; kSZ exclusion of void models; numerical-relativity and code-comparison findings; history of key results | `references/results.md` |
 | Validity of the plane-parallel limit, the Newtonian limit of N-body, the Born approximation, weak-field schemes, averaging; gauge and convention traps; referee checklist | `references/approximations.md` |
 | Backreaction debate; local voids and $H_0$; relativistic effects versus $f_{\rm NL}$; accuracy of Newtonian simulations; stale claims | `references/open-questions.md` |
+| How the linear relativistic number counts are derived step by step (redshift perturbation, volume distortion, lensing, evolution and magnification bias, observer terms), how gauge invariance is argued, where the bias is defined, and how wide-angle terms and line-of-sight choices combine with the Doppler term | `deep/relativistic-number-counts-derivation.md` |
+| How post-Born corrections to galaxy lensing are derived (ray deflection or geodesic terms, lens–lens coupling, cross terms, reduced shear, ellipticity estimator, lensing bias, rotation and B modes), how the second-order-squared and first–third-order terms cancel, and how large they are for spectra, skewness, PDF and bispectrum | `deep/post-born-lensing.md` |
+| How the Buchert averaged equations are derived (foliation, averaging operator, commutation rule, kinematical backreaction, integrability condition, closure problem), and what the Green–Wald framework assumes and proves, with the critique of Buchert et al. and the reply, in the authors' words | `deep/averaging-and-backreaction.md` |
 | Bibliography with versions read; subtopics and where they come from | `references/sources.tsv`, `references/subtopics.tsv` |
 
 ## What an expert holds in mind
@@ -79,10 +82,10 @@ Answer at the lowest level that answers the question, then stop.
 |---|---|---|
 | L1 | this file only | the headline equations and values, the state of the domain, the checks a referee makes, the errors that recur |
 | L2 | one file of `references/` | what this file does not hold: the formalism and its conventions, the model landscape, other results and their history, the validity of each approximation, open questions |
-| L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
+| L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 13k; models 5k; open 3k; results 6k.
+Sizes, in thousands of tokens: L1 6k; approximations 4k; formalism 13k; models 5k; open 3k; results 6k; deep/averaging-and-backreaction 10k; deep/post-born-lensing 12k; deep/relativistic-number-counts-derivation 18k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 
