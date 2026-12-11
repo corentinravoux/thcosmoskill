@@ -15,8 +15,8 @@ an equation or a number enters a manuscript.
 
 | Question | Load |
 |---|---|
-| Conventions; linear relativistic number counts (Bonvin–Durrer, Challinor–Lewis), magnification and luminosity-function terms, odd multipoles; second-order counts and the bispectrum; wide-angle expansion; Born lensing, amplification matrix, reduced shear, post-Born corrections, Doppler magnification, distance averages; Buchert equations; LTB and Szekeres metrics; ADM split for numerical relativity; relativistic N-body metric, N-body gauge | `references/formalism.md` |
-| Cards: timescape, Buchert scaling cosmologies, LTB giant voids, ΛLTB local voids, Szekeres and Swiss cheese; relativistic simulation schemes (gevolution, GRAMSES, full NR with dust, Newtonian N-body in N-body gauge) | `references/models.md` |
+| Conventions; linear relativistic number counts (Bonvin–Durrer, Challinor–Lewis), magnification and luminosity-function terms, odd multipoles; second-order counts (Yoo–Zaldarriaga, Bertacca et al., Di Dio et al. dominant terms) and the local light-cone bispectrum kernels; wide-angle expansion; Born lensing, amplification matrix, reduced shear, post-Born corrections, Doppler magnification, distance averages (directional, source and areal; biases of order $\langle\kappa^2\rangle$; area of constant-redshift surfaces); Buchert equations; LTB and Szekeres metrics; ADM split for numerical relativity; relativistic N-body metric, N-body gauge | `references/formalism.md` |
+| Cards: timescape (two-scale Buchert solution, dressed geometry, distance–redshift relation), Buchert scaling cosmologies, LTB giant voids, ΛLTB local voids, Szekeres and Swiss cheese; relativistic simulation schemes (gevolution, GRAMSES, full NR with dust, Newtonian N-body in N-body gauge) | `references/models.md` |
 | Size of relativistic, wide-angle and bispectrum projection effects; post-Born and Born-versus-ray-tracing results; mean magnification and distance biases; Green–Wald theorem and Newtonian backreaction; kSZ exclusion of void models; numerical-relativity and code-comparison findings; history of key results | `references/results.md` |
 | Validity of the plane-parallel limit, the Newtonian limit of N-body, the Born approximation, weak-field schemes, averaging; gauge and convention traps; referee checklist | `references/approximations.md` |
 | Backreaction debate; local voids and $H_0$; relativistic effects versus $f_{\rm NL}$; accuracy of Newtonian simulations; stale claims | `references/open-questions.md` |
@@ -85,7 +85,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 6k; approximations 4k; formalism 13k; models 5k; open 3k; results 6k; deep/averaging-and-backreaction 10k; deep/post-born-lensing 12k; deep/relativistic-number-counts-derivation 19k.
+Sizes, in thousands of tokens: L1 6k; approximations 6k; formalism 20k; models 8k; open 4k; results 9k; deep/averaging-and-backreaction 10k; deep/post-born-lensing 12k; deep/relativistic-number-counts-derivation 19k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 
