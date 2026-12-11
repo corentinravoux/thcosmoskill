@@ -10,11 +10,13 @@ each model, the range of validity of each approximation, and the statements
 still in circulation that are out of date. When it matters, Claude reads the
 paper again rather than trusting the skill.
 
-**Status: release 0.4.0.** The hub and ten domain skills are built, each
-with dossiers: LSS perturbation theory, inflation, primordial correlators,
-modified gravity, dark energy, dark-matter models, neutrinos and light
-relics, cosmological gravitational waves, baryogenesis and phase
-transitions, primordial black holes and defects; 1019 sources checked
+**Status: release 0.5.0.** The hub and fifteen domain skills are built.
+Thirteen have dossiers: LSS perturbation theory, inflation, primordial
+correlators, modified gravity, dark energy, dark-matter models, neutrinos
+and light relics, cosmological gravitational waves, baryogenesis and phase
+transitions, primordial black holes and defects, cosmological
+perturbations, nonlinear structure, relativistic cosmology. Thermal history
+and CMB physics have no dossiers yet. 1273 distinct sources checked
 against arXiv. The other domains are planned, in the order of the build
 plan kept with the maintainers.
 Until a domain exists, the hub says that the suite holds no material on it.

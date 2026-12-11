@@ -5,6 +5,50 @@ and the record of every gate (the gate log) are kept by the maintainers
 outside the repository since 2026-11-20; paths under `docs/` in the entries
 below refer to the repository before that move.
 
+## 0.5.0 — 2026-12-11
+
+Waves 3 and 4: five domain skills built, three domains deepened, and the
+equation places of renumbering papers given as printed. Manifest
+`releases/0.5.0.tsv` (389 sections added, 103 changed, none moved or
+retired, against `v0.4.0`).
+
+- **New domain skills** (each through gates G1 and G2):
+  `thcosmo-cosmological-perturbations` (FLRW background, gauges, ζ, δN,
+  Einstein–Boltzmann hierarchy), `thcosmo-thermal-history` (freeze-out, BBN
+  theory, recombination), `thcosmo-cmb-physics` (acoustic physics,
+  polarisation, secondary anisotropies, spectral distortions),
+  `thcosmo-nonlinear-structure` (collapse, mass function, halo model,
+  Vlasov–Poisson, baryonic effects) and `thcosmo-relativistic-cosmology`
+  (relativistic number counts, wide-angle terms, lensing beyond Born,
+  averaging and backreaction, LTB and Szekeres, numerical relativity,
+  relativistic N-body). The hub routes to fifteen built domains.
+- **Dossiers** (each through G3): cosmological perturbations (three),
+  nonlinear structure (excursion sets and the peak-background split;
+  halo-model construction), relativistic cosmology (number-count
+  derivation with wide-angle terms; post-Born lensing; averaging and
+  backreaction).
+- **Deepening runs** (each through G2): cosmological perturbations
+  (distances and horizons, second order, Bianchi I); relativistic cosmology
+  (second-order number counts and the light-cone bispectrum, averages of
+  distances and fluxes, timescape equations).
+- **Strict qualifier sweeps** (hedges, conditions, scope, places,
+  attributions, credits on equations) of `thcosmo-inflation` and the new
+  skills, and a side-findings pass over cmb-physics, inflation and
+  perturbations.
+- **Printed equation numbering.** For some papers the arXiv HTML rendering
+  numbers equations differently from the printed paper (an offset, or
+  section labels such as (2.7) shown as (7), or no tags). Places of such
+  papers in `thcosmo-relativistic-cosmology` are given as printed,
+  `Eq. n (PDF vN)`, with sections as printed; the automatic transcription
+  check compares with the HTML and reads these places as unreadable. Other
+  skills have not yet been audited for this.
+- **Stale-claims register**: printed slips confirmed at source and added
+  for, among others, Durrer, Malik & Wands, Seljak & Zaldarriaga, Baumann,
+  Nakamura, Einasto, Hui et al., Musso & Sheth, Seljak, Challinor & Lewis,
+  Cooray & Hu, Petri et al., Breton & Fleury and Wiltshire.
+- **Tools**: the default archive path of `--write` moved to the
+  maintainers' archive.
+
 ## 0.4.0 — 2026-11-20
 
 The adapters and extension runs of cosmoskill 1.1.0, ported, and the

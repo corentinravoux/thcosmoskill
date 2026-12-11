@@ -8,15 +8,15 @@ description: Use when reviewing, deriving, planning or fact-checking theoretical
 ## State of the suite
 <!-- key: state-of-the-suite -->
 
-Version 0.4.0 <!-- num: not a value -->: the hub and fifteen domain skills are built,
+Version 0.5.0 <!-- num: not a value -->: the hub and fifteen domain skills are built,
 `thcosmo-lss-perturbation-theory`, `thcosmo-inflation`,
 `thcosmo-primordial-correlators`, `thcosmo-modified-gravity`,
 `thcosmo-dark-energy`, `thcosmo-dark-matter-models`,
-`thcosmo-neutrinos-light-relics`, `thcosmo-cosmological-gravitational-waves`
-(all with dossiers), `thcosmo-baryogenesis-phase-transitions`,
-`thcosmo-pbh-defects`, `thcosmo-cosmological-perturbations`,
-`thcosmo-thermal-history`, `thcosmo-cmb-physics`,
-`thcosmo-nonlinear-structure` and `thcosmo-relativistic-cosmology`; the others
+`thcosmo-neutrinos-light-relics`, `thcosmo-cosmological-gravitational-waves`,
+`thcosmo-baryogenesis-phase-transitions`, `thcosmo-pbh-defects`,
+`thcosmo-cosmological-perturbations`, `thcosmo-nonlinear-structure` and
+`thcosmo-relativistic-cosmology` (all with dossiers), `thcosmo-thermal-history`
+and `thcosmo-cmb-physics` (no dossiers yet); the others
 are planned, in the order of the build plan (in the maintainers' archive). Until a domain is built, say that the suite holds no material on
 it, answer from general knowledge only if the asker accepts that, label such
 an answer as unsourced, and never present it as coming from the suite.
