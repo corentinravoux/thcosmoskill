@@ -204,6 +204,15 @@ def section_agrees(flag: str, heading: str) -> bool:
     """True when the section or appendix a flag names contains the display (heading number prefix)."""
     named = SECTION.search(flag)
     number = re.match(r"([A-Z](?:\.\d+)*|\d+(?:\.\d+)*)\b", heading or "")
+    # A roman HTML heading of a paper that prints arabic sections (numbering audit 2026-12-14):
+    # an arabic flag is compared with the heading's roman number converted.
+    roman = re.match(r"([IVX]+)((?:\.\d+)*)\b", heading or "")
+    if named and named.group(1)[0].isdigit() and roman:
+        value = {"I": 1, "V": 5, "X": 10}
+        digits = [value[c] for c in roman.group(1)]
+        arabic = sum(-d if d < e else d for d, e in zip(digits, digits[1:] + [0]))
+        have = [str(arabic)] + roman.group(2).split(".")[1:]
+        return have[:len(named.group(1).split("."))] == named.group(1).split(".")
     if not named or not number:
         return True
     want, have = named.group(1).split("."), number.group(1).split(".")
