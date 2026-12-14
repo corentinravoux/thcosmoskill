@@ -7,7 +7,7 @@ description: Use when deriving, checking or reviewing theories that modify gravi
 
 Snapshot 2026-11-02. Every equation and number names its paper and
 the place it was read; no equation or number is derived by an agent.
-Conventions: signature (−+++) in all main sources; Kobayashi (arXiv:1901.07183, Eq. 87) puts Φ in $g_{00}$ while Planck 2015 XIV and the Euclid review (arXiv:2512.09748, Eq. 28) put Ψ there; X carries −1/2 in Kobayashi and Euclid; the sign of the $G_{3}$ term differs between them (table in `references/formalism.md`). Re-read the cited paper before
+Conventions: signature (−+++) in all main sources; Kobayashi (arXiv:1901.07183, Eq. 83 (PDF v2)) puts Φ in $g_{00}$ while Planck 2015 XIV and the Euclid review (arXiv:2512.09748, Eq. 28) put Ψ there; X carries −1/2 in Kobayashi and Euclid; the sign of the $G_{3}$ term differs between them (table in `references/formalism.md`). Re-read the cited paper before
 an equation or a number enters a manuscript.
 
 ## File map
@@ -30,7 +30,7 @@ an equation or a number enters a manuscript.
 <!-- key: what-an-expert-holds-in-mind -->
 
 - Horndeski Lagrangian with four free functions $G_{2..5}(\phi,X)$ (arXiv:1901.07183) [src: Eq. 8]; it equals the generalised Galileons (arXiv:1105.5723) [src: abstract].
-- In Horndeski, $c_{\rm GW}=1$ on any background requires $G_{4X}=0,\quad G_{5}=0.$ (arXiv:1901.07183) [src: Eq. 124]; the bound used is $-3\times 10^{-15}<c_{\rm GW}-1<7\times 10^{-16}.$ [src: Eq. 122]. All cubic DHOST are excluded [src: Sect. 4.2].
+- In Horndeski, $c_{\rm GW}=1$ on any background requires $G_{4X}=0,\quad G_{5}=0.$ (arXiv:1901.07183) [src: Eq. 120 (PDF v2)]; the bound used is $-3\times 10^{-15}<c_{\rm GW}-1<7\times 10^{-16}.$ [src: Eq. 118 (PDF v2)]. All cubic DHOST are excluded [src: Sect. 4.2].
 - Graviton decay forces $\alpha_{\rm H}=0$ and, with luminal tensors, excludes quartic and quintic GLPV (arXiv:1809.03484) [src: abstract]; the LIGO band may lie near the cutoff of these theories (arXiv:1806.09417) [src: abstract].
 - Linear structure in Horndeski is fixed by $H(t)$, the matter density today and four $\alpha_i(t)$ (arXiv:1404.3713) [src: Sect. 3.1]; tensors obey $c_{\text{T}}^{2}=1+\alpha_{\textrm{T}}>0\,.$ [src: Sect. 3.3, unnumbered display after Eq. 15] and scalars need a positive $D\equiv\alpha_{\textrm{K}}+\frac{3}{2}\alpha_{\textrm{B}}^{2}\,,$ and a positive $c_{\rm s}^{2}$ [src: Eq. 14].
 - The stability prior shapes the $w_0w_a$ posterior in EFT of DE fits (arXiv:2606.31977) [src: abstract].
@@ -55,9 +55,9 @@ an equation or a number enters a manuscript.
 ## Errors that recur
 <!-- key: errors-that-recur -->
 
-- Swapping Φ and Ψ, and so inverting the slip η, between Kobayashi (arXiv:1901.07183, Eq. 87, Eq. 101) and Planck 2015 XIV or Euclid (arXiv:2512.09748, Eq. 28; slip in Sect. 4.1.1).
+- Swapping Φ and Ψ, and so inverting the slip η, between Kobayashi (arXiv:1901.07183, Eq. 83 (PDF v2), Eq. 97 (PDF v2)) and Planck 2015 XIV or Euclid (arXiv:2512.09748, Eq. 28; slip in Sect. 4.1.1).
 - Comparing $G_{3}$ coefficients across papers that write $-G_{3}\Box\phi$ (arXiv:1901.07183, Eq. 8) and $+G_{3}\Box\phi$ (arXiv:2512.09748, Eq. 34).
-- Using Kobayashi's quasi-static $G_{\rm eff}$ (arXiv:1901.07183, Eq. 100) for f(R) or chameleons: it drops the mass term [src: Sect. 3.4.2].
+- Using Kobayashi's quasi-static $G_{\rm eff}$ (arXiv:1901.07183, Eq. 96 (PDF v2)) for f(R) or chameleons: it drops the mass term [src: Sect. 3.4.2].
 - Presenting quartic or quintic Horndeski, GLPV or the self-accelerating DGP branch as viable dark-energy models (arXiv:1710.05901; arXiv:1809.03484; arXiv:hep-th/0604086) [src: abstracts].
 - Calling a chameleon or f(R) model "self-accelerating modified gravity" (arXiv:1208.4612) [src: abstract].
 - Treating a background fit to DESI as a test of a modified-gravity class (arXiv:2609.26517) [src: abstract].

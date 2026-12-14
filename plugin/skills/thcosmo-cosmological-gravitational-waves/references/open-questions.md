@@ -16,7 +16,7 @@ Snapshot: 2026-11-12
 <!-- key: nambu-goto-or-field-theory-string-loops -->
 - Field theory: loops "decay by the emission of massive radiation within a Hubble time", with "much weaker gravitational wave constraints on their tension" (Hindmarsh et al. 2017, arXiv:1703.06696) [src: abstract].
 - Nambu–Goto: the loop number "can be accurately predicted using recently acquired detailed knowledge of the loop production function"; PTA bound Gμ ≤ 2.8×10^-9 in that picture (Blanco-Pillado, Olum & Shlaer 2013, arXiv:1309.6637) [src: abstract].
-- Consequence: bounds on $G\mu$ quoted without the loop picture cannot be compared; the review states it is "difficult to compare the results among them" (arXiv:1801.04268) [src: Sect. 9.2.1, text after Eq. 384].
+- Consequence: bounds on $G\mu$ quoted without the loop picture cannot be compared; the review states it is "difficult to compare the results among them" (arXiv:1801.04268) [src: Sect. 9.2.1, text after Eq. 365 (PDF v3)].
 
 ### The gauge question for scalar-induced waves
 <!-- key: the-gauge-question-for-scalar-induced-waves -->
@@ -54,7 +54,7 @@ Snapshot: 2026-11-12
 
 ### The turbulence contribution of phase transitions
 <!-- key: the-turbulence-contribution-of-phase-transitions -->
-- "the turbulence contribution to $\Omega_{\text{gw}}$ is the subject of ongoing study", and different decay models give "different parametric dependences" (Caprini et al. 2019, arXiv:1910.13125) [src: Sect. 3.2]. The 2024 template adds turbulence as a double broken power law with slopes 3, 1, −8/3 and a free fraction ε (arXiv:2403.03723) [src: Table 1; Eq. 13].
+- "the turbulence contribution to $\Omega_{\text{gw}}$ is the subject of ongoing study", and different decay models give "different parametric dependences" (Caprini et al. 2019, arXiv:1910.13125) [src: Sect. 3.2]. The 2024 template adds turbulence as a double broken power law with slopes 3, 1, −8/3 and a free fraction ε (arXiv:2403.03723) [src: Table 1; Eq. 2.13 (PDF v2)].
 
 ### Strong and supercooled transitions
 <!-- key: strong-and-supercooled-transitions -->
@@ -65,7 +65,7 @@ Snapshot: 2026-11-12
 
 - LISA and phase transitions (forecast): reconstruction "with better than ∼10 % accuracy, if certain experimental and theoretical uncertainties are solved by the time LISA flies" (Caprini et al. 2024, arXiv:2403.03723) [src: abstract].
 - Third-generation detectors and modified propagation (forecast): "O5-like GW data will not resolve deviations from GR smaller than 30%", and third-generation detectors "can confidently detect deviations of order 5% to 3$σ$ significance" (arXiv:2608.18310) [src: abstract].
-- Chirality and non-Gaussianity would single out the axion–gauge-field mechanism: the review calls them "very distinctive properties" with "specific predictions unique to this scenario" (arXiv:1801.04268) [src: Sect. 6.1.2, text after Eq. 241].
+- Chirality and non-Gaussianity would single out the axion–gauge-field mechanism: the review calls them "very distinctive properties" with "specific predictions unique to this scenario" (arXiv:1801.04268) [src: Sect. 6.1.2, text after Eq. 230 (PDF v3)].
 - Lattice: GW spectra through strong backreaction in axion inflation (arXiv:2508.00798) [src: abstract]; CosmoLattice 2.0 adds axion–gauge couplings and scaling defect initial conditions (Baeza-Ballesteros et al. 2026, arXiv:2607.24978) [src: abstract].
 - Preheating signals "lie in the ultra-high-frequency regime at frequencies above the kHz range" (arXiv:2607.18381) [src: abstract], outside the bands of Fig. 1 of arXiv:1801.04268 [src: Fig. 1 caption].
 - Gauge preheating and $N_{\rm eff}$ (forecast): "a measurement of $\Delta N_{\mathrm{eff}}$ consistent with zero by next-generation experiments would all but rule out the regime in which the Universe was reheated by gauge preheating alone in high-scale inflation" (arXiv:1909.12843) [src: Conclusions, inline]. CMB-S4-class sensitivity to the integrated background, forecast: "$σ= 2.5 \times 10^{-7}$ (adiabatic) and $σ= 1.0 \times 10^{-7}$ (homogeneous)" for LiteBIRD & CMB Stage-IV with CSST BAO (arXiv:2507.06930) [src: abstract].
@@ -74,9 +74,9 @@ Snapshot: 2026-11-12
 <!-- key: stale-claims-and-misconceptions -->
 
 - "The 2019 sound-wave formula Eq. 29 applies to LISA models": "most models of interest for LISA predict $H_{*}\tau_{\text{sh}}<1$, and so (32) is often the relevant expression" (Caprini et al. 2019, arXiv:1910.13125) [src: Sect. 3.3, inline, text after Eq. 32]; the 2024 templates replace both (arXiv:2403.03723) [src: Sect. 2.2.1].
-- "The envelope approximation describes strong transitions": the collided parts of the walls are "essential for a correct estimation" of the spectrum (arXiv:2403.03723) [src: Sect. 2.1, text after Eq. 6].
-- "The kinetic efficiency κ of one bubble gives K": the 2024 template uses $K\simeq 0.6\,\kappa\,\alpha/(1+\alpha)$ for bulk flow (arXiv:2403.03723) [src: Sect. 2.2.1, inline, text after Eq. 11]; for strong deflagrations the deficit is larger (arXiv:1906.00480) [src: abstract].
-- "$N_{\rm eff}=3.046$ in the radiation bound": the review prints 3.046 (arXiv:1801.04268) [src: Sect. 4.1, inline, text after Eq. 127]; the current Standard-Model value is in `thcosmo-neutrinos-light-relics`.
+- "The envelope approximation describes strong transitions": the collided parts of the walls are "essential for a correct estimation" of the spectrum (arXiv:2403.03723) [src: Sect. 2.1, text after Eq. 2.6 (PDF v2)].
+- "The kinetic efficiency κ of one bubble gives K": the 2024 template uses $K\simeq 0.6\,\kappa\,\alpha/(1+\alpha)$ for bulk flow (arXiv:2403.03723) [src: Sect. 2.2.1, inline, text after Eq. 2.11 (PDF v2)]; for strong deflagrations the deficit is larger (arXiv:1906.00480) [src: abstract].
+- "$N_{\rm eff}=3.046$ in the radiation bound": the review prints 3.046 (arXiv:1801.04268) [src: Sect. 4.1, inline, text after Eq. 123 (PDF v3)]; the current Standard-Model value is in `thcosmo-neutrinos-light-relics`.
 - "Homogeneous backreaction gives the oscillatory peaks of axion-inflation spectra": lattice studies find the oscillatory features "smoothed out" (arXiv:2303.17436) [src: abstract].
 - "All Minkowski-space PT simulations transfer to an expanding universe": a 2026 expanding-universe study finds the amplitude "in alignment with Minkowski-spacetime results" but spectra that "differ markedly from those scenarios" (arXiv:2610.14806) [src: abstract].
 - "The radiation bound uses the BBN value of $N_{\rm eff}$ and stops at $10^{-10}$ Hz": the CMB bound extends to "$\sim 10^{-15}$ Hz rather than the $\sim 10^{-10}$ Hz lower limit from BBN" (arXiv:astro-ph/0603144) [src: abstract, inline], and current CMB-SPA with DESI BAO gives the tighter values of arXiv:2507.06930 [src: Table 2]; translating an $N_{\rm eff}$ posterior is exact only for adiabatic initial conditions (arXiv:2507.06930) [src: Sect. 2, inline].

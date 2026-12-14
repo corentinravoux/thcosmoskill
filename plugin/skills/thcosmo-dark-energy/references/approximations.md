@@ -24,7 +24,7 @@ Snapshot: 2026-11-03
 ## Slow roll applied to dark energy
 <!-- key: slow-roll-applied-to-dark-energy -->
 
-- In the context of dark energy the slow-roll conditions "are not completely trustworthy, since there exists dark matter as well as dark energy", but "they still provide a good measure to check the existence of a solution with an accelerated expansion"; $\epsilon=-\dot{H}/H^{2}$ is "a good measure to check the existence of an accelerated expansion" (arXiv:hep-th/0603057) [src: Sect. V.1, text after Eq. 104].
+- In the context of dark energy the slow-roll conditions "are not completely trustworthy, since there exists dark matter as well as dark energy", but "they still provide a good measure to check the existence of a solution with an accelerated expansion"; $\epsilon=-\dot{H}/H^{2}$ is "a good measure to check the existence of an accelerated expansion" (arXiv:hep-th/0603057) [src: Sect. V.A, text after Eq. 101 (PDF v3)].
 - The thawing slow-roll limit of Scherrer & Sen gives a w(a) that, "for a variety of potentials", is "typically accurate to within delta w < 0.005 for w<-0.9" (arXiv:0712.3450) [src: abstract]; the Caldwell–Linder thawing and freezing bounds are valid for (1+w) ≪ 1, with w ≲ −0.8 "a practical limit of applicability" (arXiv:astro-ph/0505494) [src: text after Fig. 1].
 
 ## Parameterisations of w(a)
@@ -37,19 +37,19 @@ Snapshot: 2026-11-03
 ## Convention traps
 <!-- key: convention-traps -->
 
-- Planck mass: Copeland et al. use the full Planck mass $m_{\rm pl}=1.22\times 10^{19}$ GeV (arXiv:hep-th/0603057) [src: Sect. IV.2, inline, text after Eq. 69]; the hub's atlas lists reduced-mass works.
-- Kinetic term X: X ≡ −(1/2)(∇φ)² in Copeland et al. (arXiv:hep-th/0603057) [src: Sect. V.2, text before Eq. 115]; other definitions differ in sign and by a factor of two (hub atlas, "Kinetic term X"). A sound speed $p_{,X}/\rho_{,X}$ is quoted with its X.
+- Planck mass: Copeland et al. use the full Planck mass $m_{\rm pl}=1.22\times 10^{19}$ GeV (arXiv:hep-th/0603057) [src: Sect. IV.B, inline, text after Eq. 66 (PDF v3)]; the hub's atlas lists reduced-mass works.
+- Kinetic term X: X ≡ −(1/2)(∇φ)² in Copeland et al. (arXiv:hep-th/0603057) [src: Sect. V.2, text before Eq. 112 (PDF v3)]; other definitions differ in sign and by a factor of two (hub atlas, "Kinetic term X"). A sound speed $p_{,X}/\rho_{,X}$ is quoted with its X.
 - Sign of the interaction: Q > 0 feeds dark energy in arXiv:2606.21826 (Eqs. 3–4) and dark matter in arXiv:1603.08299 (Eqs. 12–13).
 - Phantom divide versus null-energy-condition boundary: with a negative dark-energy density w = −1 is not the meaningful separator (arXiv:2602.21169) [src: abstract].
 - Quintom-A and Quintom-B name the direction of crossing (arXiv:2606.01360) [src: text before Eq. 1]; in the Li et al. review "the preferred parameter regions systematically lie in the quadrant" $w_0>-1$, $w_a<0$, "corresponding to a quintom-B type evolution" (arXiv:2606.21826) [src: Sect. II.2].
-- Printed slips to copy, not correct: the quintessence Lagrangian density with $+V$ (arXiv:hep-th/0603057, Eq. 179); "$10^{121}$ orders of magnitude" (arXiv:hep-th/0603057, Sect. IV.2); the adiabatic sound speed printed as $\rho'/P'$ (arXiv:2302.09032, Eq. 24).
-- Early dark energy parameters: $f_{\rm EDE}$ and $z_c$ are phenomenological stand-ins for m and f; "running MCMCs on the theory parameters can change the effective priors for the phenomenological parameters" (arXiv:2302.09032) [src: Sect. III.1].
+- Printed slips to copy, not correct: the quintessence Lagrangian density with $+V$ (arXiv:hep-th/0603057, Eq. 170 (PDF v3)); "$10^{121}$ orders of magnitude" (arXiv:hep-th/0603057, Sect. IV.B); the adiabatic sound speed printed as $\rho'/P'$ (arXiv:2302.09032, Eq. 24).
+- Early dark energy parameters: $f_{\rm EDE}$ and $z_c$ are phenomenological stand-ins for m and f; "running MCMCs on the theory parameters can change the effective priors for the phenomenological parameters" (arXiv:2302.09032) [src: Sect. III.A].
 
 ## Numerical issues
 <!-- key: numerical-issues -->
 
 - Fluid closures through w = −1: use PPF (arXiv:0808.3125) [src: abstract]; for interacting fluids the ePPF of IDECAMB (arXiv:2606.21826) [src: Sect. III.1].
-- Early dark energy perturbations: the approximate effective sound speed changes with a and k and "only applies when" the field "oscillates several times per Hubble time" (arXiv:2302.09032) [src: Sect. IV.1]; the general behaviour of axion-like EDE "is well-described by cycle-averaging the evolution of the background and perturbative field dynamics" [src: Sect. III.1].
+- Early dark energy perturbations: the approximate effective sound speed changes with a and k and "only applies when" the field "oscillates several times per Hubble time" (arXiv:2302.09032) [src: Sect. IV.A]; the general behaviour of axion-like EDE "is well-described by cycle-averaging the evolution of the background and perturbative field dynamics" [src: Sect. III.A].
 
 ## Referee checklist
 <!-- key: referee-checklist -->
@@ -60,7 +60,7 @@ Snapshot: 2026-11-03
 - Interacting dark energy: perturbations treated consistently, large-scale stability shown (arXiv:0804.0232), not only the background fitted (arXiv:2606.21826, Sect. III.1); sign-switching solutions checked for negative densities (arXiv:2601.03122).
 - Dark-energy perturbations: sound speed stated; PPF or equivalent for crossings (arXiv:0808.3125).
 - Model evidence: prior dependence shown (arXiv:2411.13637); dependence on the SN Ia compilation shown (arXiv:2512.10585; arXiv:2606.21826).
-- Early dark energy: priors on $f_{\rm EDE}$, $z_c$ against m, f; radiative stability of the potential (arXiv:2302.09032, Sect. VII.2); status questions sent to `thcosmo-tensions-model-building`.
+- Early dark energy: priors on $f_{\rm EDE}$, $z_c$ against m, f; radiative stability of the potential (arXiv:2302.09032, Sect. VII.B); status questions sent to `thcosmo-tensions-model-building`.
 - Λ problem: a paper quoting "122 orders of magnitude" (arXiv:1205.3365) [src: abstract] or "120 orders of magnitude" (arXiv:2606.20778) [src: abstract] says which estimate it uses.
 
 ## Not verified

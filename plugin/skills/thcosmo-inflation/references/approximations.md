@@ -9,9 +9,9 @@ Snapshot: 2026-11-02
 
 ### Slow-roll expansion: order and range
 <!-- key: slow-roll-expansion-order-and-range -->
-- **Assumes:** all Hubble-flow parameters much smaller than one (Martin et al., arXiv:1303.3787) [src: Sect. 3.1, text after Eq. 6].
-- **Orders in use:** first order gives $n_{\scriptscriptstyle{\mathrm{S}}}=1-2\epsilon_{1}-\epsilon_{2},\quad n_{\scriptscriptstyle{\mathrm{T}}}=-2\epsilon_{1}.$ (arXiv:1303.3787) [src: Eq. 31]; the Encyclopaedia uses the second-order spectra (Eqs. 21–28 of arXiv:1303.3787) for its slow-roll analysis of Planck 2018 + Bicep-Keck, so that all its results are marginalised over the second-order slow-roll parameters (arXiv:1303.3787) [src: Sect. 3.1, text after Eq. 34]; Planck 2018 X uses the Hubble-flow spectra "to second order" (arXiv:1807.06211) [src: Sect. 4.2]. Third order is known, according to Martin et al. in their Ref. 29 (arXiv:1303.3787, Sect. 3.1, text after Eq. 28), and arbitrary order since 2026 (Giarè, arXiv:2610.28608) [src: abstract].
-- **How it fails:** near the end of inflation, before $\epsilon_{1}=1$. In Starobinsky inflation $\epsilon_{2}$ exceeds one at x ≃ 1.83, before the end at x ≃ 0.94 (arXiv:1303.3787) [src: Eqs. 100–101]; in natural inflation $\epsilon_{2}$ and $\epsilon_{3}$ already exceed one when $\epsilon_{1}=1$, so "the few last e-folds may not be properly described in this frame of approximations" [src: Sect. 5.6.2, text after Eq. 252]. The Encyclopaedia names the alternative of determining the power spectrum exactly by a mode-by-mode numerical integration, "for instance using the exact integration routines provided by the FieldInf code" [src: Sect. 2.1].
+- **Assumes:** all Hubble-flow parameters much smaller than one (Martin et al., arXiv:1303.3787) [src: Sect. 3.1, text after Eq. 3.3 (PDF v5)].
+- **Orders in use:** first order gives $n_{\scriptscriptstyle{\mathrm{S}}}=1-2\epsilon_{1}-\epsilon_{2},\quad n_{\scriptscriptstyle{\mathrm{T}}}=-2\epsilon_{1}.$ (arXiv:1303.3787) [src: Eq. 3.28 (PDF v5)]; the Encyclopaedia uses the second-order spectra (Eqs. 3.18–3.25 (PDF v5) of arXiv:1303.3787) for its slow-roll analysis of Planck 2018 + Bicep-Keck, so that all its results are marginalised over the second-order slow-roll parameters (arXiv:1303.3787) [src: Sect. 3.1, text after Eq. 3.31 (PDF v5)]; Planck 2018 X uses the Hubble-flow spectra "to second order" (arXiv:1807.06211) [src: Sect. 4.2]. Third order is known, according to Martin et al. in their Ref. 29 (arXiv:1303.3787, Sect. 3.1, text after Eq. 3.25 (PDF v5)), and arbitrary order since 2026 (Giarè, arXiv:2610.28608) [src: abstract].
+- **How it fails:** near the end of inflation, before $\epsilon_{1}=1$. In Starobinsky inflation $\epsilon_{2}$ exceeds one at x ≃ 1.83, before the end at x ≃ 0.94 (arXiv:1303.3787) [src: Eqs. 4.49–4.50 (PDF v5)]; in natural inflation $\epsilon_{2}$ and $\epsilon_{3}$ already exceed one when $\epsilon_{1}=1$, so "the few last e-folds may not be properly described in this frame of approximations" [src: Sect. 5.6.2, text after Eq. 5.93 (PDF v5)]. The Encyclopaedia names the alternative of determining the power spectrum exactly by a mode-by-mode numerical integration, "for instance using the exact integration routines provided by the FieldInf code" [src: Sect. 2.1].
 - **Referee expects:** arXiv:1303.3787 for the expansions; the order used stated with the data's precision in mind.
 
 ### Horizon crossing and the attractor
@@ -22,7 +22,7 @@ Snapshot: 2026-11-02
 
 ### The number of e-folds at the pivot
 <!-- key: the-number-of-e-folds-at-the-pivot -->
-- **Assumes:** a reheating history, through $\ln R_{\mathrm{rad}}$ or $w_{\rm int}$ (arXiv:1303.3787, Eq. 48; arXiv:1807.06211, Eq. 47).
+- **Assumes:** a reheating history, through $\ln R_{\mathrm{rad}}$ or $w_{\rm int}$ (arXiv:1303.3787, Eq. 3.45 (PDF v5); arXiv:1807.06211, Eq. 3.44 (PDF v5)).
 - **Range:** the window $N_{\rm cmb}\approx 40-60$ of Baumann (arXiv:0907.5424) [src: Eq. 85] or "50<N_{*}<60" used by Planck 2018 X for its first-order $(n_s,r)$ predictions of Fig. 8 (arXiv:1807.06211) [src: Sect. 4.2]; ACT notes that the number of e-folds depends on the highly uncertain reheating history (arXiv:2503.14454) [src: Sect. IV.4, footnote 13].
 - **How it fails:** the verdict on a plateau model can depend on the reheating assumption: Ellis et al. find the Starobinsky model predicting n_s = 0.958–0.963 for reheating temperatures between $100 - 10^{10}$ GeV, and near-instantaneous reheating improving the agreement with the data (arXiv:2510.18656) [src: abstract].
 - **Referee expects:** the reheating assumption stated with every $(n_s,r)$ prediction; arXiv:1303.3787 Sect. 3.2.
@@ -52,13 +52,13 @@ Snapshot: 2026-11-02
 ## Convention traps
 <!-- key: convention-traps -->
 
-- **Direction of N.** Baumann counts N forward in his Eq. 70 and backward from the end in his Eq. 82 (arXiv:0907.5424) [src: Sect. 6.2]; Martin et al. count forward from $N_{\rm ini}$ (arXiv:1303.3787, Eq. 6). `[der]` The sign in front of $d\varepsilon/dN$ follows. See the hub atlas for Kinney's backward convention.
+- **Direction of N.** Baumann counts N forward in his Eq. 70 and backward from the end in his Eq. 82 (arXiv:0907.5424) [src: Sect. 6.2]; Martin et al. count forward from $N_{\rm ini}$ (arXiv:1303.3787, Eq. 3.3 (PDF v5)). `[der]` The sign in front of $d\varepsilon/dN$ follows. See the hub atlas for Kinney's backward convention.
 - **Three meanings of η.** Baumann's second slow-roll parameter η = −φ̈/(Hφ̇) (arXiv:0907.5424, Eq. 73) is not the second Hubble-flow parameter $\epsilon_2$; Martin et al. use η for conformal time (arXiv:1303.3787, Sect. 3.1, text after Eqs. 15 and 16); Kinney's ultra-slow-roll η = 3 is the Hubble slow-roll parameter (arXiv:gr-qc/0503017) [src: abstract]. <!-- num: not a value -->
-- **Three meanings of α.** The α of α-attractors (Kähler curvature, arXiv:1311.0472), the rate-of-roll constant of constant-roll inflation (arXiv:1411.5021, Eq. 7) and the running $\alpha_{\rm S}$ (arXiv:1303.3787, Eq. 30).
+- **Three meanings of α.** The α of α-attractors (Kähler curvature, arXiv:1311.0472), the rate-of-roll constant of constant-roll inflation (arXiv:1411.5021, Eq. 7) and the running $\alpha_{\rm S}$ (arXiv:1303.3787, Eq. 3.27 (PDF v5)).
 - **Pivot scale.** Planck 2018 X compares models at $k=0.002$ Mpc⁻¹ and quotes $r_{0.002}$ (arXiv:1807.06211) [src: Sect. 4.2; abstract]; BICEP/Keck and ACT quote r at 0.05 Mpc⁻¹ (arXiv:2110.00483; arXiv:2503.14454) [src: abstract; Sect. IV.4]. A bound is quoted with its pivot.
-- **Two parametrisations of the same reheating.** $\ln R_{\rm rad}$ with $\overline{w}_{\rm reh}$ (arXiv:1303.3787, Eqs. 44–46) and $w_{\rm int}$, $\rho_{\rm th}$, $g_{\rm th}$ (arXiv:1807.06211, Eq. 47).
+- **Two parametrisations of the same reheating.** $\ln R_{\rm rad}$ with $\overline{w}_{\rm reh}$ (arXiv:1303.3787, Eqs. 3.41–3.43 (PDF v5)) and $w_{\rm int}$, $\rho_{\rm th}$, $g_{\rm th}$ (arXiv:1807.06211, Eq. 47).
 - **Hilltop scale in Planck 2018 X.** The 95% CL limit stated "in the quartic case" is printed with the subscript of the quadratic scale, $\mu_{2}$ (arXiv:1807.06211) [src: Sect. 4.2]; quote it with that caveat.
-- **Planck mass.** The Starobinsky section of the Encyclopaedia uses $M_{\rm g}$, with $M_{\mathrm{g}}\simeq M_{\scriptscriptstyle{\mathrm{Pl}}}$ after inflation (arXiv:1303.3787) [src: Sect. 4.1.3, text after Eq. 99]; reduced and full Planck masses are compared in the hub atlas.
+- **Planck mass.** The Starobinsky section of the Encyclopaedia uses $M_{\rm g}$, with $M_{\mathrm{g}}\simeq M_{\scriptscriptstyle{\mathrm{Pl}}}$ after inflation (arXiv:1303.3787) [src: Sect. 4.1.3, text after Eq. 4.48 (PDF v5)]; reduced and full Planck masses are compared in the hub atlas.
 
 ## Numerical issues
 <!-- key: numerical-issues -->

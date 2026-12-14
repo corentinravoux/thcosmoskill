@@ -70,5 +70,5 @@ Snapshot: 2026-11-03
 | Fuzzy dark matter at $10^{-22}$ eV explains dwarf-galaxy cores | the canonical range is disfavoured at >99.7% by the Lyman-α forest | arXiv:2007.12705 [src: abstract] |
 | Relic-density limits constrain a particle model directly | only within a standard expansion history | arXiv:2104.11488 [src: Sect. 8.1] |
 | Non-resonant sterile neutrinos are a viable warm candidate | "tightly constrained by X-ray searches and structure-formation observations"; resonant production with lepton asymmetries $L \gtrsim 0.5$ reopens parameter space | arXiv:2609.04650 [src: abstract]; arXiv:2507.18752 [src: abstract] |
-| One warm-dark-matter mass bound applies to every non-cold model | transfer-function shapes differ between ultralight, warm and interacting dark matter | arXiv:2507.00705 [src: Sect. V.2, Fig. 4 caption] |
+| One warm-dark-matter mass bound applies to every non-cold model | transfer-function shapes differ between ultralight, warm and interacting dark matter | arXiv:2507.00705 [src: Sect. V.B, Fig. 4 caption] |
 

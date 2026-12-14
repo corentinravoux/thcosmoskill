@@ -19,8 +19,8 @@ Snapshot: 2026-11-02
 ## The speed of tensors after GW170817
 <!-- key: the-speed-of-tensors-after-gw170817 -->
 
-- Bound used in the theory literature: $-3\times 10^{-15}<c_{\rm GW}-1<7\times 10^{-16}.$ (arXiv:1901.07183) [src: Eq. 122], from the nearly simultaneous detection of GW170817 and GRB 170817A [src: Sect. 4.2]. Kobayashi notes that gravitational Cherenkov radiation gives a lower bound on $c_{\rm GW}$ that can be tighter, at frequencies much higher than LIGO's [src: Sect. 4.2, footnote 5].
-- Consequences in Horndeski theory: $G_{4X}=0$ and $G_{5}=0$ (arXiv:1901.07183) [src: Eq. 124]; in DHOST: $A_{1}=0$, all cubic DHOST excluded [src: Sect. 4.2, text after Eq. 127].
+- Bound used in the theory literature: $-3\times 10^{-15}<c_{\rm GW}-1<7\times 10^{-16}.$ (arXiv:1901.07183) [src: Eq. 118 (PDF v2)], from the nearly simultaneous detection of GW170817 and GRB 170817A [src: Sect. 4.2]. Kobayashi notes that gravitational Cherenkov radiation gives a lower bound on $c_{\rm GW}$ that can be tighter, at frequencies much higher than LIGO's [src: Sect. 4.2, footnote 5].
+- Consequences in Horndeski theory: $G_{4X}=0$ and $G_{5}=0$ (arXiv:1901.07183) [src: Eq. 120 (PDF v2)]; in DHOST: $A_{1}=0$, all cubic DHOST excluded [src: Sect. 4.2, text after Eq. 123 (PDF v2)].
 - Graviton decay: the operator $\frac12 \tilde m_4^2(t)\,\delta g^{00}\,({}^{(3)}R+\delta K_\mu^\nu\delta K^\mu_\nu-\delta K^2)$ makes the decay γ → ππ large, so observations force $\tilde m_4=0$, equivalently $\alpha_{\rm H}=0$ (Creminelli et al. 2018, arXiv:1809.03484) [src: abstract]. <!-- eq: notation -->
 
 - Ezquiaga & Zumalacárregui quote |c_g/c − 1| ≤ 5·10⁻¹⁶ from GW170817 and its counterparts, which eliminates late-universe applications of the covariant Galileon and of its Horndeski and most beyond-Horndeski generalisations; three routes remain: the simplest Horndeski terms, a conformal transformation preserving the causal structure, and a background-independent compensation of the terms that modify $c_g$ (arXiv:1710.05901) [src: abstract].
@@ -65,7 +65,7 @@ As quoted by the Euclid review (secondary; go to the primary paper first):
 | 2011 | Generalised Galileons equal Horndeski | arXiv:1103.3260; arXiv:1105.5723 [src: abstracts] | standard |
 | 2012–2014 | EFT of dark energy; α basis | arXiv:1210.0201; arXiv:1404.3713 [src: abstracts] | standard language of fits |
 | 2014–2015 | Beyond Horndeski (GLPV); DHOST classification | arXiv:1404.6495; arXiv:1510.06930 [src: abstracts] | restricted by GW170817 and graviton decay |
-| 2017 | GW170817: $c_g$ equal to c within the bound of Eq. 122 of arXiv:1901.07183 | arXiv:1710.05877; arXiv:1710.05901; arXiv:1710.06394 [src: abstracts] | standing; cutoff caveat (arXiv:1806.09417) |
+| 2017 | GW170817: $c_g$ equal to c within the bound of Eq. 118 (PDF v2) of arXiv:1901.07183 | arXiv:1710.05877; arXiv:1710.05901; arXiv:1710.06394 [src: abstracts] | standing; cutoff caveat (arXiv:1806.09417) |
 | 2017 | Cubic Galileon in 7.8σ tension with ISW | arXiv:1707.02263 [src: abstract] | standing |
 | 2018 | Graviton decay forces $\alpha_{\rm H}=0$ | arXiv:1809.03484 [src: abstract] | standing; Vainshtein beyond spherical symmetry questioned in 2026 (arXiv:2607.09098) |
 | 2011 | Algebraic f(T) not locally Lorentz invariant, extra degrees of freedom | arXiv:1010.1041 [src: abstract] | addressed by the covariant formulation with a spin connection (arXiv:2106.13793, Sect. 5.3.1); strong-coupling questions remain (arXiv:2405.14184) |
@@ -80,4 +80,4 @@ As quoted by the Euclid review (secondary; go to the primary paper first):
 
 - The primary sources of the $\mu_0$, $\Sigma_0$, $\alpha_{\rm B,0}$, $\lvert f_{R0}\rvert$, $\Omega_{\rm rc}$ and $\epsilon_{2,0}$ bounds were not read; the values are quoted from the Euclid review (arXiv:2512.09748) and flagged `[sec]`.
 - DESI DR1 and DR2 collaboration papers on modified gravity were not read in this run; measured μ–Σ values belong to cosmoskill `cosmo-dark-energy-modified-gravity`.
-- The LIGO–Virgo GW170817 papers were not read; the bound on $c_g$ is quoted from Kobayashi (arXiv:1901.07183, Eq. 122) and from Ezquiaga & Zumalacárregui (arXiv:1710.05901, abstract).
+- The LIGO–Virgo GW170817 papers were not read; the bound on $c_g$ is quoted from Kobayashi (arXiv:1901.07183, Eq. 118 (PDF v2)) and from Ezquiaga & Zumalacárregui (arXiv:1710.05901, abstract).

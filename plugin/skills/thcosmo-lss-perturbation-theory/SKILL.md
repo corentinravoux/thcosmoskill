@@ -64,7 +64,7 @@ an equation or a number enters a manuscript.
 
 - Copying $F_2$ or $G_2$ from Ivanov's Eq. 28 (dipole coefficient one instead of one half), or $P_{13}$ from his Eq. 32 (printed with the second-order field in place of the third); quote Bernardeau et al. (arXiv:astro-ph/0112551) [src: Eqs. 45–46, 165–166]. <!-- num: not a value -->
 - Moving a loop coefficient between papers with different Fourier conventions without the factors of $2\pi$. <!-- num: not a value -->
-- Quoting a tidal bias without its operator: the co-evolution value is $-2/7$ of $b_1-1$ for $b_s$ in velocileptors and $-4/7$ for $b_{s^2}$ in FOLPS (Maus et al. 2024, arXiv:2404.07272) [src: Sect. 3.5, Eqs. 15–16]. <!-- num: not a value -->
+- Quoting a tidal bias without its operator: the co-evolution value is $-2/7$ of $b_1-1$ for $b_s$ in velocileptors and $-4/7$ for $b_{s^2}$ in FOLPS (Maus et al. 2024, arXiv:2404.07272) [src: Sect. 3.5, Eqs. 3.15–3.16 (PDF v4)]. <!-- num: not a value -->
 - Using the Eulerian bias b where the Lagrangian $b_L=b-1$ enters the PNG term (arXiv:0710.4560) [src: Eqs. 8–9]. <!-- num: not a value -->
 - Using a phenomenological FoG damping and quoting percent-level growth: Taruya et al. estimate 1–2% systematic errors on distances and about 5% on the growth rate from such models (arXiv:1006.0699) [src: abstract] (forecast).
 - Assuming the universality relation b_φ = 2δ_c(b_1 − 1) for any galaxy sample (arXiv:2607.18229, arXiv:2009.06622) [src: abstracts]. <!-- num: not a value -->

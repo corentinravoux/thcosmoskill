@@ -27,7 +27,7 @@ Snapshot: 2026-12-10
 
 ### Szekeres and Swiss-cheese models
 <!-- key: szekeres-and-swiss-cheese-models -->
-- **Defining equations:** the Szekeres metric (arXiv:1102.1449, Eqs. 1–6; `references/formalism.md`); in the Szekeres Swiss-cheese model of Bolejko & Célérier, "we match the Szekeres inhomogeneity (holes) to the Friedmann background (cheese)" (arXiv:1005.2584) [src: Sect. II.3, first paragraph].
+- **Defining equations:** the Szekeres metric (arXiv:1102.1449, Eqs. 1–6; `references/formalism.md`); in the Szekeres Swiss-cheese model of Bolejko & Célérier, "we match the Szekeres inhomogeneity (holes) to the Friedmann background (cheese)" (arXiv:1005.2584) [src: Sect. II.C, first paragraph].
 - **Parameters:** for the axially symmetric Szekeres model proposed as a model of the local universe, "three metric functions to be fitted to data between the observer and the transition to homogeneity", expanded in Chebyshev polynomials truncated "after the second order terms", leaving "nine constant parameters: six for the metric functions, plus the observer's location and the cosmological constant" (Célérier 2026, arXiv:2604.16160) [src: abstract].
 - **Predictions:** for supernova dimming in Szekeres Swiss cheese, "one cannot fully explain the dimming of the supernovae using small scale ~50 Mpc inhomogeneities. To fit successfully the data we need structures of order of 500 Mpc size or larger. However, this result might be an artifact due to the use of axial light rays in axially symmetric models" (Bolejko & Célérier 2010, arXiv:1005.2584) [src: abstract].
 - **Consistency:** none found in this run.

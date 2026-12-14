@@ -35,7 +35,7 @@ Snapshot: 2026-11-03
 ### Maxwell–Boltzmann statistics, no back-reaction, constant degrees of freedom
 <!-- key: maxwell-boltzmann-statistics-no-back-reaction -->
 
-- What it assumes: Eq. 7 of Bernal et al. neglects the back-reaction term, valid "if the initial DM number density is small compared to the equilibrium number density", and uses Maxwell–Boltzmann statistics for the parent; Eq. 8 assumes the number of relativistic degrees of freedom "remains constant during DM production" (arXiv:1706.07442) [src: Sect. 3.3, text around Eqs. 7–8].
+- What it assumes: Eq. 3.7 (PDF v2) of Bernal et al. neglects the back-reaction term, valid "if the initial DM number density is small compared to the equilibrium number density", and uses Maxwell–Boltzmann statistics for the parent; Eq. 3.8 (PDF v2) assumes the number of relativistic degrees of freedom "remains constant during DM production" (arXiv:1706.07442) [src: Sect. 3.3, text around Eqs. 3.7–3.8 (PDF v2)].
 - How it fails: if the initial abundance was not negligible, the coupling of Eq. 10 is only an upper bound [src: Sect. 3.3, text after Eq. 10]; with non-renormalisable operators the yield is ultraviolet-dominated (arXiv:1410.6157) [src: abstract]; with $T_R$ below the dark-matter mass production is Boltzmann-suppressed and the coupling must be larger (arXiv:2306.13061) [src: abstract].
 - Cite: Hall et al. (arXiv:0911.1120) for the mechanism; Bernal et al. (arXiv:1706.07442) for the review.
 
@@ -63,20 +63,20 @@ Snapshot: 2026-11-03
 <!-- key: the-fuzzy-dark-matter-transfer-function-fit -->
 
 - What it assumes: a single free scalar that is all the dark matter; the fit was found "numerically" (arXiv:astro-ph/0003365) [src: text before Eq. 8].
-- How it fails: mixed, self-interacting or multi-field models (arXiv:2507.00705) [src: abstract]; precise work uses axionCAMB, axionECAMB or AxiCLASS (arXiv:2507.00705) [src: Sect. V.2].
+- How it fails: mixed, self-interacting or multi-field models (arXiv:2507.00705) [src: abstract]; precise work uses axionCAMB, axionECAMB or AxiCLASS (arXiv:2507.00705) [src: Sect. V.B].
 - Trap: the 2025 review prints the fit with $T^{2}$ and $m_{22}^{-1/18}$ (arXiv:2507.00705, Eq. 78); the original is $T_{\rm F}$ with $m_{22}^{1/18}$ (arXiv:astro-ph/0003365, Eq. 8). See `formalism.md`.
 
 ### Interacting dark matter as a fluid
 <!-- key: interacting-dark-matter-as-a-fluid -->
 
-- What it assumes: Maxwellian velocity distributions for dark matter and baryons and a drag term proportional to the velocity difference (arXiv:1801.08609) [src: Sect. III.1].
+- What it assumes: Maxwellian velocity distributions for dark matter and baryons and a drag term proportional to the velocity difference (arXiv:1801.08609) [src: Sect. III.A].
 - How it fails: for operators with strong velocity dependence the temperature and velocity evolution matter (arXiv:1801.08609) [src: abstract].
 
 ## Convention traps
 <!-- key: convention-traps -->
 
 - Self-conjugate versus non-self-conjugate dark matter: the unitarity bound differs, 140 TeV against below 100 TeV (arXiv:1904.11503) [src: abstract], and so does the thermal cross-section quoted by different papers.
-- $m_{\rm pl}$ in Safdi's lectures is the reduced Planck mass (arXiv:2303.02169) [src: Sect. 3.1]; Bernal et al. write $M_{\rm P}$ in Eqs. 9 and 13 (arXiv:1706.07442). `[der]` Check which Planck mass enters a numerical coefficient before combining formulas from different papers.
+- $m_{\rm pl}$ in Safdi's lectures is the reduced Planck mass (arXiv:2303.02169) [src: Sect. 3.1]; Bernal et al. write $M_{\rm P}$ in Eqs. 3.9 and 3.13 (PDF v2) (arXiv:1706.07442). `[der]` Check which Planck mass enters a numerical coefficient before combining formulas from different papers.
 - Safdi writes the scale factor R and the axion field a; Hu et al. write the scale factor a (arXiv:2303.02169, Eq. 60; arXiv:astro-ph/0003365, Eq. 2). <!-- num: not a value -->
 - Thermal-relic and sterile-neutrino warm masses are different numbers for the same suppression (arXiv:astro-ph/0501562) [src: Eq. 5]; a "keV bound" must say which mass.
 - Free-streaming scale: "there exist different definitions" (arXiv:astro-ph/0501562) [src: Sect. II, text after Eq. 3].

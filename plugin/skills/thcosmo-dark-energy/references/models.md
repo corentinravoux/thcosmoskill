@@ -9,16 +9,16 @@ Snapshot: 2026-11-03
 
 ### Exponential quintessence
 <!-- key: exponential-quintessence -->
-- **Defining equations:** $V(\phi)=V_{0}e^{-\kappa\lambda\phi}\,.$ (arXiv:hep-th/0603057) [src: Eq. 191].
+- **Defining equations:** $V(\phi)=V_{0}e^{-\kappa\lambda\phi}\,.$ (arXiv:hep-th/0603057) [src: Eq. 182 (PDF v3)].
 - **Parameters:** the slope λ.
-- **Predictions:** late-time attractor field-dominated with $w_{\rm eff}=w_{\phi}=-1+\lambda^{2}/3$, accelerating for $\lambda^{2}<2$ (arXiv:hep-th/0603057) [src: Sect. VI.2.1, inline, text after Eq. 196]; for λ² > 3γ a scaling attractor that does not accelerate [src: Table I; Sect. VI.2.1]. Two fields with double-exponential potentials allow "the system as a whole to emulate the dynamics of a single field with a shallower potential", so that fields that "individually cannot drive cosmic acceleration" can collectively do so (Alestas et al., arXiv:2510.21627) [src: abstract].
+- **Predictions:** late-time attractor field-dominated with $w_{\rm eff}=w_{\phi}=-1+\lambda^{2}/3$, accelerating for $\lambda^{2}<2$ (arXiv:hep-th/0603057) [src: Sect. VI.B.1, inline, text after Eq. 187 (PDF v3)]; for λ² > 3γ a scaling attractor that does not accelerate [src: Table I; Sect. VI.B.1]. Two fields with double-exponential potentials allow "the system as a whole to emulate the dynamics of a single field with a shallower potential", so that fields that "individually cannot drive cosmic acceleration" can collectively do so (Alestas et al., arXiv:2510.21627) [src: abstract].
 - **Consistency:** Andriot reviews quintessence from string theory, "focusing on single-field exponential models" (arXiv:2603.25797) [src: abstract]; the proposed swampland criterion |∇V| ≥ c·V "forbids dS vacua" (arXiv:1806.08362) [src: abstract]; reply: none found in this run (see `thcosmo-fundamental-theory`).
 - **Observational status:** two-field model with Planck 2018 shift parameters, DESI DR2 BAO and DES Y5 SN Ia: Δln B ∼ 4 against flat ΛCDM, "moderate evidence against the latter", with "the central values of the two slopes of the exponential potentials" "both close to 1" (arXiv:2510.21627) [src: abstract].
 - **Status date:** 2026-11-03
 
 ### Inverse power-law (tracker) quintessence
 <!-- key: inverse-power-law-tracker-quintessence -->
-- **Defining equations:** $V(\phi)=\frac{M^{4+\alpha}}{\phi^{\alpha}}\,,$ the potential of the original quintessence models (arXiv:hep-th/0603057) [src: Eq. 112].
+- **Defining equations:** $V(\phi)=\frac{M^{4+\alpha}}{\phi^{\alpha}}\,,$ the potential of the original quintessence models (arXiv:hep-th/0603057) [src: Eq. 109 (PDF v3)].
 - **Parameters:** M and α.
 - **Predictions:** tracker fields, introduced "to avoid this initial conditions problem" (arXiv:astro-ph/9812313) [src: abstract]; freezing behaviour, "initially w>-1 and w'<0", as the field slows (arXiv:astro-ph/0505494) [src: text after Fig. 1; Fig. 2 caption].
 - **Consistency:** trackers "depend sensitively on the shape of the potential over the entire range of evolution of" φ (arXiv:0712.3450) [src: Sect. V]; reply: none found.
@@ -48,10 +48,10 @@ Snapshot: 2026-11-03
 
 ### k-essence (attractor k-essence)
 <!-- key: k-essence-attractor-k-essence -->
-- **Defining equations:** $S=\int{\rm d}^{4}x\sqrt{-g}\,p(\phi,X)\,,$ with $p(\phi,X)=f(\phi)\hat{p}(X)\,.$ (arXiv:hep-th/0603057) [src: Eqs. 115–116].
+- **Defining equations:** $S=\int{\rm d}^{4}x\sqrt{-g}\,p(\phi,X)\,,$ with $p(\phi,X)=f(\phi)\hat{p}(X)\,.$ (arXiv:hep-th/0603057) [src: Eqs. 112–113 (PDF v3)].
 - **Parameters:** the functions f and $\hat{p}$.
 - **Predictions:** "a dynamical attractor solution" makes k-essence "act as a cosmological constant only at the onset of matter-domination", after which it "overtakes the matter density and induces cosmic acceleration at about the present epoch" (Armendariz-Picon et al., arXiv:astro-ph/0006373) [src: abstract]; sound speed $c_{s}^{2}\equiv\frac{p_{,X}}{\rho_{,X}}$ (arXiv:hep-th/0603057) [src: Eq. 147].
-- **Consistency:** stability needs $\xi_1>0$, $\xi_2\geq 0$ (arXiv:hep-th/0603057) [src: Eq. 145]; for $p=-X+X^2$, at X ≥ 1/2 "the system is completely stable at the quantum level", but the small dark-energy density gives $|X|\gg X^2$, "in which case one can not ensure the stability of quantum fluctuations" [src: Sect. V.5, text after Eq. 147]. Reply: none found in this run.
+- **Consistency:** stability needs $\xi_1>0$, $\xi_2\geq 0$ (arXiv:hep-th/0603057) [src: Eq. 145]; for $p=-X+X^2$, at X ≥ 1/2 "the system is completely stable at the quantum level", but the small dark-energy density gives $|X|\gg X^2$, "in which case one can not ensure the stability of quantum fluctuations" [src: Sect. V.E, text after Eq. 147]. Reply: none found in this run.
 - **Observational status:** no dedicated 2025–2026 constraint read in this run.
 - **Status date:** 2026-11-03
 
@@ -66,10 +66,10 @@ Snapshot: 2026-11-03
 
 ### Phantom scalar field
 <!-- key: phantom-scalar-field -->
-- **Defining equations:** Lagrangian $p=-X-V(\phi)$ (arXiv:hep-th/0603057) [src: Sect. V.5, text after Eq. 147]; ε = −1 in Eqs. 179–189 [src: Eq. 179].
+- **Defining equations:** Lagrangian $p=-X-V(\phi)$ (arXiv:hep-th/0603057) [src: Sect. V.E, text after Eq. 147]; ε = −1 in Eqs. 170–180 (PDF v3) [src: Eq. 170 (PDF v3)].
 - **Parameters:** the potential V.
 - **Predictions:** w < −1 (arXiv:astro-ph/9908168) [src: abstract]; a Big Rip in finite time for a phantom density that grows without bound (arXiv:astro-ph/0302506) [src: abstract].
-- **Consistency:** quantum-mechanically unstable ghost (arXiv:hep-th/0603057) [src: Sect. V.5]; bounds on the cutoff of a ghost effective theory, "assuming only that ghosts interact at least gravitationally", Λ < 3 MeV (arXiv:hep-ph/0311312) [src: abstract]; reply: a negative kinetic term "does not necessarily lead to inconsistencies" with suitable higher-order kinetic terms (ghost condensate) (arXiv:hep-th/0603057) [src: Sect. V.5, text after Eq. 147].
+- **Consistency:** quantum-mechanically unstable ghost (arXiv:hep-th/0603057) [src: Sect. V.E]; bounds on the cutoff of a ghost effective theory, "assuming only that ghosts interact at least gravitationally", Λ < 3 MeV (arXiv:hep-ph/0311312) [src: abstract]; reply: a negative kinetic term "does not necessarily lead to inconsistencies" with suitable higher-order kinetic terms (ghost condensate) (arXiv:hep-th/0603057) [src: Sect. V.E, text after Eq. 147].
 - **Observational status:** in GR a phantom equation of state is "unphysical" and the DESI crossing is "an artifact of a parametrization", per Dinda & Maartens (arXiv:2504.15190) [src: abstract]; see `open-questions.md`.
 - **Status date:** 2026-11-03
 
@@ -111,17 +111,17 @@ Status as an H0 solution: `thcosmo-tensions-model-building` (planned). The cards
 ### Axion-like early dark energy
 <!-- key: axion-like-early-dark-energy -->
 - **Defining equations:** $V(\theta)=m^{2}f^{2}[1-\cos(\theta)]^{n},$ (arXiv:2302.09032) [src: Eq. 6].
-- **Parameters:** m, f, n and $\theta_i$; "it is now conventional to trade" m and f for $z_c$ and $f_{\rm EDE}(z_c)$ (arXiv:2302.09032) [src: Sect. III.1].
-- **Predictions:** a component that does not dilute before $a_c$ and dilutes as $a^{-3(1+w_f)}$ after (arXiv:2302.09032) [src: Eq. 21; Sect. IV.1].
-- **Consistency:** the potential is "a toy potential" that "may be generated by higher-order instanton corrections that require fine-tuning to cancel the leading contributions, or through the interaction of an axion and a dilaton and is therefore non-generic" (arXiv:2302.09032) [src: Sect. III.1]; generating it from an instanton expansion with the leading terms vanished "is generically hard to achieve" [src: Sect. VII.2]; "the near-Planckian field excursions favored in the analysis may run into problems with the weak-gravity conjecture", and, "for models not protected by approximate shift-symmetries like the axion-like model", radiative corrections give lower-order terms that scale as $\phi^2$, which "may dominate the dynamics of the model, slowing the dilution of the field"; with a quadratic term added to the axEDE potential, "the resolution to the Hubble tension is unspoiled as long as" $m_b/m_a\lesssim 10^{-4}$ [src: Sect. VII.2, footnote 26]; a "why then" coincidence problem [src: Sect. VII.1]. Reply: "recent works have paved the way to embed this potential in a string-theory framework", with model-building challenges "not particularly different" from those of inflation, dark energy or fuzzy dark matter (as summarised in arXiv:2302.09032) [sec: Sect. III.1].
+- **Parameters:** m, f, n and $\theta_i$; "it is now conventional to trade" m and f for $z_c$ and $f_{\rm EDE}(z_c)$ (arXiv:2302.09032) [src: Sect. III.A].
+- **Predictions:** a component that does not dilute before $a_c$ and dilutes as $a^{-3(1+w_f)}$ after (arXiv:2302.09032) [src: Eq. 21; Sect. IV.A].
+- **Consistency:** the potential is "a toy potential" that "may be generated by higher-order instanton corrections that require fine-tuning to cancel the leading contributions, or through the interaction of an axion and a dilaton and is therefore non-generic" (arXiv:2302.09032) [src: Sect. III.A]; generating it from an instanton expansion with the leading terms vanished "is generically hard to achieve" [src: Sect. VII.B]; "the near-Planckian field excursions favored in the analysis may run into problems with the weak-gravity conjecture", and, "for models not protected by approximate shift-symmetries like the axion-like model", radiative corrections give lower-order terms that scale as $\phi^2$, which "may dominate the dynamics of the model, slowing the dilution of the field"; with a quadratic term added to the axEDE potential, "the resolution to the Hubble tension is unspoiled as long as" $m_b/m_a\lesssim 10^{-4}$ [src: Sect. VII.B, footnote 26]; a "why then" coincidence problem [src: Sect. VII.1]. Reply: "recent works have paved the way to embed this potential in a string-theory framework", with model-building challenges "not particularly different" from those of inflation, dark energy or fuzzy dark matter (as summarised in arXiv:2302.09032) [sec: Sect. III.A].
 - **Observational status:** SPT + ACT + Planck: $f_{\rm EDE}<0.070$ at 95% CL; adding DESI: $f_{\rm EDE}\,=\, 0.055^{+0.024}_{-0.047}$ at 68% CL, a "weak preference", the shift being "a manifestation of the discrepancy currently present between DESI and CMB experiments" in ΛCDM (SPT-3G D1, arXiv:2507.23355) [src: abstract]. Details: `thcosmo-tensions-model-building`.
 - **Status date:** 2026-11-03
 
 ### New early dark energy (cold and hot NEDE)
 <!-- key: new-early-dark-energy-cold-and-hot-nede -->
 - **Defining equations:** $V(\psi,\phi)=\frac{\lambda}{4}\psi^{4}+\frac{1}{2}\beta M^{2}\psi^{2}-\frac{1}{3}\alpha M\psi^{3}+\frac{1}{2}m^{2}\phi^{2}+\frac{1}{2}\gamma\phi^{2}\psi^{2}.$ (arXiv:2302.09032) [src: Eq. 10].
-- **Parameters:** couplings λ, β, α, γ, masses M and m; phenomenologically $f_{\rm NEDE}(z_*)$ (arXiv:2302.09032) [src: Sect. III.4].
-- **Predictions:** a first-order phase transition with a short percolation phase; the trigger sets the initial conditions of the decaying NEDE fluid (arXiv:2302.09032) [src: Sect. III.4]. Hot NEDE with dark SU(N) → SU(N−1) breaking, a dark-matter multiplet interacting with dark radiation, and "dark radiation matter decoupling" (Garny et al., arXiv:2508.03795) [src: abstract].
+- **Parameters:** couplings λ, β, α, γ, masses M and m; phenomenologically $f_{\rm NEDE}(z_*)$ (arXiv:2302.09032) [src: Sect. III.D].
+- **Predictions:** a first-order phase transition with a short percolation phase; the trigger sets the initial conditions of the decaying NEDE fluid (arXiv:2302.09032) [src: Sect. III.D]. Hot NEDE with dark SU(N) → SU(N−1) breaking, a dark-matter multiplet interacting with dark radiation, and "dark radiation matter decoupling" (Garny et al., arXiv:2508.03795) [src: abstract].
 - **Consistency:** none found in this run.
 - **Observational status:** the hot NEDE–DRMD authors report agreement with SH0ES at 1.4σ against 5.7σ in ΛCDM with Planck 2018, Pantheon+ and DESI DR2 BAO (arXiv:2508.03795) [src: abstract]; not independently assessed here.
 - **Status date:** 2026-11-03
@@ -170,7 +170,7 @@ Chosen by their weight in the CosmoVerse white paper (arXiv:2504.01669, v3, Sect
 ## Not verified
 <!-- key: not-verified -->
 
-- Tachyon, dilatonic ghost-condensate and assisted quintessence models (arXiv:hep-th/0603057, Sects. V.3, V.5, VIII.3): listed in the review, not carded.
+- Tachyon, dilatonic ghost-condensate and assisted quintessence models (arXiv:hep-th/0603057, Sects. V.C, V.5, VIII.3): listed in the review, not carded.
 - Emergent dark energy variants, vacuum metamorphosis and the other late-time models of arXiv:2504.01669, Sects. 4.2.1.f–h: not read.
 - The 2025–2026 observational status of k-essence, Chaplygin gas, holographic dark energy and tracker quintessence: no dedicated paper read.
 - Bound Dark Energy (arXiv:2601.08943) is cited in `results.md` from its abstract only; no card.

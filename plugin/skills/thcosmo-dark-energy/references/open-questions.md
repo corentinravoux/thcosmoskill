@@ -10,7 +10,7 @@ Snapshot: 2026-11-03
 ### How large is the cosmological-constant problem, and is it solved by any mechanism?
 <!-- key: how-large-is-the-cosmological-constant-problem -->
 
-- Size: the "commonly cited discrepancy of 120 orders of magnitude" rests on "an estimate that does not account for regularization and renormalization", while "fundamental principles of quantum field theory nevertheless lead to a huge mismatch" (arXiv:2606.20778) [src: abstract]; Martin's renormalised free-field estimate gives "something like 54 orders of magnitude" (arXiv:1205.3365) [src: Sect. X.2].
+- Size: the "commonly cited discrepancy of 120 orders of magnitude" rests on "an estimate that does not account for regularization and renormalization", while "fundamental principles of quantum field theory nevertheless lead to a huge mismatch" (arXiv:2606.20778) [src: abstract]; Martin's renormalised free-field estimate gives "something like 54 orders of magnitude" (arXiv:1205.3365) [src: Sect. X.B].
 - Sequestering: Kaloper & Padilla make the dimensional parameters of the matter sector functionals of the 4-volume, which "completely sequesters from gravity all of the vacuum energy from a matter sector, including all loop corrections"; for these parameters to be nonzero "the universe should be finite in spacetime", w_DE ≃ −1 is "a transient", and the universe "will collapse in the future" (arXiv:1309.6562) [src: abstract]. A 2026 variant obtains a sequestering-like global constraint from a lapse function in a 5d anisotropic theory, with radiative contributions "cancelled at all orders" (Khoury, Muntz & Padilla, arXiv:2604.08659) [src: abstract].
 - Unimodular gravity de-gravitates the vacuum energy but "traditionally trades the problem of vacuum energy for a fine-tuning of initial conditions" (Kaplan & Rajendran, arXiv:2511.12897) [src: abstract].
 - Relaxation: "because relaxation is not confined to the vacuum energy alone it can have consequences for the rest of low-energy physics", suppressing "'slow' physics" relative to a timescale set by the relaxon mass; in "yoga" relaxation models conventional QCD axions "are unlikely to remain viable in their standard form" (van de Bruck, Burgess & Smith, arXiv:2603.20008) [src: abstract].
@@ -40,7 +40,7 @@ Snapshot: 2026-11-03
 
 - A first-principles interaction kernel Q: "in the absence of a fundamental theory the quantity Q cannot be derived from first principles" (arXiv:1603.08299) [src: Sect. 2.1].
 - The vacuum energy beyond free fields and flat space: Martin's estimate is for a free theory (arXiv:1205.3365) [src: abstract]; expanding-universe ambiguities (choice of vacuum, comoving or physical cut-off) remain (arXiv:2606.20778) [src: abstract].
-- A UV completion of the axion-like early-dark-energy potential, which "suffers from fine-tuning issues that makes it challenging to embed in a UV-complete theory" (arXiv:2302.09032) [src: Sect. VII.2].
+- A UV completion of the axion-like early-dark-energy potential, which "suffers from fine-tuning issues that makes it challenging to embed in a UV-complete theory" (arXiv:2302.09032) [src: Sect. VII.B].
 - Scalar-field realisations of sign-switching histories: of the three histories reconstructed, "the exact Ladder" "has no ordinary classical realization in the adopted one-field action" (arXiv:2609.09261) [src: abstract].
 
 ## What next data or calculations will decide
@@ -55,8 +55,8 @@ Snapshot: 2026-11-03
 <!-- key: stale-claims-and-misconceptions -->
 
 - "The vacuum energy is 120 (or 122) orders of magnitude too large": an estimate "that does not account for regularization and renormalization" (arXiv:2606.20778, abstract); Martin's renormalised free-field value is "far from being 122 orders of magnitude larger than the critical energy density" (arXiv:1205.3365, abstract).
-- "Dynamical dark energy solves the cosmological-constant problem": it does not (arXiv:hep-th/0603057, Sect. IV.2; arXiv:1205.3365, Sect. X.2).
-- "A CPL fit crossing w = −1 shows phantom dark energy": a canonical field "ranges in the region" −1 ≤ w ≤ 1 (arXiv:hep-th/0603057, Sect. V.1); thawing quintessence with curvature "can fit the recent data as well" (arXiv:2504.15190) and KMIX "may account for the DESI preference without invoking true phantom behavior" (arXiv:2511.23463) [src: abstracts].
+- "Dynamical dark energy solves the cosmological-constant problem": it does not (arXiv:hep-th/0603057, Sect. IV.B; arXiv:1205.3365, Sect. X.B).
+- "A CPL fit crossing w = −1 shows phantom dark energy": a canonical field "ranges in the region" −1 ≤ w ≤ 1 (arXiv:hep-th/0603057, Sect. V.A); thawing quintessence with curvature "can fit the recent data as well" (arXiv:2504.15190) and KMIX "may account for the DESI preference without invoking true phantom behavior" (arXiv:2511.23463) [src: abstracts].
 - "Dynamical dark energy after DESI eases the H0 tension": ω(z) > −1 "drives H0 towards lower values rather than higher ones" (arXiv:2512.10585) [src: Sect. V].
 - "Constant-w interacting fluids are fine at the background level, so they are viable": they can be unstable at the perturbation level (arXiv:0804.0232) [src: abstract].
 

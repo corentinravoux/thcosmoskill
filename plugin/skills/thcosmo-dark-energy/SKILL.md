@@ -7,7 +7,7 @@ description: Use when deriving, checking or reviewing dark-energy theory within 
 
 Snapshot 2026-11-03. Every equation and number names its paper and
 the place it was read; no equation or number is derived by an agent.
-Conventions: Copeland, Sami & Tsujikawa use the full Planck mass m_pl = 1.22 × 10¹⁹ GeV (arXiv:hep-th/0603057) [src: Sect. IV.2, text after Eq. 69], a mostly-plus signature and X ≡ −(1/2)(∇φ)² [src: Sect. V.2, text before Eq. 115]; the sign of the dark-sector coupling Q differs between reviews (arXiv:2606.21826, Eqs. 3–4; arXiv:1603.08299, Eqs. 12–13). <!-- num: not a value --> Re-read the cited paper before
+Conventions: Copeland, Sami & Tsujikawa use the full Planck mass m_pl = 1.22 × 10¹⁹ GeV (arXiv:hep-th/0603057) [src: Sect. IV.B, text after Eq. 66 (PDF v3)], a mostly-plus signature and X ≡ −(1/2)(∇φ)² [src: Sect. V.2, text before Eq. 112 (PDF v3)]; the sign of the dark-sector coupling Q differs between reviews (arXiv:2606.21826, Eqs. 3–4; arXiv:1603.08299, Eqs. 12–13). <!-- num: not a value --> Re-read the cited paper before
 an equation or a number enters a manuscript.
 
 ## File map
@@ -28,16 +28,16 @@ an equation or a number enters a manuscript.
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->
 
-- Cut-off estimate: $\rho_{\rm vac}\approx\frac{k_{\rm max}^{4}}{16\pi^{2}}\,.$ with $k_{\rm max}=m_{\rm pl}$ gives $\rho_{\rm vac}\approx 10^{74}\,{\rm GeV}^{4}\,,$ against $\rho_\Lambda\approx 10^{-47}$ GeV⁴ (arXiv:hep-th/0603057) [src: Eqs. 67, 69, 70]; the renormalised Standard-Model estimate gives "something like 54 orders of magnitude" (arXiv:1205.3365) [src: Sect. X.2].
-- Dynamical dark energy does not solve the Λ problem: the vacuum energy is assumed zero "due to some as yet unknown mechanism" (arXiv:hep-th/0603057) [src: Sect. IV.2].
-- A canonical field has $-1\leq w_{\phi}\leq 1$ (arXiv:hep-th/0603057) [src: Sect. V.1, text after Eq. 106]; for an exponential potential the field-dominated attractor has $w_{\phi}=-1+\lambda^{2}/3$ and accelerates for $\lambda^{2}<2$ [src: Sect. VI.2.1, inline, text after Eq. 196].
+- Cut-off estimate: $\rho_{\rm vac}\approx\frac{k_{\rm max}^{4}}{16\pi^{2}}\,.$ with $k_{\rm max}=m_{\rm pl}$ gives $\rho_{\rm vac}\approx 10^{74}\,{\rm GeV}^{4}\,,$ against $\rho_\Lambda\approx 10^{-47}$ GeV⁴ (arXiv:hep-th/0603057) [src: Eqs. 64, 66, 67 (PDF v3)]; the renormalised Standard-Model estimate gives "something like 54 orders of magnitude" (arXiv:1205.3365) [src: Sect. X.B].
+- Dynamical dark energy does not solve the Λ problem: the vacuum energy is assumed zero "due to some as yet unknown mechanism" (arXiv:hep-th/0603057) [src: Sect. IV.B].
+- A canonical field has $-1\leq w_{\phi}\leq 1$ (arXiv:hep-th/0603057) [src: Sect. V.A, text after Eq. 103 (PDF v3)]; for an exponential potential the field-dominated attractor has $w_{\phi}=-1+\lambda^{2}/3$ and accelerates for $\lambda^{2}<2$ [src: Sect. VI.B.1, inline, text after Eq. 187 (PDF v3)].
 - Thawing fields start at w ≈ −1 with w' > 0, while a freezing field "slows down and creeps to a halt as it comes to dominate the universe" (Caldwell & Linder, arXiv:astro-ph/0505494) [src: text after Fig. 1]; the results indicate "a desired measurement resolution of order σ(w') ≈ (1+w)" [src: abstract].
-- k-essence stability needs $\xi_{1}\,\equiv\,p_{,X}+2Xp_{,XX}\,\geq\,0,~~\xi_{2}\,\equiv\,p_{,X}\,\geq\,0,$ (arXiv:hep-th/0603057) [src: Eq. 145], with $c_{s}^{2}\equiv\frac{p_{,X}}{\rho_{,X}}=\frac{\xi_{2}}{\xi_{1}}\,,$ [src: Eq. 147]; a phantom p = −X − V is quantum-mechanically unstable even with c_s² > 0 [src: Sect. V.5, text after Eq. 147].
+- k-essence stability needs $\xi_{1}\,\equiv\,p_{,X}+2Xp_{,XX}\,\geq\,0,~~\xi_{2}\,\equiv\,p_{,X}\,\geq\,0,$ (arXiv:hep-th/0603057) [src: Eq. 145], with $c_{s}^{2}\equiv\frac{p_{,X}}{\rho_{,X}}=\frac{\xi_{2}}{\xi_{1}}\,,$ [src: Eq. 147]; a phantom p = −X − V is quantum-mechanically unstable even with c_s² > 0 [src: Sect. V.E, text after Eq. 147].
 - No-go, as Ren et al. state it: for "basic single perfect fluid models or single-field models" $L(\phi,\partial\phi)$ with a "single degree of freedom without higher derivatives", minimally coupled to GR in FRW, "the equation of state parameter w cannot cross the cosmological constant boundary -1" (arXiv:2606.01360) [src: text before Eq. 2]; Vikman finds such transitions "generally" physically implausible for a dominant dark energy, and without that assumption the result "still holds for a certain class of dark energy Lagrangians, in particular, for Lagrangians quadratic in field's first derivatives" (arXiv:astro-ph/0407107) [src: abstract]; the adiabatic sound speed $c_{a}^{2}=\frac{\delta p}{\delta\rho}\Big|_{\rm{adiabatic}}=\frac{\bar{p}^{\prime}}{\bar{\rho}^{\prime}}=w-\frac{w^{\prime}}{3\mathcal{H}(1+w)}.$ diverges there (arXiv:2606.01360) [src: Eq. 4].
 - Ghosts: "assuming only that ghosts interact at least gravitationally", the Lorentz-violating cutoff satisfies Λ < 3 MeV "for consistency with the cosmic gamma ray background", and "theories of ghosts with a Lorentz-conserving cutoff are completely excluded" (arXiv:hep-ph/0311312) [src: abstract].
 - Effective dark-energy equation of state under an interaction: $w_{\rm de}^{\rm eff}=w-\frac{aQ}{3\mathcal{H}\rho_{\rm de}},$ (arXiv:2606.21826) [src: Eq. 9]; an interaction "may even mimic a time-varying or phantom-crossing EoS" [src: Sect. III.1, text after Eq. 10].
 - Constant-w coupled fluids with a coupling proportional to ρ_c [src: Sect. III, Eq. 38]: "the curvature perturbation blows up on super-Hubble scales", "regardless of how weak the coupling is" (arXiv:0804.0232) [src: abstract]. For Q ∝ ρ_de, Wang et al. find the system "stable for any constant ω_d < −1", while for ω_d > −1 it "could become unstable" when "the interaction parameter is ξ₂ ∼ 1", assuming C_e² = 1 (arXiv:1603.08299) [src: Sect. 4.2].
-- Axion-like early dark energy $V(\theta)=m^{2}f^{2}[1-\cos(\theta)]^{n},$ (arXiv:2302.09032) [src: Eq. 6] is a "toy potential" [src: Sect. III.1]; it "may be generated by higher-order instanton corrections that require fine-tuning to cancel the leading contributions, or through the interaction of an axion and a dilaton" [src: Sect. III.1].
+- Axion-like early dark energy $V(\theta)=m^{2}f^{2}[1-\cos(\theta)]^{n},$ (arXiv:2302.09032) [src: Eq. 6] is a "toy potential" [src: Sect. III.A]; it "may be generated by higher-order instanton corrections that require fine-tuning to cancel the leading contributions, or through the interaction of an axion and a dilaton" [src: Sect. III.A].
 - Post-DESI shape: in the Li et al. review "the preferred parameter regions systematically lie in the quadrant" $w_0>-1$, $w_a<0$, "corresponding to a quintom-B type evolution"; across six parameterisations the preference "does not disappear when the CPL assumption is relaxed", while "the precise statistical significance of the DDE signal remains sensitive to the adopted dataset combination, especially the choice of SN compilation" (arXiv:2606.21826) [src: Sect. II.2]; one critical review finds that "the dynamical dark energy driven by the DES-SN5Y sample is in fact driven by the inclusion of low-z SNe Ia in DES-SN5Y" (arXiv:2512.10585) [src: Sect. V].
 - Dinda & Maartens find that thawing quintessence with nonzero curvature "can fit the recent data as well as $w_0, w_a$ in a flat background", that "the data do not enforce phantom crossing", and call the crossing "an artifact of a parametrization that is not based on a physical model" (arXiv:2504.15190) [src: abstract].
 - Thawing preference: "only if we use priors which are heavily informed by the data itself" per arXiv:2411.13637 (v4) [src: abstract]; "not sensitive to our choice of prior, but it is contingent on the inclusion of supernovae" per arXiv:2512.20832 [src: abstract].
@@ -62,7 +62,7 @@ an equation or a number enters a manuscript.
 - Fitting constant-w coupled fluids at the background level only (arXiv:0804.0232) [src: abstract].
 - Claiming that late dynamical dark energy raises $H_0$: per Capozziello et al., ω(z) > −1 "drives H0 towards lower values rather than higher ones", a behaviour they call "generic" (arXiv:2512.10585) [src: Sect. V].
 - Using w = −1 as the phantom boundary when the dark-energy density changes sign (arXiv:2602.21169) [src: abstract].
-- Correcting printed slips silently: Eq. 179 and Sect. IV.2 of arXiv:hep-th/0603057, Eq. 24 of arXiv:2302.09032 are copied as printed (`references/approximations.md`, convention traps).
+- Correcting printed slips silently: Eq. 170 (PDF v3) and Sect. IV.2 of arXiv:hep-th/0603057, Eq. 21 (PDF v3) of arXiv:2302.09032 are copied as printed (`references/approximations.md`, convention traps).
 
 ## Related skills
 <!-- key: related-skills -->
@@ -87,7 +87,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; approximations 3k; formalism 9k; models 8k; open 3k; results 4k; deep/dark-energy-perturbations-ppf 7k; deep/interacting-de-instabilities 9k; deep/thawing-quintessence-w0wa 10k.
+Sizes, in thousands of tokens: L1 5k; approximations 3k; formalism 10k; models 8k; open 3k; results 4k; deep/dark-energy-perturbations-ppf 7k; deep/interacting-de-instabilities 9k; deep/thawing-quintessence-w0wa 10k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 

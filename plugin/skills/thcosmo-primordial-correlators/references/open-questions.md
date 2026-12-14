@@ -60,7 +60,7 @@ Snapshot: 2026-11-02
 - **"One-loop corrections exclude PBH formation in single-field inflation."** The paper's version read speaks of constraining the small-scale spectrum (arXiv:2211.03395) [src: abstract], and the replies find no observable large-scale effect (arXiv:2408.08296, arXiv:2605.04815) [src: abstracts].
 - **"Collider signals are always suppressed by $\mathrm{e}^{-\pi\mu}$."** Strong mixing halves the suppression (arXiv:2608.23243) [src: abstract]; mass oscillations can enhance the signal exponentially relative to it (arXiv:2511.00152) [src: abstract]; classical features can excite fields much heavier than H without it (arXiv:2205.01107) [src: abstract]. <!-- num: not a value -->
 - **"Scalar decoherence is slow-roll suppressed."** Not when scalar and tensor environments act together (arXiv:2607.22914) [src: abstract].
-- **"The sound-speed bound is $c_{s}>0.028$."** That bound of Cheung et al. (arXiv:0709.0293) [src: Eq. 47] used the WMAP equilateral window of that time; Planck 2018 gives $c_{\mathrm{s}}^{\rm DBI}\geq\ 0.086$ at 95% from T+E (arXiv:1905.05697) [src: Eq. 59].
+- **"The sound-speed bound is $c_{s}>0.028$."** That bound of Cheung et al. (arXiv:0709.0293) [src: Eq. 47] used the WMAP equilateral window of that time; Planck 2018 gives $c_{\mathrm{s}}^{\rm DBI}\geq\ 0.086$ at 95% from T+E (arXiv:1905.05697) [src: Eq. 56 (PDF v1)].
 - **"An equilateral-triangle normalisation transfers constraints between models."** It can be very misleading because the two shape classes are nearly orthogonal (arXiv:astro-ph/0405356) [src: abstract].
 
 ## Not verified

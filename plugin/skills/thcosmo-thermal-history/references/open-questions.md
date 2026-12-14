@@ -50,13 +50,13 @@ Snapshot: 2026-12-03
 <!-- key: standard-model-thermodynamics -->
 
 - No 2025–2026 revision of the Standard-Model $g_\star(T)$ of Saikawa & Shirai (arXiv:1803.01038) was found in this run's date-sorted search. <!-- num: not a value -->
-- Pitrou et al. note that "improvements in the measurements of $g_{A}$ by a factor 3 would make this direct estimation of $\tau_{n}$ competitive" (arXiv:1801.08023) [src: Sect. III.3, footnote 11]; the neutron-lifetime measurements themselves are in cosmoskill `cosmo-bbn`.
+- Pitrou et al. note that "improvements in the measurements of $g_{A}$ by a factor 3 would make this direct estimation of $\tau_{n}$ competitive" (arXiv:1801.08023) [src: Sect. III.C, footnote 11]; the neutron-lifetime measurements themselves are in cosmoskill `cosmo-bbn`.
 
 ## Stale claims and misconceptions
 <!-- key: stale-claims-and-misconceptions -->
 
-- "$N_{\rm eff}=3.046$ in the Standard Model" (as written in Cyburt et al. 2015, arXiv:1505.01076, Sect. II.1, footnote 1): the recommended benchmark is now $N_{\rm eff}^{\rm SM} = 3.0440 \pm 0.0002$ (Bennett et al. 2020, arXiv:2012.02726) [src: abstract].
+- "$N_{\rm eff}=3.046$ in the Standard Model" (as written in Cyburt et al. 2015, arXiv:1505.01076, Sect. II.A, footnote 1): the recommended benchmark is now $N_{\rm eff}^{\rm SM} = 3.0440 \pm 0.0002$ (Bennett et al. 2020, arXiv:2012.02726) [src: abstract].
 - "$g_\star=106.75$ above the electroweak scale": the interacting Standard-Model values "remain smaller than the commonly used value 106.75 even at temperature much higher than the critical temperature of the electroweak crossover" (Saikawa & Shirai, arXiv:1803.01038) [src: abstract].
-- "The three-level atom is enough for the CMB": HyRec calls it "not sufficiently accurate for high-precision cosmology" (arXiv:1011.3758) [src: Sect. II.1, last paragraph]; RECFAST matches the multi-level calculation through a factor $F=1.14$ (arXiv:astro-ph/9909275) [src: Sect. 3, paragraph on $\alpha_{\rm H}$], to which Wong et al. add a helium parameter beside "the existing hydrogen fudge factor" (arXiv:0711.1357) [src: abstract].
-- "Weak freeze-out happens at one temperature": the same reference gives several criteria with different values (arXiv:1801.08023, Sect. I.3 and Sect. III.4). <!-- num: not a value -->
+- "The three-level atom is enough for the CMB": HyRec calls it "not sufficiently accurate for high-precision cosmology" (arXiv:1011.3758) [src: Sect. II.A, last paragraph]; RECFAST matches the multi-level calculation through a factor $F=1.14$ (arXiv:astro-ph/9909275) [src: Sect. 3, paragraph on $\alpha_{\rm H}$], to which Wong et al. add a helium parameter beside "the existing hydrogen fudge factor" (arXiv:0711.1357) [src: abstract].
+- "Weak freeze-out happens at one temperature": the same reference gives several criteria with different values (arXiv:1801.08023, Sect. I.C and Sect. III.D). <!-- num: not a value -->
 - "Thermal relic abundance is a solved, percent-level calculation": not when kinetic decoupling is early (arXiv:1706.07433; arXiv:2611.28230). <!-- num: not a value -->
