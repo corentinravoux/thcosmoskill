@@ -15,9 +15,9 @@ Snapshot: 2026-12-03
 ## Entropy conservation and instantaneous decoupling
 <!-- key: entropy-conservation-and-instantaneous -->
 
-- **Assumes:** in local thermodynamical equilibrium, total entropy conserved when, for every species, "either the chemical potential is negligible $\mu_{i}\ll T$ or the number of particles is conserved" (Pitrou et al., arXiv:1801.08023) [src: Sect. II.1.5, text after Eq. 19]; neutrinos taken as "totally decoupled" during nucleosynthesis in a first approximation [src: Sect. II.1.5].
-- **Validated:** Pitrou et al. evaluate the electron and positron chemical potentials and "show they are completely negligible" (their App. A.2) [src: Sect. II.1.5].
-- **Fails:** Pitrou et al. treat QED corrections to the plasma thermodynamics and incomplete neutrino decoupling, which move $z_0$ away from the instantaneous-decoupling value of their Eq. 31 (arXiv:1801.08023) [src: Sects. II.E–II.6]; Saikawa & Shirai quote $z_{\rm fin}=1.39779$ from the numerical neutrino-decoupling calculation with oscillations of their Ref. 73, "smaller than" the instantaneous-decoupling $z_0$ (arXiv:1803.01038) [src: Sect. 3.1, inline, text after Eq. 3.4]. The neutrino side is in `thcosmo-neutrinos-light-relics`.
+- **Assumes:** in local thermodynamical equilibrium, total entropy conserved when, for every species, "either the chemical potential is negligible $\mu_{i}\ll T$ or the number of particles is conserved" (Pitrou et al., arXiv:1801.08023) [src: Sect. II.A.5, text after Eq. 19]; neutrinos taken as "totally decoupled" during nucleosynthesis in a first approximation [src: Sect. II.A.5].
+- **Validated:** Pitrou et al. evaluate the electron and positron chemical potentials and "show they are completely negligible" (their App. A.2) [src: Sect. II.A.5].
+- **Fails:** Pitrou et al. treat QED corrections to the plasma thermodynamics and incomplete neutrino decoupling, which move $z_0$ away from the instantaneous-decoupling value of their Eq. 31 (arXiv:1801.08023) [src: Sects. II.E–II.F]; Saikawa & Shirai quote $z_{\rm fin}=1.39779$ from the numerical neutrino-decoupling calculation with oscillations of their Ref. 73, "smaller than" the instantaneous-decoupling $z_0$ (arXiv:1803.01038) [src: Sect. 3.1, inline, text after Eq. 3.4]. The neutrino side is in `thcosmo-neutrinos-light-relics`.
 - **Cite:** Pitrou et al. (arXiv:1801.08023); Bennett et al. (arXiv:2012.02726) for $N_{\rm eff}$.
 
 ## Kinetic equilibrium during freeze-out
@@ -54,16 +54,16 @@ Snapshot: 2026-12-03
 ## Saha equilibrium and post-Saha expansion
 <!-- key: saha-equilibrium-and-post-saha-expansion -->
 
-- **Assumes:** ionisation equilibrium with the radiation; He III → II "has previously been found to be in Saha equilibrium to high accuracy", HyRec citing its Refs. 31 and 34 (arXiv:1011.3758) [src: Sect. VI.1, first sentence].
-- **Validated:** HyRec switches from post-Saha to the ODE at $\Delta x_e=5\times 10^{-4}$ for He II → I, and finds "maximum changes of $\sim 3\times 10^{-4}$ in the free electron fraction" when switching at $10^{-5}$ instead (arXiv:1011.3758) [src: Sect. VI.2, last sentence, inline].
-- **Fails:** He II → I "is a highly non-equilibrium process" (arXiv:1011.3758) [src: Sect. VI.2, first sentence]; hydrogen at $z\lesssim 700$, where "the free electron fraction is many orders of magnitude above the value it would have in Saha equilibrium" [src: Sect. II.B].
+- **Assumes:** ionisation equilibrium with the radiation; He III → II "has previously been found to be in Saha equilibrium to high accuracy", HyRec citing its Refs. 31 and 34 (arXiv:1011.3758) [src: Sect. VI.A, first sentence].
+- **Validated:** HyRec switches from post-Saha to the ODE at $\Delta x_e=5\times 10^{-4}$ for He II → I, and finds "maximum changes of $\sim 3\times 10^{-4}$ in the free electron fraction" when switching at $10^{-5}$ instead (arXiv:1011.3758) [src: Sect. VI.B, last sentence, inline].
+- **Fails:** He II → I "is a highly non-equilibrium process" (arXiv:1011.3758) [src: Sect. VI.B, first sentence]; hydrogen at $z\lesssim 700$, where "the free electron fraction is many orders of magnitude above the value it would have in Saha equilibrium" [src: Sect. II.B].
 - **Cite:** Ali-Haïmoud & Hirata (arXiv:1011.3758).
 
 ## Effective three-level atom and fudge factors
 <!-- key: effective-three-level-atom-and-fudge-factors -->
 
 - **Assumes:** excited states "near Boltzmann equilibrium with each other" and $n=2$ in steady state (arXiv:1011.3758) [src: Sect. II.A, text before Eqs. 7 and 8].
-- **Validated:** "a good approximation" but "not sufficiently accurate for high-precision cosmology" [src: Sect. II.1, last paragraph]; for varying $\alpha_{\rm EM}$ and $m_e$, Recfast++'s three-level treatment "can be used to accurately represent the full computation of CosmoRec" (arXiv:1705.03925) [src: abstract].
+- **Validated:** "a good approximation" but "not sufficiently accurate for high-precision cosmology" [src: Sect. II.A, last paragraph]; for varying $\alpha_{\rm EM}$ and $m_e$, Recfast++'s three-level treatment "can be used to accurately represent the full computation of CosmoRec" (arXiv:1705.03925) [src: abstract].
 - **Fails:** at late times the Boltzmann equilibrium of excited states "brakes down" (as printed) "because of the decrease in the radiation temperature", and a full multilevel calculation is needed (arXiv:1011.3758) [src: Sect. II.B, paragraph on $z\lesssim 700$]; RECFAST's equation carries a factor $F=1.14$ that "allows equation (1) to agree with our multi-level calculation by speeding up recombination" (arXiv:astro-ph/9909275) [src: Sect. 3, paragraph on $\alpha_{\rm H}$], and Wong et al. add "one more parameter to reproduce the recent numerical results for the speed-up of the helium recombination" (arXiv:0711.1357) [src: abstract].
 - **Cite:** Seager et al. (arXiv:astro-ph/9909275); Wong et al. (arXiv:0711.1357); Ali-Haïmoud & Hirata (arXiv:1011.3758).
 
@@ -72,7 +72,7 @@ Snapshot: 2026-12-03
 
 - **Assumes:** Lyα escape at the rate of Eq. 5 of HyRec, derived "in the Sobolev approximation, in the limit of large Sobolev optical depth" (arXiv:1011.3758) [src: Sect. II.A, text after Eq. 5]; for helium, feedback between the 584 and 591 Å lines "within the on-the-spot approximation" [src: abstract].
 - **Validated:** HyRec adds "a full radiative transfer calculation" of two-photon transitions and Lyα frequency diffusion for hydrogen [src: abstract]; HyRec-2 tabulates a correction to the Lyα escape rate computed with HyRec (arXiv:2007.14114) [src: abstract].
-- **Fails:** for the He I] 591 Å line, whose Sobolev optical depth is "of order unity", "the full Sobolev escape probability formula must be used" (arXiv:1011.3758) [src: Sect. VI.3, list]; Krasnov & Nedelko propose a further correction from atom motions (arXiv:2610.21992) [src: abstract].
+- **Fails:** for the He I] 591 Å line, whose Sobolev optical depth is "of order unity", "the full Sobolev escape probability formula must be used" (arXiv:1011.3758) [src: Sect. VI.C, list]; Krasnov & Nedelko propose a further correction from atom motions (arXiv:2610.21992) [src: abstract].
 - **Cite:** Ali-Haïmoud & Hirata (arXiv:1011.3758); Chluba & Thomas (arXiv:1010.3631).
 
 ## On-the-spot energy deposition
@@ -86,10 +86,10 @@ Snapshot: 2026-12-03
 <!-- key: convention-traps -->
 
 - **The symbol $z$:** comoving temperature $a(T)T$ in Pitrou et al. (arXiv:1801.08023, Eq. 27) and Saikawa & Shirai (arXiv:1803.01038, Sect. 3.1), rest energy over $k_BT$ in Husdal (arXiv:1609.04979, Sect. 4.2, Eq. 9), written $z_j$ inside his integrals, redshift in every recombination paper. <!-- num: not a value -->
-- **The symbol η:** baryon-to-photon ratio and Sommerfeld parameter in the same BBN review (arXiv:1801.08023, Sect. II.1.5 and Eq. 125). <!-- num: not a value -->
+- **The symbol η:** baryon-to-photon ratio and Sommerfeld parameter in the same BBN review (arXiv:1801.08023, Sect. II.A.5 and Eq. 125). <!-- num: not a value -->
 - **The name $g_\star$:** Husdal's $g_{\star\epsilon}$, "which in most textbooks is just called $g_\star$" (arXiv:1609.04979) [src: Sect. 2]; Saikawa & Shirai write $g_{*\rho}$ (arXiv:1803.01038, Eq. 1.2); Binder et al. write $g^{s}_{\rm eff}$ for the entropy degrees of freedom (arXiv:1706.07433, Eq. 18). <!-- num: not a value -->
 - **Which temperature in photoionisation:** RECFAST's paper uses $T_{\rm M}$ and warns that "incorrectly using $T_{\rm R}$ ... will cause a small but important difference for high baryon models" (arXiv:astro-ph/9909275) [src: Sect. 3]; HyRec writes $\beta_{\rm B}(T_{\rm r})$ (arXiv:1011.3758, Eq. 2). No paper read in this run settles the difference.
-- **$x_e$ normalisation:** the free-electron fraction is normalised to the hydrogen density, and during He III → II HyRec assumes that "all hydrogen is ionized", $x_{e}=1+f_{\rm He}+q$ (arXiv:1011.3758) [src: Sect. VI.1, text after Eq. 95].
+- **$x_e$ normalisation:** the free-electron fraction is normalised to the hydrogen density, and during He III → II HyRec assumes that "all hydrogen is ionized", $x_{e}=1+f_{\rm He}+q$ (arXiv:1011.3758) [src: Sect. VI.A, text after Eq. 95].
 - **Which freeze-out temperature:** the same paper (arXiv:1801.08023) gives $T_F\simeq 0.8$ MeV by equality of rates [src: Sect. I.C, item 2], $T_{F}\simeq 8\times 10^{9}{\rm K}$ where expansion overcomes both Born rates [src: Sect. III.D, first paragraph], about 0.77 MeV by its Eq. 95 criterion [src: Sect. III.D, text after Eq. 95] and about 0.28 MeV when the neutron abundance is subject only to beta decay [src: Sect. I.C, item 2; Sect. III.D, text after Eq. 96].
 
 ## Referee checklist

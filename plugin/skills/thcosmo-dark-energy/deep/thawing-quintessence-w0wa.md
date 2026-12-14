@@ -2,7 +2,7 @@
 
 Scope: how the thawing w(a) is derived in the slow-roll and hilltop limits, where the Caldwell–Linder thawing bounds come from, and how a thawing model is mapped onto the $w_0$–$w_a$ plane (calibration, the CMB "mirage", phantom-looking fits of non-phantom models).
 Snapshot: 2026-11-04.
-From: Copeland et al. arXiv:hep-th/0603057, Sects. V.A, VI.2, VII, VIII; CosmoVerse arXiv:2504.01669, Sect. 4.2.1.d; Li arXiv:2606.21826, Sects. II–III — `references/subtopics.tsv`, rows `quintessence` and `post-desi`.
+From: Copeland et al. arXiv:hep-th/0603057, Sects. V.A, VI.2, VII, VIII; CosmoVerse arXiv:2504.01669, Sect. 4.2.1.d; Li arXiv:2606.21826, Sects. 2–III — `references/subtopics.tsv`, rows `quintessence` and `post-desi`.
 Audit questions: (1) How is the thawing-quintessence w(a) derived (slow-roll thawing, hilltop, the limiting relation between 1+w, Ω_φ and the initial slope), and how does it map onto w0–wa (calibration relations, the CPL "mirage", phantom-looking fits of non-phantom models)?
 
 Already in the reference files, and not repeated here: the quintessence action, field equation and the Copeland et al. dynamical-system variables (`formalism.md#quintessence`); the abstract-level statements of Scherrer & Sen and Caldwell & Linder (`formalism.md#quintessence`, "Thawing, freezing and tracking"); the thawing model card and its observational status (`models.md#thawing-quintessence-monomial-pngb-axion`); the prior dependence of the thawing preference and the curved-background fit of Dinda & Maartens (`approximations.md#parameterisations-of-w-a`, `open-questions.md#do-the-data-prefer-thawing-quintessence`); the routes to the $w_0>-1$, $w_a<0$ shape (`results.md#after-desi-what-the-data-ask-of-a-theory`). <!-- num: not a value -->
@@ -132,4 +132,4 @@ The rendering of arXiv:astro-ph/0505494 carries no equation numbers; the bounds 
 - Caldwell & Linder's bounds are inline in a rendering without equation numbers; no numbered source of them was read.
 - The integration of Eq. 22 into Eq. 23 of arXiv:0712.3450 and the reduction of Eq. 31 to Eq. 33 of arXiv:0809.4441 are stated, not shown, in the papers.
 - The body of Cortês & Liddle (arXiv:2404.08056) was not read; only its abstract is used.
-- The potential of Wolf et al. (their Eq. 2.2 (PDF v3), parameters $V_0$, $m^2$) was not transcribed.
+- The potential of Wolf et al. (their Eq. 2, parameters $V_0$, $m^2$) was not transcribed.

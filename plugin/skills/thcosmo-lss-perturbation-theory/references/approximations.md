@@ -57,7 +57,7 @@ Snapshot: 2026-10-31
 
 - **Assumes:** a damping function $D_{\rm FoG}$ with a velocity dispersion, replacing an exponential prefactor of the exact mapping (Taruya et al. 2010, arXiv:1006.0699) [src: Sect. IV.A, text after Eq. 18 (PDF v1)].
 - **Error quoted:** phenomenological models without the A and B corrections give 1–2% systematic errors on distances and about 5% on the growth rate (arXiv:1006.0699) [src: abstract] (Fisher forecast).
-- **Alternative:** EFT counterterms in $k^{2}\mu^{2n}$ and stochastic terms (Chen et al. 2020, arXiv:2012.04636) [src: Sect. 3, text after Eq. 4] <!-- num: not a value -->.
+- **Alternative:** EFT counterterms in $k^{2}\mu^{2n}$ and stochastic terms (Chen et al. 2020, arXiv:2012.04636) [src: Sect. 3, text after Eq. 3.1 (PDF v2)] <!-- num: not a value -->.
 
 ### Universality of the PNG bias
 <!-- key: universality-of-the-png-bias -->

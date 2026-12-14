@@ -12,7 +12,7 @@ Already in the reference files, and not repeated here: the fluid no-go argument 
 
 - Fang, Hu & Lewis (arXiv:0808.3125, Fang et al. 2008, v2) write ${}^{\prime}\equiv d/d\ln a$, $w_{e}=p_{e}/\rho_{e}$, $k_{H}=k/aH$, A "the gravitational potential in an arbitrary gauge" [src: Sect. II, text after Eq. 1], with B the space–time and $H_L$ the space–space curvature piece of the metric "in an arbitrary gauge" [src: Sect. II, text after Eq. 4], and $c_K=1-3K/k^2$ with K the background curvature [src: Sect. II, text after Eq. 6]. The dark-energy variable is the momentum density $u_e$, $(\rho_{e}{\bf u}_{e})_{i}\equiv T^{0}_{\hphantom{0}i}$, not the velocity: "the relative fluid velocity" is $v_{e}=u_{e}/(1+w_{e})$ [src: Sect. II]. "T" denotes "all other components excluding the dark energy" [src: Sect. II, text after Eq. 6]. <!-- num: not a value -->
   - `[der]` These are Hu's gauge-general variables, not the (δ, θ) of Ma & Bertschinger used by Ren et al. in `formalism.md`; no paper read converts one set into the other.
-- Hu & Sawicki (arXiv:0708.1190, Hu & Sawicki 2007, v2) use the same $'$ and $k_H$, with $\Phi_-$ the combination of potentials related to Φ and Ψ through "the metric ratio g" [src: Sect. II.1].
+- Hu & Sawicki (arXiv:0708.1190, Hu & Sawicki 2007, v2) use the same $'$ and $k_H$, with $\Phi_-$ the combination of potentials related to Φ and Ψ through "the metric ratio g" [src: Sect. II.A].
 - Yang et al. (arXiv:2511.22478, v3) write PPF in synchronous gauge, with $\alpha=a(\dot{h}+6\dot{\eta})/(2k^{2})$ with h and η "the metric perturbations in synchronous gauge", $\mu_{K}=1-3K/k^{2}$, and set $\mu_K=1$, $f_\zeta=0$ [src: App. A, text after Eq. A2 (PDF v3)]. <!-- eq: notation -->
 
 ## The derivation
@@ -99,7 +99,7 @@ The parameters, then: $w_e(\ln a)$ for the background; $f_\zeta(\ln a)$ on large
 ## Not verified
 <!-- key: not-verified -->
 
-- Hu 2008 (Fang et al.'s Ref. 7, "Eq. 30") where Γ is defined in general was not read; Eq. B3 (PDF v3) is quoted as reprinted by Fang et al.
+- Hu 2008 (Fang et al.'s Ref. 7, "Eq. 30") where Γ is defined in general was not read; Eq. 8 is quoted as reprinted by Fang et al.
 - The CAMB PPF paper of Fang et al. (their Ref. 14) was not read.
 - The CLASS implementation of PPF in its source code (the perturbation module) was not read; only `explanatory.ini`.
 - The matching conditions of Zhao et al. (arXiv:astro-ph/0507482) and Li et al. (arXiv:1008.1684) were read only in abstracts and in Ren et al.'s account; no equation is transcribed.

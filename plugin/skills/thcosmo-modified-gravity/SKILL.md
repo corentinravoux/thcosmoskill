@@ -32,7 +32,7 @@ an equation or a number enters a manuscript.
 - Horndeski Lagrangian with four free functions $G_{2..5}(\phi,X)$ (arXiv:1901.07183) [src: Eq. 8]; it equals the generalised Galileons (arXiv:1105.5723) [src: abstract].
 - In Horndeski, $c_{\rm GW}=1$ on any background requires $G_{4X}=0,\quad G_{5}=0.$ (arXiv:1901.07183) [src: Eq. 120 (PDF v2)]; the bound used is $-3\times 10^{-15}<c_{\rm GW}-1<7\times 10^{-16}.$ [src: Eq. 118 (PDF v2)]. All cubic DHOST are excluded [src: Sect. 4.2].
 - Graviton decay forces $\alpha_{\rm H}=0$ and, with luminal tensors, excludes quartic and quintic GLPV (arXiv:1809.03484) [src: abstract]; the LIGO band may lie near the cutoff of these theories (arXiv:1806.09417) [src: abstract].
-- Linear structure in Horndeski is fixed by $H(t)$, the matter density today and four $\alpha_i(t)$ (arXiv:1404.3713) [src: Sect. 3.1]; tensors obey $c_{\text{T}}^{2}=1+\alpha_{\textrm{T}}>0\,.$ [src: Sect. 3.3, unnumbered display after Eq. 15] and scalars need a positive $D\equiv\alpha_{\textrm{K}}+\frac{3}{2}\alpha_{\textrm{B}}^{2}\,,$ and a positive $c_{\rm s}^{2}$ [src: Eq. 14].
+- Linear structure in Horndeski is fixed by $H(t)$, the matter density today and four $\alpha_i(t)$ (arXiv:1404.3713) [src: Sect. 3.1]; tensors obey $c_{\text{T}}^{2}=1+\alpha_{\textrm{T}}>0\,.$ [src: Sect. 3.3, unnumbered display after Eq. 3.14 (PDF v3)] and scalars need a positive $D\equiv\alpha_{\textrm{K}}+\frac{3}{2}\alpha_{\textrm{B}}^{2}\,,$ and a positive $c_{\rm s}^{2}$ [src: Eq. 3.13 (PDF v3)].
 - The stability prior shapes the $w_0w_a$ posterior in EFT of DE fits (arXiv:2606.31977) [src: abstract].
 - Chameleon-like scalars cannot self-accelerate; their Compton wavelength today is at most Mpc (arXiv:1208.4612) [src: abstract].
 - Hu–Sawicki f(R): $\Sigma(a)=\frac{1}{1+f_{R}(a)}\,.$ and scale-dependent μ (arXiv:2512.09748) [src: Eqs. 50–52]; galaxy morphology rules out astrophysically relevant Hu–Sawicki f(R) (arXiv:2009.08743) [src: abstract].
@@ -62,7 +62,7 @@ an equation or a number enters a manuscript.
 - Calling a chameleon or f(R) model "self-accelerating modified gravity" (arXiv:1208.4612) [src: abstract].
 - Treating a background fit to DESI as a test of a modified-gravity class (arXiv:2609.26517) [src: abstract].
 - Fitting f(Q) or f(T) cosmologies without addressing strong coupling and ghosts (arXiv:2311.04201; arXiv:2405.14184) [src: abstracts].
-- Reading the scalar gradient term of Bellini & Sawicki's Eq. 13 as unsquared: it is printed without the square (arXiv:1404.3713) [src: Eq. 13].
+- Reading the scalar gradient term of Bellini & Sawicki's Eq. 3.12 (PDF v3) as unsquared: it is printed without the square (arXiv:1404.3713) [src: Eq. 3.12 (PDF v3)].
 
 ## Related skills
 <!-- key: related-skills -->
@@ -86,7 +86,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 4k; approximations 3k; formalism 15k; models 9k; open 3k; results 4k; deep/eft-dark-energy-alpha-basis 10k; deep/quasi-static-mu-sigma 9k; deep/screening-mechanisms 9k; deep/speed-of-tensors-constraints 16k.
+Sizes, in thousands of tokens: L1 4k; approximations 3k; formalism 15k; models 9k; open 3k; results 4k; deep/eft-dark-energy-alpha-basis 11k; deep/quasi-static-mu-sigma 9k; deep/screening-mechanisms 9k; deep/speed-of-tensors-constraints 16k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 

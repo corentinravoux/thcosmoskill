@@ -92,6 +92,8 @@ NOT_NUMBERS = [
     re.compile(r"\bL[1-4]\b"),
     re.compile(r"`[^`]*`"),
     re.compile(r"\(\d{1,2}\)"),
+    # A parenthesised equation label as printed, "Eq. (2.16)", "Eqs. (A.3)–(A.5)" (numbering audit 2026-12-14).
+    re.compile(r"\b(?:Eqs?|Equations?)\.?\s*\([A-Z]?\d+(?:\.\d+)*[a-z]?\)(?:\s*(?:and|to|–|-|,)\s*\([A-Z]?\d+(?:\.\d+)*[a-z]?\))*", re.I),
     re.compile(r"<!--.*?-->"),
     # Labels, not values (2026-10-25): "§12" (the word boundary above misses "§"), reference numbers
     # ("ref. 87"), bare arXiv identifiers in a list ("arXiv:1907.02973, 2007.15994"), the "21" of "21 cm"

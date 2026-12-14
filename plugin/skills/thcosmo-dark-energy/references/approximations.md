@@ -8,8 +8,8 @@ Snapshot: 2026-11-03
 <!-- key: the-fluid-treatment-of-an-interacting-dark -->
 
 - What it assumes: a dark-energy fluid with constant w and a rest-frame sound speed set by hand; Wang et al. take $C_e^2=1$, correct for scalar fields but "not obvious" for a fluid (arXiv:1603.08299) [src: Sect. 4.2].
-- How it fails: constant w with "a simple interaction with dark matter" (proportional to ρ_c in the model of Sect. III, Eq. 38) gives "an instability in the dark sector perturbations at early times: the curvature perturbation blows up on super-Hubble scales", "regardless of how weak the coupling is" (arXiv:0804.0232) [src: abstract]; for Li et al. this "shows that background viability alone is not sufficient" (arXiv:2606.21826) [src: Sect. III.1].
-- Remedies: Q ∝ Hρ_de, "provided the coupling is made small enough for a given equation of state parameter" (arXiv:0901.3272) [src: abstract]; the ePPF framework of IDECAMB (arXiv:2606.21826) [src: Sect. III.1].
+- How it fails: constant w with "a simple interaction with dark matter" (proportional to ρ_c in the model of Sect. III, Eq. 38) gives "an instability in the dark sector perturbations at early times: the curvature perturbation blows up on super-Hubble scales", "regardless of how weak the coupling is" (arXiv:0804.0232) [src: abstract]; for Li et al. this "shows that background viability alone is not sufficient" (arXiv:2606.21826) [src: Sect. 3.1].
+- Remedies: Q ∝ Hρ_de, "provided the coupling is made small enough for a given equation of state parameter" (arXiv:0901.3272) [src: abstract]; the ePPF framework of IDECAMB (arXiv:2606.21826) [src: Sect. 3.1].
 - Cite: Valiviita, Majerotto & Maartens (arXiv:0804.0232) for the instability; the ePPF papers through arXiv:2606.21826.
 - Trap: the sign of Q and of β is convention-dependent (Li et al. arXiv:2606.21826, Eqs. 3–4, against Wang et al. arXiv:1603.08299, Eqs. 12–13).
 
@@ -31,24 +31,24 @@ Snapshot: 2026-11-03
 <!-- key: parameterisations-of-w-a -->
 
 - What they assume: a two-parameter form of w(a), such as $w(a)=w_{0}+w_{a}(1-a)$ (Ren et al., arXiv:2606.01360) [src: Eq. 1]. For thawing quintessence with nearly flat potentials, "for redshift z < 1", w(a) "is well-fit by the Chevallier-Polarski-Linder parametrization" (arXiv:0712.3450) [src: abstract].
-- How they fail: thawing quintessence with nonzero curvature "can fit the recent data as well as" $w_0,w_a$ "in a flat background", and "even if we allow w<-1 the data do not enforce phantom crossing", which Dinda & Maartens call "an artifact of a parametrization that is not based on a physical model" (arXiv:2504.15190) [src: abstract]. The contour shapes and degeneracy directions change between CPL, JBP, BA, EXP, LOG and SIN, while "the preference for DDE does not disappear when the CPL assumption is relaxed" (arXiv:2606.21826) [src: Sect. II.2].
+- How they fail: thawing quintessence with nonzero curvature "can fit the recent data as well as" $w_0,w_a$ "in a flat background", and "even if we allow w<-1 the data do not enforce phantom crossing", which Dinda & Maartens call "an artifact of a parametrization that is not based on a physical model" (arXiv:2504.15190) [src: abstract]. The contour shapes and degeneracy directions change between CPL, JBP, BA, EXP, LOG and SIN, while "the preference for DDE does not disappear when the CPL assumption is relaxed" (arXiv:2606.21826) [src: Sect. 2.2].
 - Prior dependence: Payeur et al. find a preference for thawing quintessence "only if we use priors which are heavily informed by the data itself" (arXiv:2411.13637, v4) [src: abstract]; Toomey et al. map CPL chains back to the KMIX parameters through "a theory-informed prior" on $(w_0,w_a)$ learnt from KMIX realisations (arXiv:2511.23463) [src: abstract].
 
 ## Convention traps
 <!-- key: convention-traps -->
 
 - Planck mass: Copeland et al. use the full Planck mass $m_{\rm pl}=1.22\times 10^{19}$ GeV (arXiv:hep-th/0603057) [src: Sect. IV.B, inline, text after Eq. 66 (PDF v3)]; the hub's atlas lists reduced-mass works.
-- Kinetic term X: X ≡ −(1/2)(∇φ)² in Copeland et al. (arXiv:hep-th/0603057) [src: Sect. V.2, text before Eq. 112 (PDF v3)]; other definitions differ in sign and by a factor of two (hub atlas, "Kinetic term X"). A sound speed $p_{,X}/\rho_{,X}$ is quoted with its X.
+- Kinetic term X: X ≡ −(1/2)(∇φ)² in Copeland et al. (arXiv:hep-th/0603057) [src: Sect. V.B, text before Eq. 112 (PDF v3)]; other definitions differ in sign and by a factor of two (hub atlas, "Kinetic term X"). A sound speed $p_{,X}/\rho_{,X}$ is quoted with its X.
 - Sign of the interaction: Q > 0 feeds dark energy in arXiv:2606.21826 (Eqs. 3–4) and dark matter in arXiv:1603.08299 (Eqs. 12–13).
 - Phantom divide versus null-energy-condition boundary: with a negative dark-energy density w = −1 is not the meaningful separator (arXiv:2602.21169) [src: abstract].
-- Quintom-A and Quintom-B name the direction of crossing (arXiv:2606.01360) [src: text before Eq. 1]; in the Li et al. review "the preferred parameter regions systematically lie in the quadrant" $w_0>-1$, $w_a<0$, "corresponding to a quintom-B type evolution" (arXiv:2606.21826) [src: Sect. II.2].
+- Quintom-A and Quintom-B name the direction of crossing (arXiv:2606.01360) [src: text before Eq. 1]; in the Li et al. review "the preferred parameter regions systematically lie in the quadrant" $w_0>-1$, $w_a<0$, "corresponding to a quintom-B type evolution" (arXiv:2606.21826) [src: Sect. 2.2].
 - Printed slips to copy, not correct: the quintessence Lagrangian density with $+V$ (arXiv:hep-th/0603057, Eq. 170 (PDF v3)); "$10^{121}$ orders of magnitude" (arXiv:hep-th/0603057, Sect. IV.B); the adiabatic sound speed printed as $\rho'/P'$ (arXiv:2302.09032, Eq. 24).
 - Early dark energy parameters: $f_{\rm EDE}$ and $z_c$ are phenomenological stand-ins for m and f; "running MCMCs on the theory parameters can change the effective priors for the phenomenological parameters" (arXiv:2302.09032) [src: Sect. III.A].
 
 ## Numerical issues
 <!-- key: numerical-issues -->
 
-- Fluid closures through w = −1: use PPF (arXiv:0808.3125) [src: abstract]; for interacting fluids the ePPF of IDECAMB (arXiv:2606.21826) [src: Sect. III.1].
+- Fluid closures through w = −1: use PPF (arXiv:0808.3125) [src: abstract]; for interacting fluids the ePPF of IDECAMB (arXiv:2606.21826) [src: Sect. 3.1].
 - Early dark energy perturbations: the approximate effective sound speed changes with a and k and "only applies when" the field "oscillates several times per Hubble time" (arXiv:2302.09032) [src: Sect. IV.A]; the general behaviour of axion-like EDE "is well-described by cycle-averaging the evolution of the background and perturbative field dynamics" [src: Sect. III.A].
 
 ## Referee checklist

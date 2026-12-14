@@ -27,7 +27,7 @@ conventions is listed only where a paper states it. Code conventions are
 | Clifton et al. 2012, modified-gravity review, arXiv:1106.2476 | (−+++), the "space-like convention": $ds^{2}=\eta_{\mu\nu}dx^{\mu}dx^{\nu}=-dt^{2}+dx^{2}+dy^{2}+dz^{2}$ | Riemann and Einstein tensors of Misner, Thorne and Wheeler | [src: Sect. 1, Eq. 2] |
 | Copeland, Sami & Tsujikawa 2006, dark-energy review, arXiv:hep-th/0603057 | (−,+,+,+) | not stated in the introduction | [src: Sect. I] |
 | Chen 2010, non-Gaussianity review, arXiv:1002.1416 | (−1,1,1,1) | not stated | [src: Sect. 4] |
-| Kinney 2009, TASI lectures on inflation, arXiv:0902.1529 | (+−−−), read from his Minkowski line element | not stated | [src: Sect. I.A, Eq. 5] |
+| Kinney 2009, TASI lectures on inflation, arXiv:0902.1529 | (+−−−), read from his Minkowski line element | not stated | [src: Sect. I.A, Eq. 4 (PDF v2)] |
 
 - Clifton et al. (arXiv:1106.2476) write the Einstein tensor as $G_{\mu\nu}=R_{\mu\nu}-\frac{1}{2}g_{\mu\nu}R$ [src: Eq. 4], with the Riemann tensor of their Eq. 3.
 - Clifton et al. (arXiv:1106.2476) contract the Riemann tensor as $R_{\mu\nu}=R^{\alpha}_{\phantom{\alpha}\mu\alpha\nu}$ [src: Sect. 1, inline, text after Eq. 4].
@@ -48,7 +48,7 @@ conventions is listed only where a paper states it. Code conventions are
 | CLASS input file | — | scalar-field initial values "in units of the reduced planck mass m_Pl" | [doc: https://raw.githubusercontent.com/lesgourg/class_public/master/explanatory.ini, 2026-10-31] |
 
 - The same symbol means opposite things in two anchors: lower-case $m_{\rm Pl}$ is the reduced mass in Malik & Wands (arXiv:0809.4944, List of Symbols) and the full mass in Copeland et al. (arXiv:hep-th/0603057, Sect. I) and Kinney (arXiv:0902.1529, Eq. 81 (PDF v2)). `[der]` A text must define its symbol.
-- Kinney's Friedmann equation with the full Planck mass is $H^{2}=\left(\frac{\dot{a}}{a}\right)^{2}=\frac{8\pi}{3m_{\rm Pl}^{2}}\left[\frac{1}{2}\dot{\phi}^{2}+V\left(\phi\right)\right]$ (arXiv:0902.1529) [src: Eq. 96].
+- Kinney's Friedmann equation with the full Planck mass is $H^{2}=\left(\frac{\dot{a}}{a}\right)^{2}=\frac{8\pi}{3m_{\rm Pl}^{2}}\left[\frac{1}{2}\dot{\phi}^{2}+V\left(\phi\right)\right]$ (arXiv:0902.1529) [src: Eq. 90 (PDF v2)].
 
 ### Time variable and the direction of e-folds
 <!-- key: time-variable-and-the-direction-of-e-folds -->
@@ -56,7 +56,7 @@ conventions is listed only where a paper states it. Code conventions are
 | Reference work | Conformal time | e-fold variable and direction | Place read |
 |---|---|---|---|
 | Baumann, arXiv:0907.5424 | $\tau$; $\eta$ reserved for the second slow-roll parameter | ${\rm d}N=H{\rm d}t$ in the definition of $\varepsilon$ (text after Eq. 70); the number of e-folds left counts back from the end of inflation (Eq. 82, list below) | [src: Sect. "Notation"; Sect. 6.2, inline, text after Eq. 70] |
-| Kinney, arXiv:0902.1529 | — | $dN\equiv-Hdt$; N increases going backward in time from the end of inflation | [src: Sect. IV, Eq. 95] |
+| Kinney, arXiv:0902.1529 | — | $dN\equiv-Hdt$; N increases going backward in time from the end of inflation | [src: Sect. IV, Eq. 89 (PDF v2)] |
 | Martin et al., arXiv:1303.3787 | $\eta$ (mode equation) | N counted from an initial value: $N-N_{\mathrm{ini}}=-\frac{1}{M_{\scriptscriptstyle{\mathrm{Pl}}}^{2}}\int_{\phi_{\mathrm{ini}}}^{\phi}\frac{V(\chi)}{V_{\chi}(\chi)}\,\mathrm{d}\chi$ | [src: Sect. 3.1, Eq. 3.11 (PDF v5)] |
 | Malik & Wands, arXiv:0809.4944 | $\eta$, with $ds^{2}=a^{2}\left[-d\eta^{2}+\delta_{ij}dx^{i}dx^{j}\right]$ | — | [src: Sect. 2.2.2, Eq. 2.7] |
 | Clifton et al., arXiv:1106.2476 | $\tau=\int dt/a(t)$; dot for physical time, prime for conformal time | — | [src: Sect. 1, inline, text after Eq. 6] |
@@ -154,7 +154,7 @@ Relations stated by the papers:
 | Baumann, arXiv:0907.5424 | second Hubble parameter | $\eta=-\frac{\ddot{\phi}}{H\dot{\phi}}=\varepsilon-\frac{1}{2\varepsilon}\frac{d\varepsilon}{dN}$, with N growing forward in time (text after Eq. 70) | [src: Sect. 6.2, Eq. 73] |
 | Baumann, arXiv:0907.5424 | first potential parameter | $\epsilon_{\rm v}(\phi)\equiv\frac{M_{\rm pl}^{2}}{2}\left(\frac{V_{,\phi}}{V}\right)^{2}$ | [src: Sect. 6.2, Eq. 74] |
 | Baumann, arXiv:0907.5424 | second potential parameter | $\eta_{\rm v}(\phi)\equiv M_{\rm pl}^{2}\frac{V_{,\phi\phi}}{V}$ | [src: Sect. 6.2, Eq. 75] |
-| Kinney, arXiv:0902.1529 | first Hubble parameter | $\epsilon=-\frac{d\ln{H}}{d\ln{a}}=\frac{1}{H}\frac{dH}{dN}$, with N counted backward in time (Eq. 95) | [src: Sect. IV, Eq. 93 (PDF v2)] |
+| Kinney, arXiv:0902.1529 | first Hubble parameter | $\epsilon=-\frac{d\ln{H}}{d\ln{a}}=\frac{1}{H}\frac{dH}{dN}$, with N counted backward in time (Eq. 89 (PDF v2)) | [src: Sect. IV, Eq. 93 (PDF v2)] |
 | Kinney, arXiv:0902.1529 | second Hubble parameter | $\eta\equiv-\frac{\ddot{\phi}}{H\dot{\phi}}=\epsilon+\frac{1}{2\epsilon}\frac{d\epsilon}{dN}$ | [src: Sect. IV, Eq. 97 (PDF v2)] |
 | Martin et al., arXiv:1303.3787 | first Hubble-flow parameter, exact | $\epsilon_{1}=\dfrac{1}{2M_{\scriptscriptstyle{\mathrm{Pl}}}^{2}}\left(\dfrac{\mathrm{d}\phi}{\mathrm{d}N}\right)^{2}$; hierarchy in the list below | [src: Sect. 3.1, Eq. 3.8 (PDF v5)] |
 | Planck 2018 X, inflation, arXiv:1807.06211 | Hubble-flow parameters | $\epsilon_{1}=-{\dot{H}}/{H^{2}}$ and the higher ones by $\epsilon_{n+1}={\dot{\epsilon}_{n}}/(H\epsilon_{n})$ | [src: Table 1, unnumbered display] |
@@ -166,7 +166,7 @@ Relations stated by the papers:
 Relations between Hubble and potential parameters stated by the papers:
 
 - Baumann (arXiv:0907.5424) states, in the slow-roll approximation, $\varepsilon\approx\epsilon_{\rm v}\,,\hskip 18.49988pt\eta\approx\eta_{\rm v}-\epsilon_{\rm v}$ [src: Sect. 6.2, Eq. 80].
-- Kinney (arXiv:0902.1529), with the full Planck mass, gives $\epsilon=\frac{4\pi}{m_{\rm Pl}^{2}}\left(\frac{\dot{\phi}}{H}\right)^{2}\simeq\frac{m_{\rm Pl}^{2}}{16\pi}\left(\frac{V^{\prime}\left(\phi\right)}{V\left(\phi\right)}\right)^{2}$ [src: Sect. IV, Eq. 104].
+- Kinney (arXiv:0902.1529), with the full Planck mass, gives $\epsilon=\frac{4\pi}{m_{\rm Pl}^{2}}\left(\frac{\dot{\phi}}{H}\right)^{2}\simeq\frac{m_{\rm Pl}^{2}}{16\pi}\left(\frac{V^{\prime}\left(\phi\right)}{V\left(\phi\right)}\right)^{2}$ [src: Sect. IV, Eq. 98 (PDF v2)].
 - Martin et al. (arXiv:1303.3787) give, at leading order in slow roll, $\epsilon_{1}\simeq\frac{M_{\scriptscriptstyle{\mathrm{Pl}}}^{2}}{2}\left(\frac{V_{\phi}}{V}\right)^{2}$ [src: Sect. 3.1, Eq. 3.4 (PDF v5)].
 - Martin et al. (arXiv:1303.3787) give $\epsilon_{2}\simeq 2M_{\scriptscriptstyle{\mathrm{Pl}}}^{2}\left[\left(\frac{V_{\phi}}{V}\right)^{2}-\frac{V_{\phi\phi}}{V}\right]$ [src: Sect. 3.1, Eq. 3.5 (PDF v5)].
 - Martin et al. (arXiv:1303.3787) give $\epsilon_{2}\epsilon_{3}\simeq 2M_{\scriptscriptstyle{\mathrm{Pl}}}^{4}\left[\frac{V_{\phi\phi\phi}V_{\phi}}{V^{2}}-3\frac{V_{\phi\phi}}{V}\left(\frac{V_{\phi}}{V}\right)^{2}+2\left(\frac{V_{\phi}}{V}\right)^{4}\right]$ [src: Sect. 3.1, Eq. 3.6 (PDF v5)].
@@ -178,7 +178,7 @@ Relations between Hubble and potential parameters stated by the papers:
 
 | Reference work | Variable expanded | Definition as printed | Place read |
 |---|---|---|---|
-| Komatsu 2010, CMB non-Gaussianity review, arXiv:1003.6097 | Bardeen's curvature perturbation Φ of the matter era, with $\zeta=\frac{5}{3}\Phi$ [src: Sect. 3.3, inline, text after Eq. 21 (PDF v2)] | $\Phi=\Phi_{L}+f_{\rm NL}^{\rm local}\Phi^{2}_{L}$ [src: Sect. 3.3, inline, text after Eq. 25] | Sect. 3.3 |
+| Komatsu 2010, CMB non-Gaussianity review, arXiv:1003.6097 | Bardeen's curvature perturbation Φ of the matter era, with $\zeta=\frac{5}{3}\Phi$ [src: Sect. 3.3, inline, text after Eq. 21 (PDF v2)] | $\Phi=\Phi_{L}+f_{\rm NL}^{\rm local}\Phi^{2}_{L}$ [src: Sect. 3.3, inline, text after Eq. 23 (PDF v2)] | Sect. 3.3 |
 | Planck 2018 IX, arXiv:1905.05697 | Φ, three fifths of ζ on superhorizon scales (Sect. 2.1) | local bispectrum of Φ in Eq. 3; equilateral and orthogonal templates in Eqs. 1–2 | [src: Sects. 2.1–2.2, Eqs. 1–3] |
 | Baumann, arXiv:0907.5424 | ℛ | ${\cal R}({\bf x})={\cal R}_{g}({\bf x})+\frac{3}{5}f_{\rm NL}^{\cal R}\star{\cal R}_{g}^{2}({\bf x})$ | [src: Sect. 17.1.3, Eq. 273] |
 | Malik & Wands, arXiv:0809.4944 | ζ in their sign convention (Eq. 7.61) | $\zeta=\zeta_{1}+\frac{3}{5}f_{NL}\zeta_{1}^{2}+\frac{9}{25}g_{NL}\zeta_{1}^{3}+\ldots$ | [src: Sect. 11, Eq. 11.13] |
@@ -187,8 +187,8 @@ Relations between Hubble and potential parameters stated by the papers:
 - Baumann (arXiv:0907.5424) gives the local bispectrum of ℛ as $B_{\cal R}(k_{1},k_{2},k_{3})=\frac{6}{5}f_{\rm NL}^{\cal R}\Bigl[P_{\cal R}(k_{1})P_{\cal R}(k_{2})+P_{\cal R}(k_{2})P_{\cal R}(k_{3})+P_{\cal R}(k_{3})P_{\cal R}(k_{1})\Bigr]$ [src: Sect. 17.1.3, Eq. 274].
 - Malik & Wands (arXiv:0809.4944) give the bispectrum of ζ with the same coefficient, $B_{\zeta}(\mathbf{k}_{1},\mathbf{k}_{2},\mathbf{k}_{3})=\frac{6}{5}{f_{NL}}\left[P_{\zeta}(k_{1})P_{\zeta}(k_{2})+P_{\zeta}(k_{2})P_{\zeta}(k_{3})+P_{\zeta}(k_{3})P_{\zeta}(k_{1})\right]$ [src: Sect. 11, Eq. 11.7].
 - Komatsu (arXiv:1003.6097) writes the bispectrum of Φ as $\langle\Phi({\bm{k}_{1}})\Phi({\bm{k}_{2}})\Phi({\bm{k}_{3}})\rangle=(2\pi)^{3}\delta^{D}(\bm{k}_{1}+\bm{k}_{2}+\bm{k}_{3})F(k_{1},k_{2},k_{3})$ [src: Sect. 3.3, Eq. 22 (PDF v2)].
-- Komatsu (arXiv:1003.6097) gives the squeezed limit of the local form as $F_{\rm local}(k_{1},k_{1},k_{3}\to 0)=4f_{\rm NL}^{\rm local}P_{\Phi}(k_{1})P_{\Phi}(k_{3})$ [src: Sect. 3.3, Eq. 26].
-- Komatsu (arXiv:1003.6097) quotes, for single-field slow-roll inflation with a canonical kinetic term (Maldacena; Acquaviva et al.), $F_{\rm local}(k_{1},k_{1},k_{3}\to 0)=\frac{5}{3}(1-n_{s})P_{\Phi}(k_{1})P_{\Phi}(k_{3})$ [src: Sect. 3.3, Eq. 27].
+- Komatsu (arXiv:1003.6097) gives the squeezed limit of the local form as $F_{\rm local}(k_{1},k_{1},k_{3}\to 0)=4f_{\rm NL}^{\rm local}P_{\Phi}(k_{1})P_{\Phi}(k_{3})$ [src: Sect. 3.3, Eq. 24 (PDF v2)].
+- Komatsu (arXiv:1003.6097) quotes, for single-field slow-roll inflation with a canonical kinetic term (Maldacena; Acquaviva et al.), $F_{\rm local}(k_{1},k_{1},k_{3}\to 0)=\frac{5}{3}(1-n_{s})P_{\Phi}(k_{1})P_{\Phi}(k_{3})$ [src: Sect. 3.3, Eq. 25 (PDF v2)].
 - Planck 2018 IX (arXiv:1905.05697) writes the local template as $B^{\rm local}_{\Phi}(k_{1},k_{2},k_{3})=2f^{\rm local}_{\rm NL}\Big[P_{\Phi}(k_{1})P_{\Phi}(k_{2})+P_{\Phi}(k_{1})P_{\Phi}(k_{3})+P_{\Phi}(k_{2})P_{\Phi}(k_{3})\Big]=2A^{2}f^{\rm local}_{\rm NL}\left[\frac{1}{k_{1}^{4-n_{\rm s}}k_{2}^{4-n_{\rm s}}}+{\rm cycl.}\right]$ [src: Sect. 2.2, Eq. 3].
 - Chen (arXiv:1002.1416) normalises the bispectrum by $\langle\zeta^{3}\rangle\equiv S(k_{1},k_{2},k_{3})\frac{1}{(k_{1}k_{2}k_{3})^{2}}\tilde{P}_{\zeta}^{2}(2\pi)^{7}\delta^{3}(\sum_{i=1}^{3}{\bf k}_{i})$ [src: Sect. 5.2, Eq. 5.9], with the fiducial $\tilde{P}_{\zeta}$ fixed to $6.1\times 10^{-9}$ at $k_{\rm wmap}=0.027$ Mpc⁻¹ (arXiv:1002.1416) [src: Sect. 5.2, text after Eq. 5.9]. <!-- eq: notation -->
 - `[der]` The variables expanded differ in sign between these works (Malik & Wands' ζ of Eq. 7.61, Riotto's ζ of Sect. 7.7, Baumann's ℛ of Eq. 139) and in normalisation (Φ of the matter era against ζ or ℛ), so an f_NL value is quoted with its variable. No paper read here states the conversion of the sign of f_NL between these conventions (see "Not verified").
@@ -292,7 +292,7 @@ Background equation of state:
 
 | Reference work | Parameterisation | Place read |
 |---|---|---|
-| Linder 2003, arXiv:astro-ph/0208512 | $w(a)=w_{0}+w_{a}(1-a)$ | [src: Sect. II.2, Eq. 6] |
+| Linder 2003, arXiv:astro-ph/0208512 | $w(a)=w_{0}+w_{a}(1-a)$ | [src: Sect. II.B, Eq. 6] |
 | Planck 2015 XIV, arXiv:1502.01590 | $(w_{0},w_{a})$ as the first-order Taylor expansion among its background parameterisations | [src: Sect. 3.1] |
 
 ### Units of lengths and wavenumbers: Mpc or Mpc/h

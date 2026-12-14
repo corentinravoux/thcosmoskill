@@ -23,7 +23,7 @@ Snapshot: 2026-11-02
 ### The number of e-folds at the pivot
 <!-- key: the-number-of-e-folds-at-the-pivot -->
 - **Assumes:** a reheating history, through $\ln R_{\mathrm{rad}}$ or $w_{\rm int}$ (arXiv:1303.3787, Eq. 3.45 (PDF v5); arXiv:1807.06211, Eq. 3.44 (PDF v5)).
-- **Range:** the window $N_{\rm cmb}\approx 40-60$ of Baumann (arXiv:0907.5424) [src: Eq. 85] or "50<N_{*}<60" used by Planck 2018 X for its first-order $(n_s,r)$ predictions of Fig. 8 (arXiv:1807.06211) [src: Sect. 4.2]; ACT notes that the number of e-folds depends on the highly uncertain reheating history (arXiv:2503.14454) [src: Sect. IV.4, footnote 13].
+- **Range:** the window $N_{\rm cmb}\approx 40-60$ of Baumann (arXiv:0907.5424) [src: Eq. 85] or "50<N_{*}<60" used by Planck 2018 X for its first-order $(n_s,r)$ predictions of Fig. 8 (arXiv:1807.06211) [src: Sect. 4.2]; ACT notes that the number of e-folds depends on the highly uncertain reheating history (arXiv:2503.14454) [src: Sect. 4.4, footnote 13].
 - **How it fails:** the verdict on a plateau model can depend on the reheating assumption: Ellis et al. find the Starobinsky model predicting n_s = 0.958–0.963 for reheating temperatures between $100 - 10^{10}$ GeV, and near-instantaneous reheating improving the agreement with the data (arXiv:2510.18656) [src: abstract].
 - **Referee expects:** the reheating assumption stated with every $(n_s,r)$ prediction; arXiv:1303.3787 Sect. 3.2.
 
@@ -40,8 +40,8 @@ Snapshot: 2026-11-02
 
 ### Separate universe and stochastic inflation
 <!-- key: separate-universe-and-stochastic-inflation -->
-- **Assumes:** "Stochastic inflation rests on the separate-universe approximation", the description of long-wavelength fluctuations in an inflating universe as homogeneous perturbations of its background dynamics (arXiv:2509.05124) [src: abstract]; the Langevin equation with its noise term is valid at leading order in slow roll (arXiv:1506.04732) [src: Eq. 1; Sect. 1, text after Eq. 1].
-- **Validity:** stochastic effects are small only for sub-Planckian, not too flat potentials (arXiv:1506.04732) [src: abstract]; perturbative corrections in the classical regime are Eq. 53 of that paper.
+- **Assumes:** "Stochastic inflation rests on the separate-universe approximation", the description of long-wavelength fluctuations in an inflating universe as homogeneous perturbations of its background dynamics (arXiv:2509.05124) [src: abstract]; the Langevin equation with its noise term is valid at leading order in slow roll (arXiv:1506.04732) [src: Eq. 1.1 (PDF v4); Sect. 1, text after Eq. 1.1 (PDF v4)].
+- **Validity:** stochastic effects are small only for sub-Planckian, not too flat potentials (arXiv:1506.04732) [src: abstract]; perturbative corrections in the classical regime are Eq. 4.4 (PDF v4) of that paper.
 - **How it fails:** the separate-universe approximation, valid in most cases, "has been recently pointed out" to break down during transitions between attractor and non-attractor phases, as Briaud et al. recall before including gradient interactions (arXiv:2509.05124) [src: abstract]. The quantum dynamics is "expected to become important when determining the tail" (arXiv:2512.13842) [src: abstract]. In a semi-infinite flat potential with constant drift, forward and time-reversed formulations give similar exponential tails but differ quantitatively (arXiv:2511.21388) [src: abstract].
 - **Referee expects:** arXiv:1506.04732 and arXiv:1912.05399 for tails; a statement of the boundary conditions and of the time variable (e-folds; arXiv:1506.04732, Sect. 2).
 
@@ -53,9 +53,9 @@ Snapshot: 2026-11-02
 <!-- key: convention-traps -->
 
 - **Direction of N.** Baumann counts N forward in his Eq. 70 and backward from the end in his Eq. 82 (arXiv:0907.5424) [src: Sect. 6.2]; Martin et al. count forward from $N_{\rm ini}$ (arXiv:1303.3787, Eq. 3.3 (PDF v5)). `[der]` The sign in front of $d\varepsilon/dN$ follows. See the hub atlas for Kinney's backward convention.
-- **Three meanings of η.** Baumann's second slow-roll parameter η = −φ̈/(Hφ̇) (arXiv:0907.5424, Eq. 73) is not the second Hubble-flow parameter $\epsilon_2$; Martin et al. use η for conformal time (arXiv:1303.3787, Sect. 3.1, text after Eqs. 15 and 16); Kinney's ultra-slow-roll η = 3 is the Hubble slow-roll parameter (arXiv:gr-qc/0503017) [src: abstract]. <!-- num: not a value -->
+- **Three meanings of η.** Baumann's second slow-roll parameter η = −φ̈/(Hφ̇) (arXiv:0907.5424, Eq. 73) is not the second Hubble-flow parameter $\epsilon_2$; Martin et al. use η for conformal time (arXiv:1303.3787, Sect. 3.1, text after Eqs. 3.12 and 3.13 (PDF v5)); Kinney's ultra-slow-roll η = 3 is the Hubble slow-roll parameter (arXiv:gr-qc/0503017) [src: abstract]. <!-- num: not a value -->
 - **Three meanings of α.** The α of α-attractors (Kähler curvature, arXiv:1311.0472), the rate-of-roll constant of constant-roll inflation (arXiv:1411.5021, Eq. 7) and the running $\alpha_{\rm S}$ (arXiv:1303.3787, Eq. 3.27 (PDF v5)).
-- **Pivot scale.** Planck 2018 X compares models at $k=0.002$ Mpc⁻¹ and quotes $r_{0.002}$ (arXiv:1807.06211) [src: Sect. 4.2; abstract]; BICEP/Keck and ACT quote r at 0.05 Mpc⁻¹ (arXiv:2110.00483; arXiv:2503.14454) [src: abstract; Sect. IV.4]. A bound is quoted with its pivot.
+- **Pivot scale.** Planck 2018 X compares models at $k=0.002$ Mpc⁻¹ and quotes $r_{0.002}$ (arXiv:1807.06211) [src: Sect. 4.2; abstract]; BICEP/Keck and ACT quote r at 0.05 Mpc⁻¹ (arXiv:2110.00483; arXiv:2503.14454) [src: abstract; Sect. 4.4]. A bound is quoted with its pivot.
 - **Two parametrisations of the same reheating.** $\ln R_{\rm rad}$ with $\overline{w}_{\rm reh}$ (arXiv:1303.3787, Eqs. 3.41–3.43 (PDF v5)) and $w_{\rm int}$, $\rho_{\rm th}$, $g_{\rm th}$ (arXiv:1807.06211, Eq. 47).
 - **Hilltop scale in Planck 2018 X.** The 95% CL limit stated "in the quartic case" is printed with the subscript of the quadratic scale, $\mu_{2}$ (arXiv:1807.06211) [src: Sect. 4.2]; quote it with that caveat.
 - **Planck mass.** The Starobinsky section of the Encyclopaedia uses $M_{\rm g}$, with $M_{\mathrm{g}}\simeq M_{\scriptscriptstyle{\mathrm{Pl}}}$ after inflation (arXiv:1303.3787) [src: Sect. 4.1.3, text after Eq. 4.48 (PDF v5)]; reduced and full Planck masses are compared in the hub atlas.

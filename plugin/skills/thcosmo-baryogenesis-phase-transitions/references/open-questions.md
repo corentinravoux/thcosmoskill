@@ -81,7 +81,7 @@ For the QCD axion with the Standard-Model $T_{\rm ws}$, and "Assuming the latter
 - "Nucleation when $S(T(t_{n}))\sim 140,$" (arXiv:2305.02357) [src: Eq. 4.61]: valid "only at the electroweak scale and during the radiation dominated era" (arXiv:2305.02357) [src: Sect. 4.7.1, inline, text after Eq. 4.61].
 - "Leading-log collision integrals are conservative for $v_w$": "the typical treatment in the leading-log approximation underestimates the friction", concluded from their Refs. [517, 518] (arXiv:2305.02357) [src: Sect. 5.5.3, text after Eq. 5.65].
 - "Affleck–Dine needs the field to be frozen at a large initial value set by hand": with Hubble-induced terms "there is no need for ad hoc assumptions about the initial value of the field when it begins to oscillate freely" (arXiv:hep-ph/9507453) [src: Sect. 4.3, paragraph beginning "Crucial for the generation"], provided the induced mass squared is negative, which "With minimal Kahler terms only" it is not [src: Sect. 3, text after Eq. 13].
-- "GUT baryogenesis explains the asymmetry": a $B+L$ asymmetry from SU(5) is "washed out" by sphalerons (arXiv:2009.07294) [src: Sect. II.1]; `[der]` only a $B-L$ asymmetry survives.
+- "GUT baryogenesis explains the asymmetry": a $B+L$ asymmetry from SU(5) is "washed out" by sphalerons (arXiv:2009.07294) [src: Sect. II.A]; `[der]` only a $B-L$ asymmetry survives.
 
 ## Not verified
 <!-- key: not-verified -->

@@ -7,7 +7,7 @@ description: Use when deriving, checking or reviewing relativistic cosmology —
 
 Snapshot 2026-12-10. Every equation and number names its paper and
 the place it was read; no equation or number is derived by an agent.
-Conventions: no common convention; Challinor & Lewis use $(+,-,-,-)$ with $\psi$ in $g_{00}$ and the line of sight ${\hat{\mathbf{n}}}$ (arXiv:1105.5292, Sect. III, Eq. 6), Bonvin & Durrer use $(-,+,+,+)$, conformal time and a direction ${\mathbf{n}}$ along which the photon propagates, the source being "seen under the direction $-{\mathbf{n}}$" (arXiv:1105.5280, Sect. II.1, Eq. 4 and text after), gevolution uses $(-,+,+,+)$ in Poisson gauge with $\Psi$ in $g_{00}$ (arXiv:1604.06065, Sect. 2, Eq. 2.1 (PDF v2)); see `references/formalism.md`, Conventions. Re-read the cited paper before
+Conventions: no common convention; Challinor & Lewis use $(+,-,-,-)$ with $\psi$ in $g_{00}$ and the line of sight ${\hat{\mathbf{n}}}$ (arXiv:1105.5292, Sect. III, Eq. 6), Bonvin & Durrer use $(-,+,+,+)$, conformal time and a direction ${\mathbf{n}}$ along which the photon propagates, the source being "seen under the direction $-{\mathbf{n}}$" (arXiv:1105.5280, Sect. II.A, Eq. 4 and text after), gevolution uses $(-,+,+,+)$ in Poisson gauge with $\Psi$ in $g_{00}$ (arXiv:1604.06065, Sect. 2, Eq. 2.1 (PDF v2)); see `references/formalism.md`, Conventions. Re-read the cited paper before
 an equation or a number enters a manuscript.
 
 ## File map
@@ -54,7 +54,7 @@ an equation or a number enters a manuscript.
 ## Errors that recur
 <!-- key: errors-that-recur -->
 
-- Mixing Bonvin & Durrer's ${\mathbf{n}}$ (propagation direction) with Challinor & Lewis's line of sight ${\hat{\mathbf{n}}}$ (arXiv:1105.5280, Sect. II.1; arXiv:1105.5292, Sect. III); `[der]` the two papers define the direction differently and neither states a conversion: check the sign of every Doppler and dipole term before combining them.
+- Mixing Bonvin & Durrer's ${\mathbf{n}}$ (propagation direction) with Challinor & Lewis's line of sight ${\hat{\mathbf{n}}}$ (arXiv:1105.5280, Sect. II.A; arXiv:1105.5292, Sect. III); `[der]` the two papers define the direction differently and neither states a conversion: check the sign of every Doppler and dipole term before combining them.
 - Combining convergences defined differently: Challinor & Lewis's footnote 3 says other authors include "additional terms that we are including separately" (arXiv:1105.5292).
 - Applying a constant bias to the Newtonian-gauge density on large scales: "In the simplest case we might expect" a constant bias for the synchronous-gauge number perturbation (arXiv:1105.5292, Sect. III, text after Eq. 30), and "on the largest scales it is still important to use the correct Newtonian gauge density source" (Sect. V.A).
 - Keeping only the $\partial{\mathbf{v}}/\partial\chi$ term "when calculating the distribution for all sources", where "all the source velocity terms" "nearly cancel" (arXiv:1105.5292, Sect. V.A).

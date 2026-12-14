@@ -7,7 +7,7 @@ description: Use when deriving, checking or reviewing the theory of cosmic neutr
 
 Snapshot 2026-11-19. Every equation and number names its paper and
 the place it was read; no equation or number is derived by an agent.
-Conventions: natural units; Lesgourgues & Pastor (arXiv:astro-ph/0603494) use signature (+,−,−,−) with φ in $g_{00}$, Ma & Bertschinger (arXiv:astro-ph/9506072) use (−,+,+,+) with ψ in $g_{00}$; $N_{\rm eff}$ defined through ρ_ν/ρ_γ (arXiv:2012.02726, Eq. 1, limit T/m_e → 0); see `references/formalism.md` and the hub's `references/conventions.md`. <!-- num: not a value --> Re-read the cited paper before
+Conventions: natural units; Lesgourgues & Pastor (arXiv:astro-ph/0603494) use signature (+,−,−,−) with φ in $g_{00}$, Ma & Bertschinger (arXiv:astro-ph/9506072) use (−,+,+,+) with ψ in $g_{00}$; $N_{\rm eff}$ defined through ρ_ν/ρ_γ (arXiv:2012.02726, Eq. 2.1 (PDF v3), limit T/m_e → 0); see `references/formalism.md` and the hub's `references/conventions.md`. <!-- num: not a value --> Re-read the cited paper before
 an equation or a number enters a manuscript.
 
 ## File map
@@ -28,7 +28,7 @@ an equation or a number enters a manuscript.
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->
 
-- $N_{\rm eff}$ is defined by $\left.\frac{\rho_{\nu}}{\rho_{\gamma}}\right|_{T/m_{e}\to 0}\equiv\frac{7}{8}\Big(\frac{4}{11}\Big)^{4/3}N_{\rm eff}^{\rm SM},$ (arXiv:2012.02726) [src: Eq. 1]; the benchmark is $N_{\rm eff}^{\rm SM} = 3.0440 \pm 0.0002$, its error dominated by numerics and $\sin^2\theta_{12}$ (arXiv:2012.02726) [src: abstract].
+- $N_{\rm eff}$ is defined by $\left.\frac{\rho_{\nu}}{\rho_{\gamma}}\right|_{T/m_{e}\to 0}\equiv\frac{7}{8}\Big(\frac{4}{11}\Big)^{4/3}N_{\rm eff}^{\rm SM},$ (arXiv:2012.02726) [src: Eq. 2.1 (PDF v3)]; the benchmark is $N_{\rm eff}^{\rm SM} = 3.0440 \pm 0.0002$, its error dominated by numerics and $\sin^2\theta_{12}$ (arXiv:2012.02726) [src: abstract].
 - The deviation from 3 is mostly the $m_e/T_d$ correction (+0.04) and the ${\cal O}(e^2)$ QED equation of state (+0.01); non-instantaneous decoupling gives −0.005 (arXiv:2012.02726) [src: Table 5].
 - 3.046 is stale: it misses the ${\cal O}(e^3)$ correction (arXiv:2012.02726) [src: Sect. 6]. The claim of 3.043 (arXiv:2306.05460) [src: abstract] is disputed: the NLO rate effect is "about a factor of 30 smaller" (arXiv:2402.18481) [src: abstract].
 - A light thermal relic adds $\Delta N_{\rm eff}=\frac{4}{7}g_{X,\star}\left(\frac{T_{X}}{T_{\nu}}\right)^{4}=\frac{4}{7}g_{X,\star}\left(\frac{43}{4g_{\star}(T_{F})}\right)^{4/3}\ ,$ (arXiv:2203.07943) [src: Eq. 2]; any species once in equilibrium gives $\Delta N_{\rm eff}\geq 0.027$ unless the thermal history changes [src: Sect. 2.1]; a reheating temperature below $T_F$ evades it (arXiv:1604.08614) [src: Sect. 1].
@@ -42,7 +42,7 @@ an equation or a number enters a manuscript.
 - The strongly interacting neutrino mode is disfavoured with odds of 5:100000 by DESI DR1 FS + BAO + CMB-SPA (arXiv:2610.26654) [src: abstract].
 - Neutrino-decay limits from the $(m/E)^3$ damping rate are superseded: the rate scales as $(m/E)^5$ (arXiv:2011.01502) [src: abstract], with a daughter-mass factor that makes limits "remarkably independent of the parent mass" (arXiv:2203.09075) [src: abstract].
 - Cosmology presses on fully thermalised light sterile neutrinos, not on partially populated ones (arXiv:2606.21518) [src: abstract].
-- Mixing-only sterile neutrinos with short-baseline parameters thermalise: N_eff ≃ 4 in the 3+1 kinetic calculation with the full mixing matrix (arXiv:1905.11290) [src: abstract]; the proposals that reconcile them with cosmology "are based on a reduction of the effective sterile neutrino abundance": a lepton asymmetry, a low reheating temperature, late reheating of photons, secret interactions (arXiv:2106.05913) [src: Chap. 4, Sect. 3.2] (`references/formalism.md`, `references/models.md`).
+- Mixing-only sterile neutrinos with short-baseline parameters thermalise: N_eff ≃ 4 in the 3+1 kinetic calculation with the full mixing matrix (arXiv:1905.11290) [src: abstract]; the proposals that reconcile them with cosmology "are based on a reduction of the effective sterile neutrino abundance": a lepton asymmetry, a low reheating temperature, late reheating of photons, secret interactions (arXiv:2106.05913) [src: Sect. 5.3.2] (`references/formalism.md`, `references/models.md`).
 - An asymmetry adds $\Delta N_{\mathrm{eff}}=\sum_{\alpha=e,\mu,\tau}{\left[\frac{30}{7}\left(\frac{\xi_{\alpha}^{\mathrm{BBN}}}{\pi}\right)^{2}+\frac{15}{7}\left(\frac{\xi_{\alpha}^{\mathrm{BBN}}}{\pi}\right)^{4}\right]}\,.$ (arXiv:2405.06509) [src: Eq. 15], stated there to apply "virtually" only to equal initial asymmetries; without that assumption the allowed primordial asymmetries are "generically unbound" by current data [src: abstract].
 
 ## Checks a referee makes
@@ -64,7 +64,7 @@ an equation or a number enters a manuscript.
 - Extrapolating dark-radiation BBN fits to $\Delta N_{\rm eff}<0$ (arXiv:2507.23354) [src: abstract].
 - Using pre-2020 invisible-decay limits (arXiv:1907.05425) built on the $(m/E)^3$ rate (arXiv:2011.01502) [src: abstract].
 - Assuming a lower neutrino abundance relaxes the mass bound: $T_\nu$ and $\sum m_\nu$ are positively correlated (arXiv:2609.15970) [src: abstract].
-- Citing "secret interactions" as a working escape for eV sterile neutrinos: the review of Dasgupta & Kopp judges the "vanilla version" ruled out for the short-baseline mass and mixing, "for both heavy and light mediators", on the studies of its Refs. [338, 359, 360] (arXiv:2106.05913) [src: Chap. 4, Sect. 3.2, paragraph after Fig. 8 caption].
+- Citing "secret interactions" as a working escape for eV sterile neutrinos: the review of Dasgupta & Kopp judges the "vanilla version" ruled out for the short-baseline mass and mixing, "for both heavy and light mediators", on the studies of its Refs. [338, 359, 360] (arXiv:2106.05913) [src: Sect. 5.3.2, paragraph after Fig. 8 caption].
 - Assuming that oscillations equalise the flavour asymmetries before BBN: "flavor 'equilibration' is not true in general" (arXiv:2405.06509) [src: abstract].
 
 ## Related skills

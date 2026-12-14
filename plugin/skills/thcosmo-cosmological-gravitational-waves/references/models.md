@@ -19,7 +19,7 @@ Snapshot: 2026-11-12
 
 ### Axion inflation with gauge-field production
 <!-- key: axion-inflation-with-gauge-field-production -->
-- **Defining equations:** $\Delta{\cal L}=-\frac{1}{4\,\Lambda}\,\phi\,F_{\mu\nu}\,\tilde{F}^{\mu\nu}\,,$ (arXiv:1801.04268) [src: Eq. 238], with ξ defined in Eq. 228 (PDF v3) of the same review.
+- **Defining equations:** $\Delta{\cal L}=-\frac{1}{4\,\Lambda}\,\phi\,F_{\mu\nu}\,\tilde{F}^{\mu\nu}\,,$ (arXiv:1801.04268) [src: Eq. 227 (PDF v3)], with ξ defined in Eq. 228 (PDF v3) of the same review.
   - Introduced as a GW source in Sorbo 2011 (arXiv:1101.1525), whose tensor modes are chiral and give "non-vanishing TB and EB correlation functions" in the CMB [src: abstract].
 - **Parameters:** $\Lambda$ (or the axion decay constant), the potential, which fixes the growth of $\xi$.
 - **Predictions:** a blue, chiral, non-Gaussian tensor background, $h^{2}\Omega_{\rm GW}^{\rm(pp)}\simeq 1.5\cdot 10^{-13}(H/m_{\rm Pl})^{4}(e^{4\pi\xi}/{\xi^{6}})$ for $\xi>1$ (arXiv:1801.04268) [src: Sect. 6.1.2, inline, text after Eq. 230 (PDF v3)]; LISA probes "e.g. $\xi\gtrsim 3.5$" [src: Sect. 6.1.2, text after Fig. 5].
@@ -33,7 +33,7 @@ Snapshot: 2026-11-12
 
 ### Preheating by parametric resonance
 <!-- key: preheating-by-parametric-resonance -->
-- **Defining equations:** a daughter field coupled as $g^2\phi^2X^2$, Eqs. 283 and 287–288 of Caprini & Figueroa 2018 (arXiv:1801.04268), in `formalism.md`. <!-- num: not a value -->
+- **Defining equations:** a daughter field coupled as $g^2\phi^2X^2$, Eqs. 272 and 276–277 (PDF v3) of Caprini & Figueroa 2018 (arXiv:1801.04268), in `formalism.md`. <!-- num: not a value -->
 - **Parameters:** resonance parameter $q_{\rm i}$, inflaton mass or self-coupling, equation of state $w$ after production.
 - **Predictions:** one peak at $f_{p}=\epsilon_{\rm f}^{1/4}\left(\frac{q_{\rm i}}{10^{4}}\right)^{0.67}\times 2.0\cdot 10^{8}\ {\rm Hz}\,,$ for $\frac{1}{2}m^2\phi^2$ preheating (arXiv:1801.04268) [src: Eq. 288 (PDF v3)]; the peak amplitude decreases with $q_{\rm i}$ [src: Sect. 7.1, text after Eq. 287 (PDF v3)].
   - With a localised one-loop Coleman–Weinberg correction to an α-attractor T-model, self-resonance gives a peaked spectrum, or "a smooth and enhanced spectrum" if the quadratic term turns negative; the signals "lie in the ultra-high-frequency regime at frequencies above the kHz range" (Inada et al. 2026, arXiv:2607.18381) [src: abstract].
@@ -46,7 +46,7 @@ Snapshot: 2026-11-12
 
 ### Gauge preheating (Abelian, dilatonic or axial coupling)
 <!-- key: gauge-preheating-abelian-dilatonic-or-axial -->
-- **Defining equations:** scalar and pseudoscalar inflatons "coupled directly to Abelian gauge fields via either a dilatonic coupling to the gauge-field kinetic term or an axial coupling to a Chern-Simons term" (Adshead, Giblin & Weiner 2018, arXiv:1805.04550) [src: abstract]; `[der]` the axial coupling has the form of Eq. 238 of arXiv:1801.04268 (`formalism.md#inflationary-sources-beyond-vacuum-fluctuations`). <!-- num: not a value -->
+- **Defining equations:** scalar and pseudoscalar inflatons "coupled directly to Abelian gauge fields via either a dilatonic coupling to the gauge-field kinetic term or an axial coupling to a Chern-Simons term" (Adshead, Giblin & Weiner 2018, arXiv:1805.04550) [src: abstract]; `[der]` the axial coupling has the form of Eq. 227 (PDF v3) of arXiv:1801.04268 (`formalism.md#inflationary-sources-beyond-vacuum-fluctuations`). <!-- num: not a value -->
 - **Parameters:** the energy scale and the shape of the inflaton potential (Adshead, Giblin, Pieroni & Weiner 2019, arXiv:1909.12842) [src: abstract], and the axion–gauge coupling, written $\alpha/f$ in arXiv:1909.12843 [src: text after Fig. 1]. <!-- num: not a value -->
 - **Predictions:** "gravitational waves are produced efficiently during the preheating phase, with a signature louder than most cosmological signals", and "For axially coupled fields the resulting gravitational wave spectrum is helically polarized" (arXiv:1805.04550) [src: abstract]. Preheating into Abelian gauge fields "generically leads to a large gravitational wave background that contributes significantly" to $N_\mathrm{eff}$, with an efficiency "correlated with the tensor-to-scalar ratio, $r$" (arXiv:1909.12842) [src: abstract]. For preheating backgrounds in general, "unless the inflationary scale is especially low, this stochastic gravitational wave background would reside at high frequencies (typically $10^{6}\lesssim f\lesssim 10^{9}$)", the range printed without a unit (arXiv:1909.12843) [src: second paragraph of the text, inline].
 - **Consistency:** none found among the sources read.

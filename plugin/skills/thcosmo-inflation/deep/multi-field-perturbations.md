@@ -122,7 +122,7 @@ The sources read give these conditions, each with its limit:
 <!-- key: not-verified -->
 
 - The application sections of Gordon et al. (Sects. III–IV: the correlation at the end of inflation and preheating) were not read.
-- Wands et al.'s initial spectra (Sect. IV) beyond Eq. 2.17 (PDF v2), and their model-dependent curvaton relations (Sect. VI), were not transcribed.
+- Wands et al.'s initial spectra (Sect. IV) beyond Eq. 27, and their model-dependent curvaton relations (Sect. VI), were not transcribed.
 - Numerical δN and transport-equation methods, and their codes, were not researched; codes belong to `thcosmo-theory-codes`.
 - The relation between Gordon's $\dot\theta$ and the dimensionless $\eta_\perp$ was not found printed in a paper read.
 - The bodies of arXiv:2606.29796 and arXiv:2603.03204 were not read.
