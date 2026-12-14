@@ -81,7 +81,7 @@ Bellini & Sawicki's Table 2 gives each α combination in the variables of five e
 | Gubitosi et al. (Refs. 34, 36) | $M_{*}^{2}f+2m_{4}^{2}$ | $M_{*}^{2}\dot{f}+2\left(m_{4}^{2}\right)^{\cdot}$ | $2c+4M_{2}^{4}$ | $-m_{3}^{3}-M_{*}^{2}\dot{f}$ | $-2m_{4}^{2}$ | arXiv:1404.3713 [src: Table 2] |
 | Bloomfield et al. (Refs. 35, 37) | $m_{0}^{2}\Omega+\bar{M}_{2}^{2}$ | $m_{0}^{2}\dot{\Omega}+\dot{\bar{M}}_{2}^{2}$ | $2c+4M_{2}^{4}$ | $-\bar{M}_{1}^{3}-m_{0}^{2}\dot{\Omega}$ | $-\bar{M}_{2}^{2}$ | arXiv:1404.3713 [src: Table 2] |
 
-"Our $\alpha_{\textrm{K}}$ is a combination of the EFT variables c and $M_{2}^{4}$: they never appear separately in the perturbations equations (18-22) or stability conditions (14-15) and therefore cannot be individually constrained" (arXiv:1404.3713) [src: Table 2 caption]. <!-- num: not a value -->
+"Our $\alpha_{\textrm{K}}$ is a combination of the EFT variables c and $M_{2}^{4}$: they never appear separately in the perturbations equations (3.17-3.21) or stability conditions (3.13-3.14) and therefore cannot be individually constrained" (arXiv:1404.3713) [src: Table 2 caption]. <!-- num: not a value -->
 
 `[der]` The ${\cal G}_T$, ${\cal F}_T$ and Θ of the first row carry the names of Kobayashi's tensor and $b_2$ functions in `formalism.md`; whether De Felice et al. normalise them as Kobayashi does was not checked.
 
