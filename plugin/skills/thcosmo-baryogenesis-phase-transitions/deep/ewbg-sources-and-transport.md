@@ -111,7 +111,7 @@ The 2025 review by two of the same authors and de Vries draws the practical rule
 - Kainulainen, Prokopec, Schmidt & Weinstock 2001, arXiv:hep-ph/0105295 — derivation: the semiclassical force from the gradient expansion (Sects. 2.1–2.2, 6).
 - Fromme & Huber 2006, arXiv:hep-ph/0604159 — the small-velocity top-transport network (FH06) used for a decade (abstract and Sect. 3 read).
 - Riotto 1998, arXiv:hep-ph/9803357 — the VIA source with memory effects, now superseded (abstract read).
-- Cline & Kainulainen 2020, arXiv:2001.00568 — extension: full-$v_w$ fluid equations, η_B formula, VIA against WKB on one network (Sects. 3, IV.1, VI).
+- Cline & Kainulainen 2020, arXiv:2001.00568 — extension: full-$v_w$ fluid equations, η_B formula, VIA against WKB on one network (Sects. 3, 4.1, 6).
 - Postma, van de Vis & White 2022, arXiv:2206.01120 — critique: the leading-order VIA source cancels (Sects. 3.5, 5).
 - Kainulainen 2021, arXiv:2108.08336 — critique: VIA ill-defined, thermal semiclassical sources (abstract read).
 - Barni 2025, arXiv:2510.21915 — lectures and code: from the force to η_B, Green's-function solution (Sects. 6.2, 7.1).

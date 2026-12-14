@@ -170,7 +170,7 @@ Chosen by their weight in the CosmoVerse white paper (arXiv:2504.01669, v3, Sect
 ## Not verified
 <!-- key: not-verified -->
 
-- Tachyon, dilatonic ghost-condensate and assisted quintessence models (arXiv:hep-th/0603057, Sects. V.C, V.5, VIII.3): listed in the review, not carded.
+- Tachyon, dilatonic ghost-condensate and assisted quintessence models (arXiv:hep-th/0603057, Sects. V.C, V.E, VIII.C): listed in the review, not carded.
 - Emergent dark energy variants, vacuum metamorphosis and the other late-time models of arXiv:2504.01669, Sects. 4.2.1.f–h: not read.
 - The 2025–2026 observational status of k-essence, Chaplygin gas, holographic dark energy and tracker quintessence: no dedicated paper read.
 - Bound Dark Energy (arXiv:2601.08943) is cited in `results.md` from its abstract only; no card.
