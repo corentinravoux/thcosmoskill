@@ -10,8 +10,8 @@ Snapshot: 2026-11-13
 | Result | Value as printed | Assumptions | Paper | Place |
 |---|---|---|---|---|
 | Profile universality at fixed $q$ | "different curvature profiles with the same $q$-parameters have the same threshold $\delta_{\mathrm{c}}$ upon deviation of $\mathcal{O}(2\,\text{--}\,3)\%$" | "in the case of a radiation-dominated universe", "employing detailed numerical simulations" of their Ref. [78]; spherical symmetry | Escrivà, Kühnel & Tada, arXiv:2211.05767 | [src: Sect. II.D, text after Eq. II.25b] |
-| Range of thresholds | "a range of choices of $\delta_{\mathrm{c}}\in[0.4,2/3]$" shown against $q$ for three profiles | radiation domination; from their Refs. [68, 78]; Fig. 3 | Escrivà, Kühnel & Tada, arXiv:2211.05767 | [src: Sect. II.D, text after Fig. 2] |
-| Maximal threshold | $\delta_{\mathrm{c,max}}$ "matches the analytical estimate for $\delta_{\mathrm{c,max}}=f(w)$ if $w\geq 1/3$, but not anymore for softer equations of state" | limit $q\to\infty$; from their Ref. [58] | Escrivà, Kühnel & Tada, arXiv:2211.05767 | [src: Sect. II.D, inline, text after Fig. 2] |
+| Range of thresholds | "a range of choices of $\delta_{\mathrm{c}}\in[0.4,2/3]$" shown against $q$ for three profiles | radiation domination; from their Refs. [68, 78]; Fig. 3 | Escrivà, Kühnel & Tada, arXiv:2211.05767 | [src: Sect. II.D, paragraph beginning "Figures 3 and 4 depict"] |
+| Maximal threshold | $\delta_{\mathrm{c,max}}$ "matches the analytical estimate for $\delta_{\mathrm{c,max}}=f(w)$ if $w\geq 1/3$, but not anymore for softer equations of state" | limit $q\to\infty$; from their Ref. [58] | Escrivà, Kühnel & Tada, arXiv:2211.05767 | [src: Sect. II.D, inline, paragraph beginning "Figures 3 and 4 depict"] |
 | Gaussian profiles in $\zeta$ | "$0.442<\delta_{\mathrm{c}}<0.656$ for $0.34\lesssim p\lesssim 2$" | "A family of Gaußian profiles with" $\zeta(\tilde{r})=\mu\exp[-(r/r_{\mathrm{m}})^{2p}]$ "was considered in Reference [81]", "for" $w=1/3$ | Escrivà, Kühnel & Tada, arXiv:2211.05767 | [src: Sect. II.D, inline, text after Eq. II.27] |
 | Non-sphericity | "the threshold is not substantially affected by slight deviations from sphericity" | "for the case of a radiation-dominated universe", their Ref. [96]; "The situation can be different when non-zero angular momentum is considered, or for a softer equation of state than that of a radiation fluid" | Escrivà, Kühnel & Tada, arXiv:2211.05767 | [src: Sect. II.D, text after Eq. II.29] |
 | Analytic estimate of the averaged threshold | "within $\approx 6\%$ of the simulated values, and within $\approx 2\%$ for the case $w=1/3$"; $\bar{\mathcal{C}}_{\mathrm{c}}(1/3)=0.412748$ | Eq. II.36 with the fits of their Ref. [58], "for $w\geq 1/3$"; the accuracy as found in their Ref. [58] ("Therein, it was found") | Escrivà, Kühnel & Tada, arXiv:2211.05767 | [src: Sect. II.F, inline, text after Eq. II.39b] |
@@ -186,6 +186,6 @@ Snapshot: 2026-11-13
 <!-- key: not-verified -->
 
 - Measured PBH limits after 2020 (microlensing, LVK, CMB accretion, 21 cm) were not read here; they are in cosmoskill and in `thcosmo-dark-matter-models`.
-- The thermal-history mass function and QCD-epoch thresholds (arXiv:2211.05767, Sects. II.K–II.12) were not read.
+- The thermal-history mass function and QCD-epoch thresholds (arXiv:2211.05767, Sects. II.K–II.L) were not read.
 - No measured monopole-flux bound was read.
 - The spin results beyond the one-line statement of arXiv:2211.05767, Sect. IV, were not read.

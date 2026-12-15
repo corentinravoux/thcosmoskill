@@ -68,7 +68,7 @@ Snapshot: 2026-11-13
 ## Unresolved calculations
 <!-- key: unresolved-calculations -->
 
-- Thresholds for softer equations of state and time-dependent $w$ (QCD epoch): $\delta_{\mathrm{c,max}}=f(w)$ fails below $w=1/3$ "for which a numerical approach is required" (arXiv:2211.05767) [src: Sect. II.D, inline, text after Fig. 2]. <!-- num: not a value -->
+- Thresholds for softer equations of state and time-dependent $w$ (QCD epoch): $\delta_{\mathrm{c,max}}=f(w)$ fails below $w=1/3$ "for which a numerical approach is required" (arXiv:2211.05767) [src: Sect. II.D, inline, paragraph beginning "Figures 3 and 4 depict"]. <!-- num: not a value -->
 - Matter-dominated collapse: with dust the computation "crashes" unless the singularity "is hidden well inside the apparent horizon", while with collisionless particles "the threshold of black hole formation is significantly smaller than the previous analytic estimation by an order of magnitude" (arXiv:2609.14218) [src: abstract].
 - Collapse of PBH clusters and clustering with non-perturbative non-Gaussianity: a general bias formula exists under its stated assumptions (arXiv:2609.11306) [src: abstract].
 - Delayed-decay PBHs: $\delta(t_\mathrm{H})$ as a criterion is "highly sensitive to wall structure and model details" (arXiv:2601.21878) [src: abstract].

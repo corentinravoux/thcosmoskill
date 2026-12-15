@@ -113,7 +113,7 @@ PBHs from the annihilation: Ferreira et al. propose that "rare false vacuum pock
 
 - Avelino, Martins & Oliveira 2005, arXiv:hep-ph/0507272 (foundation) — the one-scale model for walls.
 - Saikawa 2017, arXiv:1703.02576 (review) — Sects. 2.2–2.3: scaling, bias, annihilation, BBN and domination bounds.
-- Hiramatsu, Kawasaki & Saikawa 2013, arXiv:1309.5001 (derivation) — Sects. III.B and IV.1: measuring $\mathcal A$ on a lattice.
+- Hiramatsu, Kawasaki & Saikawa 2013, arXiv:1309.5001 (derivation) — Sects. III.B and IV.A: measuring $\mathcal A$ on a lattice.
 - Hiramatsu, Kawasaki, Saikawa & Sekiguchi 2012, arXiv:1207.3166 (extension) — Sect. 3.1: string–wall networks for $N_{\rm DW}=2$–6.
 - Martins, Rybak, Avgoustidis & Shellard 2016, arXiv:1602.01322 (derivation) — Sects. II–IV: VOS from the wall action and its calibration.
 - Avelino 2019, arXiv:1910.07011, and Avelino 2020, arXiv:2001.06318 (critique) — parameter-free VOS against the parametric model and simulations.

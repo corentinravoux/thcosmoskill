@@ -17,7 +17,7 @@ Snapshot: 2026-11-13
 
 - **Assumes:** the length scale of the perturbation is much larger than the Hubble radius, $\epsilon\ll 1$; "Essentially it considers that the characteristic length scale of the inhomogeneity, say $L$, is much larger than the Hubble horizon" (arXiv:2211.05767) [src: Sect. II.C, text before Eq. II.11].
 - **Validated:** the compaction function at $\mathcal{O}(\epsilon^{2})$ is "a time-independent quantity for superhorizon fluctuations as long as $w$ is constant" (arXiv:2211.05767) [src: Sect. II.C, text after Eq. II.19]; higher orders are in its Ref. [77] [src: Sect. II.C, text after Eq. II.12e].
-- **Fails:** `[der]` when $w$ varies (QCD epoch, thermal history; arXiv:2211.05767, Sects. II.K–II.12, not read here), since the time independence above holds "as long as $w$ is constant". <!-- num: not a value -->
+- **Fails:** `[der]` when $w$ varies (QCD epoch, thermal history; arXiv:2211.05767, Sects. II.K–II.L, not read here), since the time independence above holds "as long as $w$ is constant". <!-- num: not a value -->
 - **Cite:** Shibata & Sasaki 1999 (arXiv:gr-qc/9905064) for the formulation; arXiv:1809.02127.
 
 ## Critical scaling of the PBH mass

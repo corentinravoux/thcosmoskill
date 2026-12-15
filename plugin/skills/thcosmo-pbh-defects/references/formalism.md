@@ -22,7 +22,7 @@ Pointers on conventions that matter in this domain:
 ## PBH collapse threshold and the compaction function
 <!-- key: pbh-collapse-threshold-and-the-compaction -->
 
-All equations of this section are from the review of Escrivà, Kühnel & Tada 2022 (arXiv:2211.05767), Sects. II.B–II.4, for a perfect fluid $p=w\rho$ with constant $w$ under spherical symmetry, in comoving gauge and $G_{\mathrm{N}}=c=1$. <!-- eq: notation -->
+All equations of this section are from the review of Escrivà, Kühnel & Tada 2022 (arXiv:2211.05767), Sects. II.B–II.D, for a perfect fluid $p=w\rho$ with constant $w$ under spherical symmetry, in comoving gauge and $G_{\mathrm{N}}=c=1$. <!-- eq: notation -->
 
 - Superhorizon metric: on scales $R_{\mathrm{m}}\gg R_{H}$ the metric "can be approximated by" $\mathrm{d}s^{2}=-\,\mathrm{d}t^{2}+a^{2}(t)\mathrm{e}^{2\mspace{1.5mu}\zeta(\tilde{r})}\mspace{-2.5mu}\left(\mathrm{d}\tilde{r}^{2}+\tilde{r}^{2}\mathrm{d}\Omega^{2}\right)$ (arXiv:2211.05767) [src: Eq. II.7], shown in their Ref. [56] [src: Sect. II.C, inline, text before Eq. II.7]; $\zeta$ and the curvature profile $K(r)$ are "frozen (i.e. constant)" on those scales "considering adiabatic fluctuations" and are related by $K(r)r^{2}=-\,\tilde{r}\zeta^{\prime}(\tilde{r})\big[2+\tilde{r}\zeta^{\prime}(\tilde{r})\big]$ [src: Eq. II.9].
 - Gradient expansion: the expansion parameter is the ratio of the Hubble radius to the length scale of the fluctuation, $\epsilon\ll 1$ on superhorizon scales [src: Eq. II.11; Sect. II.C, inline, text after Eq. II.11]. At leading order, $\mathcal{O}(\epsilon^{2})$, the density contrast is $\frac{\delta\rho}{\rho_{\mathrm{b}}}(r,\mspace{1.5mu}t)=f(w)\mspace{-1.5mu}\left(\frac{1}{a(t)\mspace{1mu}H(t)}\right)^{\mspace{-6mu}2}\left[K(r)+\frac{r}{3}K^{\prime}(r)\right]$ (arXiv:2211.05767) [src: Eq. II.16a], with $f(w)\coloneqq\frac{3(1+w)}{(5+3\mspace{1.5mu}w)}$ [src: Eq. II.17].
@@ -98,7 +98,7 @@ Equations from Carr, Kohri, Sendouda & Yokoyama 2020 (arXiv:2002.12778), Sect. I
 ## Hawking evaporation
 <!-- key: hawking-evaporation -->
 
-From Carr, Kohri, Sendouda & Yokoyama 2020 (arXiv:2002.12778), Sects. I.D–I.4.1.
+From Carr, Kohri, Sendouda & Yokoyama 2020 (arXiv:2002.12778), Sects. I.D–I.D.1.
 
 - Hawking temperature, quoted from Hawking's paper (their Ref. [136]): $T_{\mathrm{BH}}=\frac{\hbar\,c^{3}}{8\pi\,G\,M\,k_{\mathrm{B}}}\sim 10^{-7}\,\left(\frac{M}{M_{\odot}}\right)^{-1}\,\mathrm{K}$ (arXiv:2002.12778) [src: Eq. 9], so black holes "evaporate completely on a timescale" $\tau(M)\sim\frac{G^{2}\,M^{3}}{\hbar\,c^{4}}\sim 10^{64}\,\left(\frac{M}{M_{\odot}}\right)^{3}\,\mathrm{yr}$ [src: Eq. 10]. Hawking's 1974–1975 papers were not read; they are cited through this review.
 - In units $M\equiv M_{10}\times 10^{10}$ g: $T_{\mathrm{BH}}\approx 1.06\,M_{10}^{-1}\,\mathrm{TeV}$ (arXiv:2002.12778) [src: Eq. 11], which "assumes that the hole has no charge or angular momentum"; mass loss $\frac{\mathrm{d}M_{10}}{\mathrm{d}t}=-5.34\times 10^{-5}\,f(M)\,M_{10}^{-2}\,\mathrm{s}^{-1}$ [src: Eq. 12], with $f(M)$ "a measure of the number of emitted particle species, normalised to unity for a black hole with $M\gg 10^{17}\,\mathrm{g}$" [src: Sect. I.D.1, text after Eq. 12].
