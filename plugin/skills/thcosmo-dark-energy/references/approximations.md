@@ -57,7 +57,7 @@ Snapshot: 2026-11-03
 - Conventions stated: Planck mass, the definition of X, the sign of Q, the meaning of β.
 - A claimed phantom phase: is it a property of a model or of the parameterisation? Is the field a ghost, and if so what is the cutoff (arXiv:hep-ph/0311312)?
 - A claimed crossing of w = −1 in a single-field, minimally coupled model: does it evade the no-go (arXiv:astro-ph/0407107; arXiv:2606.01360)?
-- Interacting dark energy: perturbations treated consistently, large-scale stability shown (arXiv:0804.0232), not only the background fitted (arXiv:2606.21826, Sect. III.1); sign-switching solutions checked for negative densities (arXiv:2601.03122).
+- Interacting dark energy: perturbations treated consistently, large-scale stability shown (arXiv:0804.0232), not only the background fitted (arXiv:2606.21826, Sect. 3.1); sign-switching solutions checked for negative densities (arXiv:2601.03122).
 - Dark-energy perturbations: sound speed stated; PPF or equivalent for crossings (arXiv:0808.3125).
 - Model evidence: prior dependence shown (arXiv:2411.13637); dependence on the SN Ia compilation shown (arXiv:2512.10585; arXiv:2606.21826).
 - Early dark energy: priors on $f_{\rm EDE}$, $z_c$ against m, f; radiative stability of the potential (arXiv:2302.09032, Sect. VII.B); status questions sent to `thcosmo-tensions-model-building`.

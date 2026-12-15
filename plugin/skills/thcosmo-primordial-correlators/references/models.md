@@ -11,10 +11,10 @@ The classes are those around which the reviews of this skill organise the bispec
 
 ### Canonical single-field slow-roll inflation
 <!-- key: canonical-single-field-slow-roll-inflation -->
-- **Defining equations:** $S_{2}=\int dtd^{3}x~\left[a^{3}\epsilon\dot{\zeta}^{2}-a\epsilon(\partial\zeta)^{2}\right]~$ for the comoving curvature perturbation, in units of the reduced Planck mass (Chen 2010, arXiv:1002.1416) [src: Eq. 4.8]; the covariant action of that paper is printed with a slip (formalism.md, "Not verified").
-- **Parameters:** the Hubble rate $H$ and the Hubble-flow parameters $\epsilon$ and $\eta$ of Chen 2010, arXiv:1002.1416 [src: Eq. 4.2], all evaluated at horizon exit [src: Sect. 4, text after Eq. 4.18].
+- **Defining equations:** $S_{2}=\int dtd^{3}x~\left[a^{3}\epsilon\dot{\zeta}^{2}-a\epsilon(\partial\zeta)^{2}\right]~$ for the comoving curvature perturbation, in units of the reduced Planck mass (Chen 2010, arXiv:1002.1416) [src: Eq. 4.7 (PDF v3)]; the covariant action of that paper is printed with a slip (formalism.md, "Not verified").
+- **Parameters:** the Hubble rate $H$ and the Hubble-flow parameters $\epsilon$ and $\eta$ of Chen 2010, arXiv:1002.1416 [src: Eq. 4.2], all evaluated at horizon exit [src: Sect. 4, text after Eq. 4.17 (PDF v3)].
 - **Predictions:**
-  - $P_{\zeta}=\frac{H^{2}}{8\pi^{2}\epsilon}~$ (arXiv:1002.1416) [src: Eq. 4.18]; full bispectrum shape in formalism.md (arXiv:1002.1416) [src: Eqs. 4.22–4.23]. <!-- num: not a value -->
+  - $P_{\zeta}=\frac{H^{2}}{8\pi^{2}\epsilon}~$ (arXiv:1002.1416) [src: Eq. 4.17 (PDF v3)]; full bispectrum shape in formalism.md (arXiv:1002.1416) [src: Eqs. 4.21–4.22 (PDF v3)]. <!-- num: not a value -->
   - Squeezed limit fixed by the tilt (Creminelli & Zaldarriaga 2004, arXiv:astro-ph/0407059) [src: Eq. 1].
 - **Consistency:** the squeezed-limit bispectrum predicted by the model produces no primordial signal in the squeezed CMB bispectrum or in scale-dependent halo bias, only projection effects (Pajer et al. 2013, arXiv:1305.0824) [src: abstract]; reply: none found.
 - **Observational status:** consistent with Gaussian initial conditions; Planck 2018 temperature and E-mode bispectra give $f_{\rm NL}^{\rm local}=-0.9\pm 5.1$ at 68% CL, statistical (arXiv:1905.05697) [src: abstract].
@@ -31,7 +31,7 @@ The classes are those around which the reviews of this skill organise the bispec
 
 ### Excited (non-Bunch–Davies) initial states
 <!-- key: excited-non-bunch-davies-initial-states -->
-- **Defining equations:** an excited initial state built over the Bunch–Davies state, treated with effective field theory in an expanding universe (Holman & Tolley 2008, arXiv:0710.1302) [src: abstract]; the Bunch–Davies mode function it departs from is $u_{k}=u({\bf k},\tau)=\frac{iH}{\sqrt{4\epsilon k^{3}}}(1+ik\tau)e^{-ik\tau}~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.14].
+- **Defining equations:** an excited initial state built over the Bunch–Davies state, treated with effective field theory in an expanding universe (Holman & Tolley 2008, arXiv:0710.1302) [src: abstract]; the Bunch–Davies mode function it departs from is $u_{k}=u({\bf k},\tau)=\frac{iH}{\sqrt{4\epsilon k^{3}}}(1+ik\tau)e^{-ik\tau}~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.13 (PDF v3)].
 - **Parameters:** the occupation of the excited modes and the time at which the state is set (arXiv:0710.1302) [src: abstract]. <!-- num: not a value -->
 - **Predictions:** bispectrum enhancement, parametrically larger than the standard one, most pronounced for flattened triangles with two collinear momenta, even for Hadamard states (arXiv:0710.1302) [src: abstract]; resonant features can also arise from certain non-Bunch–Davies vacua (Achúcarro et al. 2022, arXiv:2203.08128) [src: Sect. 4.1].
 - **Consistency:** the folded-enhanced region is cutoff-regulated with a power-law width (Yang & Philcox 2026, arXiv:2607.15337) [src: abstract]; the Bunch–Davies initial condition is the one that is Hermitian analytic and underlies the cosmological cutting rules (arXiv:2203.08121) [src: Sect. 3.1], so the bootstrap rules derived from it do not apply as such [der]; reply: none found.

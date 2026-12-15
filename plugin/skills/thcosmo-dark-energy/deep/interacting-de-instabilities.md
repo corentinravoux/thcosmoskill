@@ -2,7 +2,7 @@
 
 Scope: how the early-time, super-Hubble instability of coupled dark-energy–dark-matter fluids is derived (the coupled non-adiabatic pressure, the run-away velocity, the doom factor), which covariant choices of $Q^\mu$ avoid it, and how the ePPF closure removes it and where that closure in turn fails.
 Snapshot: 2026-11-04.
-From: Copeland et al. arXiv:hep-th/0603057, Sect. IX; Wang et al. arXiv:1603.08299; Li arXiv:2606.21826, Sect. III.1; CosmoVerse arXiv:2504.01669, Sect. 4.2.3 — `references/subtopics.tsv`, row `interacting-de`.
+From: Copeland et al. arXiv:hep-th/0603057, Sect. IX; Wang et al. arXiv:1603.08299; Li arXiv:2606.21826, Sect. 3.1; CosmoVerse arXiv:2504.01669, Sect. 4.2.3 — `references/subtopics.tsv`, row `interacting-de`.
 Audit questions: (3) How is the large-scale instability of interacting dark energy derived (the non-adiabatic source, the doom factor), which choices of Q_μ (energy against momentum transfer, ρ_c against ρ_de kernels) avoid it, and how does ePPF remove it?
 
 Already in the reference files, and not repeated here: the covariant interaction, background equations, common kernels, effective equations of state and the sign conventions of Li et al. and Wang et al. (`formalism.md#interacting-dark-energy`); the abstract-level instability results of Valiviita et al., Wang et al. and Jackson et al. (`formalism.md#interacting-dark-energy`, "Large-scale instability"); the fluid treatment and its traps (`approximations.md#the-fluid-treatment-of-an-interacting-dark`); the model cards and post-DESI constraints (`models.md#coupled-dark-fluids-and-the-interacting-vacuum`, `models.md#coupled-quintessence`); the PPF closure for non-interacting dark energy (`deep/dark-energy-perturbations-ppf.md`).
@@ -110,8 +110,8 @@ Li, Zhang & Zhang keep the conservation equations of Eqs. 9–10 but drop the fl
 - Jackson, Taylor & Berera 2009, arXiv:0901.3272 (extension) — the small-coupling escape for Q ∝ Hρ_de (abstract in `formalism.md`).
 - Wang, Abdalla, Atrio-Barandela & Pavón 2016, arXiv:1603.08299 (review) — Sect. 4.2: stability summary by kernel.
 - Li, Zhang & Zhang 2014, arXiv:1404.5220 (method) — the ePPF closure.
-- Dai & Xia 2019, arXiv:1904.04149 (critique) — Sects. 4–V: ePPF divergence for transfers along $u_{de}$.
-- Li et al. 2026, arXiv:2606.21826 (review) — Sect. III.1: ePPF and IDECAMB in the DESI era.
+- Dai & Xia 2019, arXiv:1904.04149 (critique) — Sects. 4–5: ePPF divergence for transfers along $u_{de}$.
+- Li et al. 2026, arXiv:2606.21826 (review) — Sect. 3.1: ePPF and IDECAMB in the DESI era.
 
 ## Not verified
 <!-- key: not-verified -->

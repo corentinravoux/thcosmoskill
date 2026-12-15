@@ -132,7 +132,7 @@ The higher-order map is derived by Eggemeier et al. from the integrated continui
 - Foundation: Senatore 2015, arXiv:1406.7843 — time non-locality of the Eulerian bias expansion.
 - Extension: Mirbabayi, Schmidt & Zaldarriaga 2014, arXiv:1412.5169, Sects. 3.2, 4.1 — basis of traces of the deformation tensor, closure under renormalisation.
 - Review: Desjacques, Jeong & Schmidt 2016, arXiv:1611.09787 — the general expansion and bases (no HTML rendering; read through arXiv:1812.03208).
-- Derivation and conversions: Eggemeier, Scoccimarro & Smith 2019, arXiv:1812.03208, Sects. III, IV.3.1, App. A.2 — Galileon basis to fourth order, Lagrangian-to-Eulerian evolution, conversion to other bases.
+- Derivation and conversions: Eggemeier, Scoccimarro & Smith 2019, arXiv:1812.03208, Sects. III, IV.C.1, App. A.2 — Galileon basis to fourth order, Lagrangian-to-Eulerian evolution, conversion to other bases.
 - Lectures: Ivanov 2026, arXiv:2607.28314, Sects. 5.2, 5.3, 7.8 — the shortest readable derivation of $b_1^{\rm ren}$, redundant operators, Lagrangian bias.
 - Extension: Ivanov 2026, arXiv:2606.30713 — bias operators to fifth order and two-loop renormalisation.
 - Critique/alternative: Sugiyama 2025, arXiv:2509.04142 — renormalisation-free Galileon-only bias in ULPT.

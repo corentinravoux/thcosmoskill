@@ -92,7 +92,7 @@ Snapshot: 2026-11-02
 | Year | Result | Paper | Status |
 |---|---|---|---|
 | 1995 | Squeezed vacuum perturbations equivalent to classical stochastic ones once the decaying mode is neglected | Polarski & Starobinsky, arXiv:gr-qc/9504030 [src: abstract] | Standard; refined by open-system calculations (2018–2026) |
-| 2002 | Slow-roll bispectrum computed; squeezed limit fixed by the tilt | Maldacena, arXiv:astro-ph/0210603 [src: abstract] | Standard; equations read here through the review arXiv:1002.1416 [src: Eqs. 4.22–4.23] |
+| 2002 | Slow-roll bispectrum computed; squeezed limit fixed by the tilt | Maldacena, arXiv:astro-ph/0210603 [src: abstract] | Standard; equations read here through the review arXiv:1002.1416 [src: Eqs. 4.21–4.22 (PDF v3)] |
 | 2004 | Squeezed-limit relation for any single-field Lagrangian | Creminelli & Zaldarriaga, arXiv:astro-ph/0407059 [src: abstract] | Standard |
 | 2005 | In-in formalism extended to loops | Weinberg, arXiv:hep-th/0506236 [src: abstract] | Standard |
 | 2007 | EFT of inflation; $f_{\rm NL}^{\rm equil}$ tied to $c_{s}$ | Cheung et al., arXiv:0709.0293 [src: abstract; Eq. 45] | Standard |

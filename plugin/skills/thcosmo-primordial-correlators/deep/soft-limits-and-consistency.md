@@ -112,7 +112,7 @@ Pajer, Schmidt & Zaldarriaga give the squeezed bispectrum in a new frame, built 
 - **Normalisation of $P$ and of $n_s$.** The relation is printed with $d\log k^3P/d\log k$ for a dimensionful P (arXiv:0709.0295) [src: Eq. 2], with $n_s-1$ and a dimensionless $P_\zeta$ (arXiv:1002.1416) [src: Eq. 9.6] and with $P_{\zeta}(k)\propto k^{-4+n_{s}}$ (arXiv:1305.0824) [src: Sect. III.B, inline, text after Eq. 28]; mixing them changes the coefficient. <!-- num: not a value -->
 - **A soft momentum that is not soft enough.** With resonance, a non-Bunch–Davies state or a large non-local $f_{NL}$, the relation is reached only far into the squeezed limit (Chen 2010, Sect. 9.2, second and third corrections); a numerical check at moderate $k_3/k_1$ can show an apparent violation.
 - **Non-attractor results that ignore the transition.** The non-attractor $f_{NL}$ assumes an instant transition; Cai et al. show that the transition can erase it "although the consistency relation remains violated" (arXiv:1712.09998) [src: abstract].
-- **Slips copied as printed.** Creminelli & Zaldarriaga print κ on the left and k on the right of Eqs. 1 and 7 (arXiv:astro-ph/0407059) [src: Eqs. 1, 7]; the κ of Eq. 1 is already recorded in `references/approximations.md#convention-traps`. Wang's Eq. 208 has a delta function in a denominator, flagged by the author himself [src: Sect. III.F.1, footnote 53] (arXiv:1303.1523).
+- **Slips copied as printed.** Creminelli & Zaldarriaga print κ on the left and k on the right of Eqs. 1 and 7 (arXiv:astro-ph/0407059) [src: Eqs. 1, 7]; the κ of Eq. 1 is already recorded in `references/approximations.md#convention-traps`. Wang's Eq. 200 (PDF v3) has a delta function in a denominator, flagged by the author himself [src: Sect. III.F.1, footnote 53] (arXiv:1303.1523).
 
 ## Reading list
 <!-- key: reading-list -->
@@ -123,7 +123,7 @@ Pajer, Schmidt & Zaldarriaga give the squeezed bispectrum in a new frame, built 
 - Chen 2010, arXiv:1002.1416 — review: the expansion in the long mode and the three types of correction (Sect. 9.2).
 - Wang 2013, arXiv:1303.1523 — lectures: the large gauge transformation and the check on the slow-roll shape (Sect. III.F.1).
 - Creminelli, Noreña & Simonović 2012, arXiv:1203.4595 — extension: conformal consistency relations, Eq. 54.
-- Pajer, Schmidt & Zaldarriaga 2013, arXiv:1305.0824 — critique: the cancellation in conformal Fermi coordinates (Sects. II, III.2).
+- Pajer, Schmidt & Zaldarriaga 2013, arXiv:1305.0824 — critique: the cancellation in conformal Fermi coordinates (Sects. II, III.B).
 - Cabass, Pajer & Schmidt 2016, arXiv:1612.00033 — critique: the physical floor at order the tilt (abstract read).
 - Chen, Firouzjahi, Komatsu, Namjoo & Sasaki 2013, arXiv:1308.5341 — extension: non-attractor violation by three methods (abstract read).
 - Cai et al. 2017, arXiv:1712.09998 — critique: the transition out of non-attractor (abstract read).

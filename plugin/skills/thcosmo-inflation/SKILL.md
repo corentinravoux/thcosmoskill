@@ -7,7 +7,7 @@ description: Use when deriving, checking or reviewing inflationary dynamics and 
 
 Snapshot 2026-11-02. Every equation and number names its paper and
 the place it was read; no equation or number is derived by an agent.
-Conventions: reduced Planck mass in Baumann (arXiv:0907.5424) and Martin, Ringeval & Vennin (arXiv:1303.3787); Baumann counts e-folds forward in his Eq. 4.19 (PDF v5) and backward from the end of inflation in his Eq. 4.31 (PDF v5), Martin et al. forward from an initial time; pivot 0.05 Mpc⁻¹ except in Planck 2018 X model comparisons (0.002 Mpc⁻¹). <!-- num: not a value --> Re-read the cited paper before
+Conventions: reduced Planck mass in Baumann (arXiv:0907.5424) and Martin, Ringeval & Vennin (arXiv:1303.3787); Baumann counts e-folds forward in his Eq. 70 and backward from the end of inflation in his Eq. 82, Martin et al. forward from an initial time; pivot 0.05 Mpc⁻¹ except in Planck 2018 X model comparisons (0.002 Mpc⁻¹). <!-- num: not a value --> Re-read the cited paper before
 an equation or a number enters a manuscript.
 
 ## File map

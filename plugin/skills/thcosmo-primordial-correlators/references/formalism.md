@@ -15,10 +15,10 @@ The conventions below are those of the main source for each subtopic, as that so
 - **ADM line element:** $ds^{2}=-N^{2}dt^{2}+h_{ij}(dx^{i}+N^{i}dt)(dx^{j}+N^{j}dt)~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.3].
 - **Planck mass:** Chen 2010 (arXiv:1002.1416) uses the reduced Planck mass $M_{\rm P}$, defined as $(8\pi G)^{-1/2}$, and then sets it to one [src: Sect. 4, text after Eq. 4.1]. <!-- num: not a value -->
 - **Slow-roll parameters:** Chen 2010 (arXiv:1002.1416) uses the Hubble-flow parameters $\epsilon=-\frac{\dot{H}}{H^{2}}~,~~~\eta=\frac{\dot{\epsilon}}{\epsilon H}~$ [src: Eq. 4.2].
-- **Gauge and curvature variable:** Chen 2010 (arXiv:1002.1416) works in comoving (uniform-inflaton) gauge, $h_{ij}=a^{2}e^{2\zeta}\delta_{ij}~$ [src: Eq. 4.7], in which the inflaton fluctuation vanishes.
-- **Fourier convention:** Chen 2010 (arXiv:1002.1416) writes $u_{k}=\int d^{3}x\zeta(t,{\bf x})e^{-i{\bf k}\cdot{\bf x}}~$ [src: Eq. 4.13].
-- **Time variable:** Chen 2010 (arXiv:1002.1416) uses cosmic time $t$ in the action and conformal time $\tau$, approximately minus the comoving Hubble radius, in the mode functions [src: Sect. 4, text after Eq. 4.14].
-- **Power-spectrum normalisation:** Chen 2010 (arXiv:1002.1416) defines $P_{\zeta}$ through $\langle\zeta({\bf k}_{1})\zeta({\bf k}_{2})\rangle=\frac{P_{\zeta}}{2k_{1}^{3}}(2\pi)^{5}\delta^{3}({\bf k}_{1}+{\bf k}_{2})~$ [src: Eq. 4.17].
+- **Gauge and curvature variable:** Chen 2010 (arXiv:1002.1416) works in comoving (uniform-inflaton) gauge, $h_{ij}=a^{2}e^{2\zeta}\delta_{ij}~$ [src: Eq. 4.6 (PDF v3)], in which the inflaton fluctuation vanishes.
+- **Fourier convention:** Chen 2010 (arXiv:1002.1416) writes $u_{k}=\int d^{3}x\zeta(t,{\bf x})e^{-i{\bf k}\cdot{\bf x}}~$ [src: Eq. 4.12 (PDF v3)].
+- **Time variable:** Chen 2010 (arXiv:1002.1416) uses cosmic time $t$ in the action and conformal time $\tau$, approximately minus the comoving Hubble radius, in the mode functions [src: Sect. 4, text after Eq. 4.13 (PDF v3)].
+- **Power-spectrum normalisation:** Chen 2010 (arXiv:1002.1416) defines $P_{\zeta}$ through $\langle\zeta({\bf k}_{1})\zeta({\bf k}_{2})\rangle=\frac{P_{\zeta}}{2k_{1}^{3}}(2\pi)^{5}\delta^{3}({\bf k}_{1}+{\bf k}_{2})~$ [src: Eq. 4.16 (PDF v3)].
 - **de Sitter conventions (QFT in dS):** see the subsection below; Penedones et al. work in $(d+1)$-dimensional de Sitter space with isometry group $SO(1,d+1)$ (arXiv:2301.04146) [src: abstract]. <!-- num: not a value -->
 
 ## Quantisation and the in-in formalism
@@ -29,8 +29,8 @@ The conventions below are those of the main source for each subtopic, as that so
 
 - Chen 2010 (arXiv:1002.1416), following Weinberg's presentation, writes the expectation value of an operator $Q$ at the end of inflation in the interacting vacuum as $\langle Q\rangle=\langle\Omega|F^{-1}(t,t_{0})Q^{I}(t)F(t,t_{0})|\Omega\rangle~$ [src: Eq. 3.23, first row]; the second row of the same display writes $F$ and $F^{-1}$ as anti-time-ordered and time-ordered exponentials of the interaction Hamiltonian.
 - The interaction-picture evolution operator is $F(t,t_{0})=T\exp\left(-i\int_{t_{0}}^{t}H_{I}(t)dt\right)~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 3.22].
-- At first order in the cubic interaction Hamiltonian, the three-point function is the commutator $\langle\zeta_{n}^{3}\rangle=-i\langle 0|\int_{t_{0}}^{t}dt[\zeta_{n}({\bf k}_{1})\zeta_{n}({\bf k}_{2})\zeta_{n}({\bf k}_{3}),H_{I,3}]|0\rangle~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.20].
-- For single-field models the cubic interaction Hamiltonian is minus the cubic Lagrangian (Chen 2010, arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.18].
+- At first order in the cubic interaction Hamiltonian, the three-point function is the commutator $\langle\zeta_{n}^{3}\rangle=-i\langle 0|\int_{t_{0}}^{t}dt[\zeta_{n}({\bf k}_{1})\zeta_{n}({\bf k}_{2})\zeta_{n}({\bf k}_{3}),H_{I,3}]|0\rangle~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.19 (PDF v3)].
+- For single-field models the cubic interaction Hamiltonian is minus the cubic Lagrangian (Chen 2010, arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.17 (PDF v3)].
 
 ### Other representations of in-in correlators (2026)
 <!-- key: other-representations-of-in-in-correlators-2026 -->
@@ -45,25 +45,25 @@ The conventions below are those of the main source for each subtopic, as that so
 
 - The canonical single-field action of Chen 2010 (arXiv:1002.1416) is printed as $S=\int d^{4}x\sqrt{-g}\left[\frac{M_{\rm P}}{2}R+X-V(\phi)\right]~$ [src: Eq. 4.1]. The rendering prints $M_{\rm P}$ without a square in front of $R$; the paper sets the Planck mass to one right after, so the slip has no effect on later equations; it is transcribed as printed (see "Not verified").
 - In that action $X$ is the canonical kinetic term, $X=-\frac{1}{2}g^{\mu\nu}\partial_{\mu}\phi\partial_{\nu}\phi$ (arXiv:1002.1416) [src: Sect. 4, inline, text after Eq. 4.1]. <!-- eq: notation -->
-- The quadratic action for $\zeta$ is $S_{2}=\int dtd^{3}x~\left[a^{3}\epsilon\dot{\zeta}^{2}-a\epsilon(\partial\zeta)^{2}\right]~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.8].
-- The cubic action, copied row by row as the three rows of the display, is $S_{3}=\int dtd^{3}x\bigg[a^{3}\epsilon^{2}\zeta\dot{\zeta}^{2}+a\epsilon^{2}\zeta(\partial\zeta)^{2}-2a\epsilon\dot{\zeta}(\partial\zeta)(\partial\chi)$ $+\frac{a^{3}\epsilon}{2}\dot{\eta}\zeta^{2}\dot{\zeta}+\frac{\epsilon}{2a}(\partial\zeta)(\partial\chi)\partial^{2}\chi+\frac{\epsilon}{4a}(\partial^{2}\zeta)(\partial\chi)^{2}$ $+f(\zeta)\frac{\delta L}{\delta\zeta}\bigg|_{1}\bigg]~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.9].
-- The auxiliary field is $\chi=a^{2}\epsilon\partial^{-2}\dot{\zeta}~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.10].
-- The last term of the cubic action is removed by a field redefinition from $\zeta$ to $\zeta_{n}$ (arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.18].
-- Of the redefinition function, only $f(\zeta)=\frac{\eta}{4}\zeta^{2}+{\rm terms~with~derivatives~on~\zeta}~$ contributes outside the horizon (Chen 2010, arXiv:1002.1416) [src: Eq. 4.12].
+- The quadratic action for $\zeta$ is $S_{2}=\int dtd^{3}x~\left[a^{3}\epsilon\dot{\zeta}^{2}-a\epsilon(\partial\zeta)^{2}\right]~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.7 (PDF v3)].
+- The cubic action, copied row by row as the three rows of the display, is $S_{3}=\int dtd^{3}x\bigg[a^{3}\epsilon^{2}\zeta\dot{\zeta}^{2}+a\epsilon^{2}\zeta(\partial\zeta)^{2}-2a\epsilon\dot{\zeta}(\partial\zeta)(\partial\chi)$ $+\frac{a^{3}\epsilon}{2}\dot{\eta}\zeta^{2}\dot{\zeta}+\frac{\epsilon}{2a}(\partial\zeta)(\partial\chi)\partial^{2}\chi+\frac{\epsilon}{4a}(\partial^{2}\zeta)(\partial\chi)^{2}$ $+f(\zeta)\frac{\delta L}{\delta\zeta}\bigg|_{1}\bigg]~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.8 (PDF v3)].
+- The auxiliary field is $\chi=a^{2}\epsilon\partial^{-2}\dot{\zeta}~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.9 (PDF v3)].
+- The last term of the cubic action is removed by a field redefinition from $\zeta$ to $\zeta_{n}$ (arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.17 (PDF v3)].
+- Of the redefinition function, only $f(\zeta)=\frac{\eta}{4}\zeta^{2}+{\rm terms~with~derivatives~on~\zeta}~$ contributes outside the horizon (Chen 2010, arXiv:1002.1416) [src: Eq. 4.11 (PDF v3)].
 
 ### Mode function and power spectrum
 <!-- key: mode-function-and-power-spectrum -->
 
-- With Bunch–Davies initial conditions the mode function is $u_{k}=u({\bf k},\tau)=\frac{iH}{\sqrt{4\epsilon k^{3}}}(1+ik\tau)e^{-ik\tau}~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.14].
-- The tree-level power spectrum, in units of the reduced Planck mass and evaluated at horizon exit, is $P_{\zeta}=\frac{H^{2}}{8\pi^{2}\epsilon}~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.18].
+- With Bunch–Davies initial conditions the mode function is $u_{k}=u({\bf k},\tau)=\frac{iH}{\sqrt{4\epsilon k^{3}}}(1+ik\tau)e^{-ik\tau}~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.13 (PDF v3)].
+- The tree-level power spectrum, in units of the reduced Planck mass and evaluated at horizon exit, is $P_{\zeta}=\frac{H^{2}}{8\pi^{2}\epsilon}~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.17 (PDF v3)].
 
 ### The slow-roll bispectrum (Maldacena's result)
 <!-- key: the-slow-roll-bispectrum-maldacena-s-result -->
 
-- Chen 2010 (arXiv:1002.1416) writes the full slow-roll result as $\langle\zeta(\textbf{k}_{1})\zeta(\textbf{k}_{2})\zeta(\textbf{k}_{3})\rangle=(2\pi)^{7}\delta^{3}(\textbf{k}_{1}+\textbf{k}_{2}+\textbf{k}_{3})P_{\zeta}^{2}\frac{1}{\prod_{i}k_{i}^{2}}~S~$ [src: Eq. 4.22].
+- Chen 2010 (arXiv:1002.1416) writes the full slow-roll result as $\langle\zeta(\textbf{k}_{1})\zeta(\textbf{k}_{2})\zeta(\textbf{k}_{3})\rangle=(2\pi)^{7}\delta^{3}(\textbf{k}_{1}+\textbf{k}_{2}+\textbf{k}_{3})P_{\zeta}^{2}\frac{1}{\prod_{i}k_{i}^{2}}~S~$ [src: Eq. 4.21 (PDF v3)].
 - This is the review's rendering of the computation of Maldacena 2002 (arXiv:astro-ph/0210603), whose own equations could not be read with a place (see "Not verified").
-- The shape function, copied as the two rows of the display, is $S=\frac{\epsilon}{8}\left[-\left(\frac{k_{1}^{2}}{k_{2}k_{3}}+{\rm 2~perm.}\right)+\left(\frac{k_{1}}{k_{2}}+{\rm 5~perm.}\right)+\frac{8}{K}\left(\frac{k_{1}k_{2}}{k_{3}}+{\rm 2~perm.}\right)\right]$ $+\frac{\eta}{8}\left(\frac{k_{1}^{2}}{k_{2}k_{3}}+{\rm 2~perm.}\right)~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.23]; $K$ is the sum of the three wavenumbers and $\eta$ the Hubble-flow parameter of the conventions above.
-- The $\eta$ term comes entirely from the field redefinition (arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.21].
+- The shape function, copied as the two rows of the display, is $S=\frac{\epsilon}{8}\left[-\left(\frac{k_{1}^{2}}{k_{2}k_{3}}+{\rm 2~perm.}\right)+\left(\frac{k_{1}}{k_{2}}+{\rm 5~perm.}\right)+\frac{8}{K}\left(\frac{k_{1}k_{2}}{k_{3}}+{\rm 2~perm.}\right)\right]$ $+\frac{\eta}{8}\left(\frac{k_{1}^{2}}{k_{2}k_{3}}+{\rm 2~perm.}\right)~$ (Chen 2010, arXiv:1002.1416) [src: Eq. 4.22 (PDF v3)]; $K$ is the sum of the three wavenumbers and $\eta$ the Hubble-flow parameter of the conventions above.
+- The $\eta$ term comes entirely from the field redefinition (arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.20 (PDF v3)].
 
 ## Effective field theory of inflation
 <!-- key: effective-field-theory-of-inflation -->

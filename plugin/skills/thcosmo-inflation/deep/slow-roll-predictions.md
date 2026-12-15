@@ -146,7 +146,7 @@ Stewart and Gong express their result in the potential through $\mathcal{U}_{1}\
 
 - Stewart & Lyth 1993 (arXiv:gr-qc/9302019) was read at the abstract only; its first-order formulae are taken from later papers.
 - No paper read gives $r$ or the running directly in potential parameters at second order; the route is the exact remapping of Step 7 applied to Step 4, which no paper read prints in closed form.
-- The second-order tensor coefficient of $\epsilon_1\epsilon_2$ in r of Leach et al. (Eq. 42) and that of Auclair and Ringeval (Eq. 163, with $c_s=1$ and vanishing sound-flow functions) were not compared at source; <!-- num: not a value --> the Encyclopaedia prints the constants for $k_{*}\eta_{*}=-1$ (f = 3, g = 6, arXiv:1303.3787, text after Eq. 3.25 (PDF v5)), but no paper read gives the tensor coefficient in both pivots.
+- The second-order tensor coefficient of $\epsilon_1\epsilon_2$ in r of Leach et al. (Eq. 42) and that of Auclair and Ringeval (Eq. C33 (PDF v2), with $c_s=1$ and vanishing sound-flow functions) were not compared at source; <!-- num: not a value --> the Encyclopaedia prints the constants for $k_{*}\eta_{*}=-1$ (f = 3, g = 6, arXiv:1303.3787, text after Eq. 3.25 (PDF v5)), but no paper read gives the tensor coefficient in both pivots.
 - `[der]` The difference of pivot time is the expected reason for a difference between those two tensor coefficients.
 - The alternative derivations named by Planck 2015 XX (Habib et al. 2002; Martin & Schwarz 2003; Casadio et al. 2006) and the Finelli et al. 2010 remapping were not read.
 - The body of Ballardini et al. (arXiv:2408.05210), including its comparison with numerical spectra, and the body of Giarè (arXiv:2610.28608) were not read.

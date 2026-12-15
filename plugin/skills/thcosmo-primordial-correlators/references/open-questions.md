@@ -50,7 +50,7 @@ Snapshot: 2026-11-02
 - **Collider detection.** Orthogonalised collider templates are proposed as the strategy to detect primordial non-Gaussianity and rule out single-field inflation with forthcoming observations (Suman et al. 2025, arXiv:2511.17500) [src: abstract] (forecast). A 21 cm survey of the dark ages could detect or constrain new particles of different masses and interactions (Meerburg et al. 2016, arXiv:1610.06559) [src: abstract] (forecast).
 - **Folded shapes in galaxy surveys.** Most of the constraining power on folded non-Gaussianity comes from the galaxy bispectrum (Yang & Philcox 2026, arXiv:2607.15337) [src: abstract] (forecast).
 - **Quantum origin.** Classicality inequalities can be tested with large-scale structure and 21 cm surveys (Sanz 2026, arXiv:2601.13053) [src: abstract] (forecast).
-- **Floor from non-primordial effects.** Even for Gaussian primordial perturbations, non-linear CMB evolution generates $f_{NL}\sim{\cal O}(1)$, and LSS a similar number, so slow-roll values are unlikely to be disentangled soon (Chen 2010, arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.23].
+- **Floor from non-primordial effects.** Even for Gaussian primordial perturbations, non-linear CMB evolution generates $f_{NL}\sim{\cal O}(1)$, and LSS a similar number, so slow-roll values are unlikely to be disentangled soon (Chen 2010, arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.22 (PDF v3)].
 
 ## Stale claims and misconceptions
 <!-- key: stale-claims-and-misconceptions -->

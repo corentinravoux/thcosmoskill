@@ -7,7 +7,7 @@ description: Use when deriving, checking or reviewing inflationary correlators �
 
 Snapshot 2026-11-02. Every equation and number names its paper and
 the place it was read; no equation or number is derived by an agent.
-Conventions: Chen's review (arXiv:1002.1416) uses signature $(-,+,+,+)$ and sets the reduced Planck mass to one [src: Sect. 4, text after Eq. 4.1], and comoving gauge $h_{ij}=a^{2}e^{2\zeta}\delta_{ij}~$ (arXiv:1002.1416) [src: Eq. 4.7]; Planck templates use $\Phi\equiv(3/5)\zeta$ (arXiv:1905.05697) [src: Sect. 2.1, inline, text after Eq. 2]; power-spectrum normalisations differ between sources (`references/formalism.md`, Conventions). <!-- num: not a value --> Re-read the cited paper before
+Conventions: Chen's review (arXiv:1002.1416) uses signature $(-,+,+,+)$ and sets the reduced Planck mass to one [src: Sect. 4, text after Eq. 4.1], and comoving gauge $h_{ij}=a^{2}e^{2\zeta}\delta_{ij}~$ (arXiv:1002.1416) [src: Eq. 4.6 (PDF v3)]; Planck templates use $\Phi\equiv(3/5)\zeta$ (arXiv:1905.05697) [src: Sect. 2.1, inline, text after Eq. 2]; power-spectrum normalisations differ between sources (`references/formalism.md`, Conventions). <!-- num: not a value --> Re-read the cited paper before
 an equation or a number enters a manuscript.
 
 ## File map
@@ -30,7 +30,7 @@ an equation or a number enters a manuscript.
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->
 
-- The slow-roll shape function is $S=\frac{\epsilon}{8}\left[-\left(\frac{k_{1}^{2}}{k_{2}k_{3}}+{\rm 2~perm.}\right)+\left(\frac{k_{1}}{k_{2}}+{\rm 5~perm.}\right)+\frac{8}{K}\left(\frac{k_{1}k_{2}}{k_{3}}+{\rm 2~perm.}\right)\right]$ $+\frac{\eta}{8}\left(\frac{k_{1}^{2}}{k_{2}k_{3}}+{\rm 2~perm.}\right)~$ with Hubble-flow η (Chen 2010, arXiv:1002.1416) [src: Eq. 4.23]; the η term comes from the field redefinition, and $f_{NL}\sim{\cal O}(0.01)$ [src: Sect. 4, text after Eq. 4.23].
+- The slow-roll shape function is $S=\frac{\epsilon}{8}\left[-\left(\frac{k_{1}^{2}}{k_{2}k_{3}}+{\rm 2~perm.}\right)+\left(\frac{k_{1}}{k_{2}}+{\rm 5~perm.}\right)+\frac{8}{K}\left(\frac{k_{1}k_{2}}{k_{3}}+{\rm 2~perm.}\right)\right]$ $+\frac{\eta}{8}\left(\frac{k_{1}^{2}}{k_{2}k_{3}}+{\rm 2~perm.}\right)~$ with Hubble-flow η (Chen 2010, arXiv:1002.1416) [src: Eq. 4.22 (PDF v3)]; the η term comes from the field redefinition, and $f_{NL}\sim{\cal O}(0.01)$ [src: Sect. 4, text after Eq. 4.22 (PDF v3)].
 - Single-field squeezed limit: $\lim_{k_{1}\rightarrow 0}\langle\zeta_{\vec{\kappa}_{1}}\zeta_{\vec{\kappa}_{2}}\zeta_{\vec{\kappa}_{3}}\rangle=-(2\pi)^{3}\delta^{3}(\sum_{i}\vec{k}_{i})(n_{s}-1)P_{k_{1}}P_{k_{3}}\;$ (arXiv:astro-ph/0407059) [src: Eq. 1]; it is a projection effect with no primordial signal in the CMB or halo bias (arXiv:1305.0824) [src: abstract].
 - Soft limits form an infinite tower of Ward identities, fixed completely at orders n = 0, 1 (arXiv:1304.5527) [src: abstract]; they fail when the growing mode is not constant, as in non-attractor phases (arXiv:1210.3692) [src: abstract]. <!-- num: not a value -->
 - EFT of inflation: $c_{s}^{-2}=1-\frac{2M_{2}^{4}}{M_{\rm Pl}^{2}\dot{H}}\;$ [src: Eq. 38] and $f_{\rm NL}^{\rm equil.}=\frac{85}{324}\cdot\frac{1}{c_{s}^{2}}\;$ (arXiv:0709.0293) [src: Eq. 45]; Planck 2018 gives $c_{\mathrm{s}}^{\rm DBI}\geq\ 0.086$ at 95% (arXiv:1905.05697) [src: Eq. 56 (PDF v1)].
@@ -60,7 +60,7 @@ an equation or a number enters a manuscript.
 ## Errors that recur
 <!-- key: errors-that-recur -->
 
-- Moving a coefficient between Chen's $\frac{P_{\zeta}}{2k_{1}^{3}}(2\pi)^{5}$ normalisation (arXiv:1002.1416, Eq. 4.17) and the $(2\pi)^{3}P_{k}$ of Creminelli & Zaldarriaga (arXiv:astro-ph/0407059, Eq. 3) without the relation. <!-- num: not a value --> <!-- eq: notation -->
+- Moving a coefficient between Chen's $\frac{P_{\zeta}}{2k_{1}^{3}}(2\pi)^{5}$ normalisation (arXiv:1002.1416, Eq. 4.16 (PDF v3)) and the $(2\pi)^{3}P_{k}$ of Creminelli & Zaldarriaga (arXiv:astro-ph/0407059, Eq. 3) without the relation. <!-- num: not a value --> <!-- eq: notation -->
 - Quoting an $f_{\rm NL}$ without its variable: Planck templates use $\Phi\equiv(3/5)\zeta$ (arXiv:1905.05697) [src: Sect. 2.1, inline, text after Eq. 2].
 - Treating Cheung et al.'s Eq. 41, labelled $n_{s}$, as $n_{s}-1$ (arXiv:0709.0293). <!-- num: not a value -->
 - Copying the action of Chen's Eq. 4.1, printed without the square of the Planck mass (arXiv:1002.1416).

@@ -125,4 +125,4 @@ Formalism only; the status of early dark energy as a response to the H0 tension 
 - Big Rip time as a function of w (arXiv:astro-ph/0302506): only the abstract was read.
 - The coupled-quintessence Lagrangian and the φMDE equation of state (arXiv:astro-ph/9908023): only the abstract was read.
 - Running-vacuum derivations in QFT in curved spacetime: only the summary of arXiv:2504.01669, Sect. 4.2.1.e.
-- That in coupled-fluid models Q is imposed on the conservation equations while in coupled quintessence the coupling is set in the action (attributed to arXiv:2606.21826, Sect. III.1): not found at that place on re-reading (2026-11-03).
+- That in coupled-fluid models Q is imposed on the conservation equations while in coupled quintessence the coupling is set in the action (attributed to arXiv:2606.21826, Sect. 3.1): not found at that place on re-reading (2026-11-03).

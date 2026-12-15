@@ -9,8 +9,8 @@ Snapshot: 2026-11-02
 
 ### Leading order in slow roll
 <!-- key: leading-order-in-slow-roll -->
-- **Assumes:** the cubic action and the bispectrum are kept at leading order in the Hubble-flow parameters $\epsilon$ and $\eta$, all evaluated at horizon exit (Chen 2010, arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.18]; the result is Eqs. 4.22–4.23 of that review (formalism.md). <!-- num: not a value -->
-- **Size:** the bispectrum is of order the slow-roll parameters, $f_{NL}\sim{\cal O}(0.01)$ for these models (arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.23].
+- **Assumes:** the cubic action and the bispectrum are kept at leading order in the Hubble-flow parameters $\epsilon$ and $\eta$, all evaluated at horizon exit (Chen 2010, arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.17 (PDF v3)]; the result is Eqs. 4.21–4.22 (PDF v3) of that review (formalism.md). <!-- num: not a value -->
+- **Size:** the bispectrum is of order the slow-roll parameters, $f_{NL}\sim{\cal O}(0.01)$ for these models (arXiv:1002.1416) [src: Sect. 4, text after Eq. 4.22 (PDF v3)].
 - **Fails:** when a slow-roll parameter becomes large transiently, at a feature in the potential (Chen, Easther & Lim 2006, arXiv:astro-ph/0611645) [src: abstract], or in a non-attractor phase where decaying modes are not negligible (Namjoo et al. 2012, arXiv:1210.3692) [src: abstract].
 - **Cite:** Maldacena (arXiv:astro-ph/0210603) for the original calculation, through a readable review for equations (formalism.md, "Not verified").
 
@@ -69,7 +69,7 @@ Snapshot: 2026-11-02
 ## Convention traps
 <!-- key: convention-traps -->
 
-- **Two normalisations of the power spectrum.** Chen 2010 writes $\langle\zeta({\bf k}_{1})\zeta({\bf k}_{2})\rangle=\frac{P_{\zeta}}{2k_{1}^{3}}(2\pi)^{5}\delta^{3}({\bf k}_{1}+{\bf k}_{2})~$ (arXiv:1002.1416) [src: Eq. 4.17].
+- **Two normalisations of the power spectrum.** Chen 2010 writes $\langle\zeta({\bf k}_{1})\zeta({\bf k}_{2})\rangle=\frac{P_{\zeta}}{2k_{1}^{3}}(2\pi)^{5}\delta^{3}({\bf k}_{1}+{\bf k}_{2})~$ (arXiv:1002.1416) [src: Eq. 4.16 (PDF v3)].
 - Creminelli & Zaldarriaga write $\langle\zeta_{\vec{k}_{i}}\zeta_{\vec{k}_{j}}\rangle=(2\pi)^{3}\delta^{3}(\vec{k}_{i}+\vec{k}_{j})P_{k_{i}}\;$ (arXiv:astro-ph/0407059) [src: Eq. 3]. A coefficient moved from one to the other needs the relation, which neither paper states.
 - **$f_{\rm NL}$ variable.** Planck templates are written for $\Phi\equiv(3/5)\zeta$ (arXiv:1905.05697) [src: Sect. 2.1, inline, text after Eq. 2]; the hub's atlas lists the variables and signs of other works. <!-- num: not a value -->
 - **Second slow-roll parameter.** Chen 2010 uses the Hubble-flow $\eta$ of Eq. 4.2 (arXiv:1002.1416), not the potential parameter $\eta_V$; the hub's atlas collects the definitions. <!-- num: not a value -->

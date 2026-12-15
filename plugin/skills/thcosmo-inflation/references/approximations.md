@@ -22,7 +22,7 @@ Snapshot: 2026-11-02
 
 ### The number of e-folds at the pivot
 <!-- key: the-number-of-e-folds-at-the-pivot -->
-- **Assumes:** a reheating history, through $\ln R_{\mathrm{rad}}$ or $w_{\rm int}$ (arXiv:1303.3787, Eq. 3.45 (PDF v5); arXiv:1807.06211, Eq. 3.44 (PDF v5)).
+- **Assumes:** a reheating history, through $\ln R_{\mathrm{rad}}$ or $w_{\rm int}$ (arXiv:1303.3787, Eq. 3.45 (PDF v5); arXiv:1807.06211, Eq. 47).
 - **Range:** the window $N_{\rm cmb}\approx 40-60$ of Baumann (arXiv:0907.5424) [src: Eq. 85] or "50<N_{*}<60" used by Planck 2018 X for its first-order $(n_s,r)$ predictions of Fig. 8 (arXiv:1807.06211) [src: Sect. 4.2]; ACT notes that the number of e-folds depends on the highly uncertain reheating history (arXiv:2503.14454) [src: Sect. 4.4, footnote 13].
 - **How it fails:** the verdict on a plateau model can depend on the reheating assumption: Ellis et al. find the Starobinsky model predicting n_s = 0.958–0.963 for reheating temperatures between $100 - 10^{10}$ GeV, and near-instantaneous reheating improving the agreement with the data (arXiv:2510.18656) [src: abstract].
 - **Referee expects:** the reheating assumption stated with every $(n_s,r)$ prediction; arXiv:1303.3787 Sect. 3.2.

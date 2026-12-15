@@ -135,7 +135,7 @@ For the massive-neutrino solver, the alternatives to the momentum grid with a fl
 
 - Foundation of the equations: Ma & Bertschinger 1995, arXiv:astro-ph/9506072 — hierarchy, truncation, grid (Sects. 5.4, 8; in `formalism.md`).
 - Code method: Lesgourgues & Tram 2011, arXiv:1104.2935 — quadrature, fluid approximation, shear closures, precision settings (Sects. 2–3, App. B).
-- Background against perturbations: Bertólez-Martínez et al. 2024, arXiv:2411.14524 — $w_\nu$, $c_{\rm eff}^2$ and σ as the carriers of the mass (Sects. II, III.1).
+- Background against perturbations: Bertólez-Martínez et al. 2024, arXiv:2411.14524 — $w_\nu$, $c_{\rm eff}^2$ and σ as the carriers of the mass (Sects. II, III.A).
 - Effective mass continued to negative values: Elbers et al. 2024, arXiv:2407.10965 — Eqs. 3–7 (Sect. II).
 - Lensing-only negative mass: Craig, Green, Meyers & Rajendran 2024, arXiv:2405.00836 (Sect. 2.2); Green & Meyers 2024, arXiv:2407.07878 (Sects. 2–2.1).
 - Two-parameter split: Graham, Green & Meyers 2025, arXiv:2508.20999 (Sect. 2.1).

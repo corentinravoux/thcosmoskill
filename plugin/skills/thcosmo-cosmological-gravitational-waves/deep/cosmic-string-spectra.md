@@ -126,7 +126,7 @@ Field-theory strings can decay into "excitations of their elementary constituent
 - Auclair et al. 2019, arXiv:1909.00819 (review) — Sects. 2–4: both methods, three loop models, emission per loop, side by side.
 - Blanco-Pillado & Olum 2019, arXiv:1912.10017 (critique) — direct loop densities against LRS.
 - Hindmarsh et al. 2021, arXiv:2103.16248 (critique) — network loop decay in field theory and $f_{\rm NG}$.
-- NANOGrav 2023, arXiv:2306.16219 (constraint) — Sect. V.4: the string models and Bayes factors.
+- NANOGrav 2023, arXiv:2306.16219 (constraint) — Sect. 5.4: the string models and Bayes factors.
 - Zhang et al. 2026, arXiv:2610.02590 (latest) — harmonic–burst unification and multi-band bounds by loop model.
 - Gerblich, Battye & Shellard 2026, arXiv:2608.31163 (extension) — cusps under gravitational backreaction.
 
@@ -134,7 +134,7 @@ Field-theory strings can decay into "excitations of their elementary constituent
 <!-- key: not-verified -->
 
 - The Boltzmann equation linking production function and number density (Eqs. 14–17 of Auclair et al. 2019) and the matter-era BOS formula of Sect. 3.2.2 were not transcribed.
-- Which reference is Ref. [120] of Auclair et al. 2019 for the ansatz of its Eq. 3.2 (PDF v1), and how it relates to the "more complicated ansatz" mentioned after Eq. 2.7 (PDF v1) of arXiv:hep-ph/0003298, was not checked.
+- Which reference is Ref. [120] of Auclair et al. 2019 for the ansatz of its Eq. 3.10 (PDF v1), and how it relates to the "more complicated ansatz" mentioned after Eq. 2.7 (PDF v1) of arXiv:hep-ph/0003298, was not checked.
 - The cusp and kink waveforms in the body of arXiv:gr-qc/0104026 were not read; the burst formulas above come from Sect. 4.2 of Auclair et al. 2019.
 - The LRS normalisations in arXiv:2610.02590 (Sect. S-III.2) and in Auclair et al. 2019 (Eq. 3.24 (PDF v1)) are written for different constants (C and $C_0$); they were not compared.
 - Metastable strings and superstrings, the EPTA string analysis (arXiv:2306.16227) and the multi-model analysis of Ellis et al. (arXiv:2308.08546) were read at the abstract level or not at all; their string-specific results are not used.

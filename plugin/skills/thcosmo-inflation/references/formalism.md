@@ -19,7 +19,7 @@ The two main sources of this skill are Baumann's TASI lectures (arXiv:0907.5424)
 | Pivot | horizon crossing k = aH (Eq. 5.76 (PDF v5)) | $k_{*}=\mathcal{H}(\eta_{*})$ at Hubble crossing; "setting the pivot at another time affects the previous expression", for instance $k_{*}\eta_{*}=-1$ "would set f=3 and g=6" (arXiv:1303.3787) [src: Sect. 3.1, text after Eq. 3.25 (PDF v5)] |
 
 - `[der]` Baumann uses N in both directions within one section: forward in Eq. 70 and backward in Eq. 82. `[der]` The sign in front of $d\varepsilon/dN$ in his Eq. 73 belongs to the forward convention.
-- The time variable η of the mode equation in Martin et al. is conformal time (arXiv:1303.3787, Sect. 3.1, text after Eqs. 3.12 and 3.13 (PDF v5)); in Baumann η is the second slow-roll parameter and conformal time is τ (arXiv:0907.5424, Eq. 6 (PDF v2)). <!-- num: not a value -->
+- The time variable η of the mode equation in Martin et al. is conformal time (arXiv:1303.3787, Sect. 3.1, text after Eqs. 3.12 and 3.13 (PDF v5)); in Baumann η is the second slow-roll parameter and conformal time is τ (arXiv:0907.5424, Eq. 5). <!-- num: not a value -->
 
 ## Slow roll and the flow parameters
 <!-- key: slow-roll-and-the-flow-parameters -->

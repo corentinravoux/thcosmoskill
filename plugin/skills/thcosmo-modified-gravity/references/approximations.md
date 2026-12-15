@@ -33,7 +33,7 @@ Snapshot: 2026-11-02
 ## Convention traps
 <!-- key: convention-traps -->
 
-- **Which potential sits in $g_{00}$.** Planck 2015 XIV puts Ψ in $g_{00}$ and Φ in $g_{ij}$ (arXiv:1502.01590) [src: Eq. 1]; Kobayashi puts Φ in $g_{00}$ and Ψ in $g_{ij}$ (arXiv:1901.07183) [src: Eq. 83 (PDF v2)]. The slip "η" is therefore Φ/Ψ in one and Ψ/Φ in the other (arXiv:1502.01590, Eq. 6; arXiv:1901.07183, Eq. 101), and MGCAMB calls it γ (arXiv:1502.01590) [src: Sect. 3.2.2, footnote 2].
+- **Which potential sits in $g_{00}$.** Planck 2015 XIV puts Ψ in $g_{00}$ and Φ in $g_{ij}$ (arXiv:1502.01590) [src: Eq. 1]; Kobayashi puts Φ in $g_{00}$ and Ψ in $g_{ij}$ (arXiv:1901.07183) [src: Eq. 83 (PDF v2)]. The slip "η" is therefore Φ/Ψ in one and Ψ/Φ in the other (arXiv:1502.01590, Eq. 6; arXiv:1901.07183, Eq. 97 (PDF v2)), and MGCAMB calls it γ (arXiv:1502.01590) [src: Sect. 3.2.2, footnote 2].
 - **The α functions are not the EFT coefficients.** Bellini & Sawicki's $\alpha_{i}$ are dimensionless combinations (arXiv:1404.3713, Eqs. A.6–A.10 (PDF v3)); the EFT of DE of Gubitosi et al. uses mass-dimension coefficients such as $M_{2}^{4}$, $\bar{M}_{1}^{3}$ (arXiv:1210.0201; Planck 2015 XIV form in the hub atlas); Bellini & Sawicki give the translation table [src: Sect. 3.5].
 - **X.** Kobayashi's $X$ carries $-1/2$ (arXiv:1901.07183, Sect. 4.1); other works do not (hub atlas). A sound speed or a stability condition written with $G_{iX}$ is quoted with the X it assumes.
 - **Bellini & Sawicki's Eq. 3.12 (PDF v3)** prints the scalar gradient term without a square (arXiv:1404.3713) [src: Eq. 3.12 (PDF v3)]; copy it as printed and do not read it as a different operator.

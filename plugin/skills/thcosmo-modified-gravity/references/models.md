@@ -66,8 +66,8 @@ Snapshot: 2026-11-02
 
 ### Ghost-free (dRGT) massive gravity
 <!-- key: ghost-free-drgt-massive-gravity -->
-- **Defining equations:** $\mathcal{L}_{\rm mGR}$ of `formalism.md` (arXiv:1401.4173, Eq. 5.34 (PDF v2)).
-- **Parameters:** the graviton mass m and $\alpha_{3}$, $\alpha_{4}$ (arXiv:1401.4173) [src: Eq. 5.34 (PDF v2)], and the reference metric.
+- **Defining equations:** $\mathcal{L}_{\rm mGR}$ of `formalism.md` (arXiv:1401.4173, Eq. 5.35 (PDF v2)).
+- **Parameters:** the graviton mass m and $\alpha_{3}$, $\alpha_{4}$ (arXiv:1401.4173) [src: Eq. 5.35 (PDF v2)], and the reference metric.
 - **Predictions:** Vainshtein screening built in (arXiv:2607.15507) [src: abstract]; no flat FLRW solution with a Minkowski reference metric (arXiv:1401.4173) [src: Sect. 12.2.1]; approximately FRW domains of size the inverse graviton mass, with an upper bound on the graviton mass "roughly" an order of magnitude below the present Hubble rate (arXiv:1108.5231) [src: abstract].
 - **Consistency:** superluminal shock waves, hence acausality, arising from the constraint that removes the Boulware–Deser ghost (Deser & Waldron 2012, arXiv:1212.5835) [src: abstract]; reply: from an EFT perspective, unitarity, analyticity and causality "strongly single out" the ghost-free theory as the infrared realisation of massive gravity (arXiv:2607.15507) [src: abstract]; positivity bounds on 2→2 scattering of $\Lambda_5$ theories impose the tunings that produce the $\Lambda_3$ (ghost-free) structure, and the $\Lambda_3$ "island of positivity" "appears relatively stable" against further bounds (de Rham et al. 2018, arXiv:1804.10624) [src: abstract].
 - **Observational status:** no cosmological detection; viability rests on screening and on the cosmological branch chosen (arXiv:2607.15507) [src: abstract].
