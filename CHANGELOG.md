@@ -5,6 +5,36 @@ and the record of every gate (the gate log) are kept by the maintainers
 outside the repository since 2026-11-20; paths under `docs/` in the entries
 below refer to the repository before that move.
 
+## 0.5.1 — 2026-12-15
+
+Correction release: equation, section and reference numbers given as
+printed. Manifest `releases/0.5.1.tsv` (801 sections changed, none added,
+moved or retired, against `v0.5.0`). No statement content changed beyond
+its places and quoted numbers.
+
+- **Printed numbering, package-wide.** The arXiv HTML rendering numbers
+  about half of the cited papers differently from the printed PDF:
+  appendix equations continued as integers where the print has (A1),
+  section-numbered equations flattened ((2.7) shown as 7), offsets where
+  the HTML numbers a display the print leaves unnumbered (or the
+  reverse), revtex subsections shown as II.3 where the print has II.C,
+  arabic sections shown as roman, bibliography numbers shifted or
+  reordered. All 651 cited papers were compared with the printed PDF of
+  the cited version; about 3,400 places now give the printed label,
+  `Eq. n (PDF vN)` where it differs from the HTML, and quotes carry the
+  printed in-text numbers.
+- **Known residual.** Three independent checks of 59 random changes found
+  every changed label right in the last one, but some edited lines still
+  carry another label of the same or a neighbouring paper in HTML
+  numbering (7 of 59 lines; those seven fixed). A line-by-line
+  verification of every edited line is the next maintenance step. Figure
+  and table numbers were not audited (some reviews number figures by
+  chapter, e.g. Figure 5.8).
+- **Tools.** `check_numbers` skips parenthesised equation labels
+  ("Eq. (2.16)"); `check_transcription` compares an arabic section flag
+  with a roman HTML heading converted. Places marked `(PDF vN)` are not
+  compared with the HTML by `check_transcription` (reported unreadable).
+
 ## 0.5.0 — 2026-12-11
 
 Waves 3 and 4: five domain skills built, three domains deepened, and the
