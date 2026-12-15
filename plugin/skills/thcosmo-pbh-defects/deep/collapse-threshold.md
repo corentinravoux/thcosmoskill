@@ -168,7 +168,7 @@ Two papers choose differently. Young concludes that, "with the tools currently a
 
 - Polnarev & Musco 2007, arXiv:gr-qc/0605122 (foundation) — the quasi-homogeneous initial data in terms of a curvature profile.
 - Musco & Miller 2013, arXiv:1201.2379 (derivation) — Sect. 5: thresholds and critical exponents for a range of equations of state, with its caveat on perfect fluids.
-- Harada, Yoo & Kohri 2013, arXiv:1309.4201 (foundation) — Sects. IV.B.2 and V.1: the three-zone criterion and the uniform-Hubble to comoving conversion.
+- Harada, Yoo & Kohri 2013, arXiv:1309.4201 (foundation) — Sects. IV.B.2 and V.A: the three-zone criterion and the uniform-Hubble to comoving conversion.
 - Musco 2018, arXiv:1809.02127 (derivation) — Sects. II.C–II.6 and IV: the Misner–Sharp–Hernandez set-up, the local-to-global relation, the numerical scheme and the shape dependence.
 - Musco et al. 2021, arXiv:2011.03014 (method) — Sects. III–V: the threshold from a power spectrum and the non-linear horizon crossing.
 - Escrivà, Kühnel & Tada 2022, arXiv:2211.05767 (review) — Sects. II.B–II.7: the same chain in one notation (`formalism.md`).
@@ -184,7 +184,7 @@ Two papers choose differently. Young concludes that, "with the tools currently a
 <!-- key: not-verified -->
 
 - The Shibata–Sasaki formulation (arXiv:gr-qc/9905064), the body of Polnarev & Musco 2007 and the Hernandez–Misner null-slice equations (Ref. [12] of arXiv:1809.02127) were not read; the dossier quotes them through Musco 2018.
-- The profile families of Eqs. 79 and 93 of arXiv:1809.02127 (Sects. III.B and III.3; Eq. 86 is the steepness relation $r_0/r_m$ of Sect. III.B, not a family), the overview box of the prescription of arXiv:2011.03014 and its results for specific spectra (Sect. IV, "Peaked" to "Cut-Power-Law") were not transcribed.
+- The profile families of Eqs. 79 and 93 of arXiv:1809.02127 (Sects. III.B and III.C; Eq. 86 is the steepness relation $r_0/r_m$ of Sect. III.B, not a family), the overview box of the prescription of arXiv:2011.03014 and its results for specific spectra (Sect. IV, "Peaked" to "Cut-Power-Law") were not transcribed.
 - The identity of Ref. [45] of arXiv:2011.03014 (the source of the averaged threshold value) was not checked against its reference list.
 - Type II thresholds, time-dependent $w$ (QCD epoch) and the numerical values of the ellipsoidal thresholds of arXiv:2410.03452 were read at the abstract level or not at all.
 - How each code searches for the critical amplitude (Step 4) is not stated in the sections read.
