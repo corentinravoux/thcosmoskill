@@ -62,7 +62,7 @@ an equation or a number enters a manuscript.
 - Fitting constant-w coupled fluids at the background level only (arXiv:0804.0232) [src: abstract].
 - Claiming that late dynamical dark energy raises $H_0$: per Capozziello et al., ω(z) > −1 "drives H0 towards lower values rather than higher ones", a behaviour they call "generic" (arXiv:2512.10585) [src: Sect. V].
 - Using w = −1 as the phantom boundary when the dark-energy density changes sign (arXiv:2602.21169) [src: abstract].
-- Correcting printed slips silently: Eq. 170 (PDF v3) and Sect. IV.B of arXiv:hep-th/0603057, Eq. 21 (PDF v3) of arXiv:2302.09032 are copied as printed (`references/approximations.md`, convention traps).
+- Correcting printed slips silently: Eq. 170 (PDF v3) and Sect. IV.B of arXiv:hep-th/0603057, Eq. 24 of arXiv:2302.09032 are copied as printed (`references/approximations.md`, convention traps).
 
 ## Related skills
 <!-- key: related-skills -->
