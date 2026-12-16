@@ -19,7 +19,7 @@ Snapshot: 2026-11-02
 ## The speed of tensors after GW170817
 <!-- key: the-speed-of-tensors-after-gw170817 -->
 
-- Bound used in the theory literature: $-3\times 10^{-15}<c_{\rm GW}-1<7\times 10^{-16}.$ (arXiv:1901.07183) [src: Eq. 118 (PDF v2)], from the nearly simultaneous detection of GW170817 and GRB 170817A [src: Sect. 4.2]. Kobayashi notes that gravitational Cherenkov radiation gives a lower bound on $c_{\rm GW}$ that can be tighter, at frequencies much higher than LIGO's [src: Sect. 4.2, footnote 5].
+- Bound used in the theory literature: $-3\times 10^{-15}<c_{\rm GW}-1<7\times 10^{-16}.$ (arXiv:1901.07183) [src: Eq. 118 (PDF v2)], from the nearly simultaneous detection of GW170817 and GRB 170817A [src: Sect. 4.2]. Kobayashi notes that gravitational Cherenkov radiation gives a lower bound on $c_{\rm GW}$ that can be tighter, at frequencies much higher than LIGO's [src: Sect. 4.2, footnote +].
 - Consequences in Horndeski theory: $G_{4X}=0$ and $G_{5}=0$ (arXiv:1901.07183) [src: Eq. 120 (PDF v2)]; in DHOST: $A_{1}=0$, all cubic DHOST excluded [src: Sect. 4.2, text after Eq. 123 (PDF v2)].
 - Graviton decay: the operator $\frac12 \tilde m_4^2(t)\,\delta g^{00}\,({}^{(3)}R+\delta K_\mu^\nu\delta K^\mu_\nu-\delta K^2)$ makes the decay γ → ππ large, so observations force $\tilde m_4=0$, equivalently $\alpha_{\rm H}=0$ (Creminelli et al. 2018, arXiv:1809.03484) [src: abstract]. <!-- eq: notation -->
 
