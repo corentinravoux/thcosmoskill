@@ -36,7 +36,7 @@ Snapshot: 2026-11-03
 <!-- key: maxwell-boltzmann-statistics-no-back-reaction -->
 
 - What it assumes: Eq. 3.7 (PDF v2) of Bernal et al. neglects the back-reaction term, valid "if the initial DM number density is small compared to the equilibrium number density", and uses Maxwell–Boltzmann statistics for the parent; Eq. 3.8 (PDF v2) assumes the number of relativistic degrees of freedom "remains constant during DM production" (arXiv:1706.07442) [src: Sect. 3.3, text around Eqs. 3.7–3.8 (PDF v2)].
-- How it fails: if the initial abundance was not negligible, the coupling of Eq. 2.10 (PDF v3) is only an upper bound [src: Sect. 3.3, text after Eq. 2.10 (PDF v3)]; with non-renormalisable operators the yield is ultraviolet-dominated (arXiv:1410.6157) [src: abstract]; with $T_R$ below the dark-matter mass production is Boltzmann-suppressed and the coupling must be larger (arXiv:2306.13061) [src: abstract].
+- How it fails: if the initial abundance was not negligible, the coupling of Eq. 3.10 (PDF v2) is only an upper bound [src: Sect. 3.3, text after Eq. 3.10 (PDF v2)]; with non-renormalisable operators the yield is ultraviolet-dominated (arXiv:1410.6157) [src: abstract]; with $T_R$ below the dark-matter mass production is Boltzmann-suppressed and the coupling must be larger (arXiv:2306.13061) [src: abstract].
 - Cite: Hall et al. (arXiv:0911.1120) for the mechanism; Bernal et al. (arXiv:1706.07442) for the review.
 
 ## Misalignment calculations

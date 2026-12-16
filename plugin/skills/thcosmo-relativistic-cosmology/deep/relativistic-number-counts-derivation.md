@@ -197,7 +197,7 @@ The bisector small parameter at the BAO scale and Castorina & White's 1 % statem
 <!-- key: reading-list -->
 
 - Foundation: Yoo, Fitzpatrick & Zaldarriaga, arXiv:0907.0707, Sect. IV — observed versus physical volume, threshold bias, magnification through $\delta\mathcal{D}_L$, Newtonian limit.
-- Derivation: Bonvin & Durrer, arXiv:1105.5280, Sects. II.A–II.2 — redshift perturbation, volume element in a general scalar gauge, term-by-term reading of Eq. 31.
+- Derivation: Bonvin & Durrer, arXiv:1105.5280, Sects. II.A–II.B — redshift perturbation, volume element in a general scalar gauge, term-by-term reading of Eq. 31.
 - Derivation: Challinor & Lewis, arXiv:1105.5292, Sects. II–IV — Jacobi-map counting, observer velocity, bias gauge, luminosity function and magnitude limits.
 - Extension and correction: Scaccabarozzi, Yoo & Biern, arXiv:1807.09796, Sect. 2.2 — explicit gauge transformations, observer terms, infrared behaviour.
 - Extension (second order): Villey et al., arXiv:2506.11260 — validated second-order rulers and clock.

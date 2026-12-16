@@ -129,6 +129,6 @@ Applied to the scalar singlet near the Higgs resonance: "Outside the resonance r
 
 - Griest & Seckel (doi:10.1103/PhysRevD.43.3191) and Gondolo & Gelmini (1991) were not read; their content enters only through arXiv:hep-ph/9704361, arXiv:1705.08450, arXiv:1505.07107 and arXiv:2103.01944.
 - The phase-space Boltzmann equation and the elastic collision term of arXiv:1706.07433 (its Eqs. 1–8) and the coscattering equations of arXiv:1705.08450 (Eqs. 11 and 23) were not transcribed.
-- The unnumbered display of $\langle\sigma v\rangle$ in terms of $\tilde s$ in arXiv:1706.07433 (Sect. II.A) was not transcribed.
+- The display of $\langle\sigma v\rangle$ in terms of $\tilde s$ in arXiv:1706.07433 (Sect. II.A, Eq. 14) was not transcribed.
 - Whether micrOMEGAs or MadDM implement Sommerfeld enhancement, bound-state formation or kinetic decoupling was not established from their papers; the MadDM paper was not read.
 - Next-to-leading-order and thermal corrections to annihilation rates (for example for winos and higgsinos) were not covered in this run.
