@@ -96,7 +96,7 @@ The two templates are in `formalism.md#first-order-phase-transitions`. The chang
 | Fit validity | $\lvert v_{\text{w}}-v_{\text{CJ}}\rvert\gtrsim 0.1$ | ansatz Eq. 35 | arXiv:1704.05871 | [src: Sect. VI, text after Eq. 39] |
 | Asymptotic suppression factor | 1 (RD), 2/3 (MD) | dominant non-oscillatory term | arXiv:2007.08537 | [src: Eqs. 5.23, 5.25 (PDF v3)] |
 | Prefactor of the Υ-corrected amplitude | $8.5\times 10^{-6}$ | radiation domination | arXiv:2007.08537 | [src: Eq. 1.2 (PDF v3)] |
-| IR coefficient of the source-duration dependence | $A\in[0.5,1]$ | k → 0; "even though it depends on the spectral shape" | arXiv:2308.12943 | [src: Sect. V.A, text after Eq. 87] |
+| IR coefficient of the source-duration dependence | $A\in[0.5,1]$ | k → 0; "even though it depends on the spectral shape" | arXiv:2308.12943 | [src: Sect. V.A, text before and after Eq. 87] |
 | Efficiency factor | $\tilde{\Omega}_{\rm GW}\sim{\cal O}(10^{-2})$ | stationary sound waves | arXiv:2508.04263 | [src: Sect. 2, text after Eq. 1] |
 | Bulk-fluid efficiency relative to one bubble | 0.6 | Higgsless simulations | arXiv:2403.03723 | [src: Sect. 2.2.1, text after Eq. 2.11 (PDF v2)] |
 | Turbulence source duration | $\mathcal{N}_{\mathrm{cut}}$ = 7 eddy times | best fit to numerical integration | arXiv:2205.02588 | [src: Sect. 7.2.3] |

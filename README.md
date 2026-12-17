@@ -10,7 +10,7 @@ each model, the range of validity of each approximation, and the statements
 still in circulation that are out of date. When it matters, Claude reads the
 paper again rather than trusting the skill.
 
-**Status: release 0.5.1.** The hub and fifteen domain skills are built.
+**Status: release 0.5.2.** The hub and fifteen domain skills are built.
 Thirteen have dossiers: LSS perturbation theory, inflation, primordial
 correlators, modified gravity, dark energy, dark-matter models, neutrinos
 and light relics, cosmological gravitational waves, baryogenesis and phase

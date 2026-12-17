@@ -5,6 +5,30 @@ and the record of every gate (the gate log) are kept by the maintainers
 outside the repository since 2026-11-20; paths under `docs/` in the entries
 below refer to the repository before that move.
 
+## 0.5.2 — 2026-12-17
+
+Correction release: the line-by-line verification announced in 0.5.1.
+Manifest `releases/0.5.2.tsv` (103 sections changed, none added,
+moved or retired, against `v0.5.1`). No statement content changed beyond
+its places and quoted text.
+
+- **Every edited line verified.** Each of the 1,603 lines edited by the
+  0.5.1 audit that cites a paper whose print numbers differently from its
+  HTML was read in full against the printed PDF of the cited version; 111
+  places fixed. Classes: a second label of a pair, list or range left in
+  HTML numbering ("II.B–II.3"); labels converted with the map of another
+  paper cited on the same line, now restored; quotes of papers printed
+  author-year that carried HTML bracket numbers or the HTML's reordered
+  "(X, e.g.)"; footnotes printed with symbols (†, ‡, +) cited by HTML
+  count; "text after Fig. n" locators following the HTML float order;
+  figures numbered by chapter (Figure 5.9); displays the print numbers and
+  the HTML leaves unnumbered; an offset kernel set (Bernardeau et al.
+  2002, (611)–(613)); quotes the HTML garbled and the print does not.
+- **Check.** A fresh draw of 59 whole lines found no conversion error;
+  three older place slips (two locators, one range end) and one quote taken
+  from the arXiv listing abstract instead of the printed one, all fixed.
+  Tables keep arabic numbers where revtex prints "TABLE I".
+
 ## 0.5.1 — 2026-12-15
 
 Correction release: equation, section and reference numbers given as
