@@ -61,7 +61,7 @@ an equation or a number enters a manuscript.
 - Using HMcode or halofit for galaxy, gas or cross spectra (arXiv:2303.08752, Sect. 3.7).
 - Treating very small softening as always better: artificial fragmentation in WDM and errors in two-fluid runs (arXiv:2112.05165, Sects. 8.2 and 8.6; arXiv:astro-ph/0702575).
 - Inferring an FDM particle mass from a single power-law core–halo relation without its dispersion (arXiv:2110.11882; arXiv:2603.07175).
-- Saying baryons raise small-scale power through cooling at weak-lensing scales; cooling dominates "only for k>70 h/Mpc" (arXiv:1104.1174, abstract).
+- Saying baryons raise small-scale power through cooling at weak-lensing scales; cooling dominates "only for k ≳ 70 h Mpc⁻¹" (arXiv:1104.1174, abstract).
 - Copying the Euler equation of Hui et al. 2017 (arXiv:1610.08297), which per arXiv:2101.11735, footnote 11, lacks a factor $\rho^{-1}$ before the stress divergence.
 
 ## Related skills

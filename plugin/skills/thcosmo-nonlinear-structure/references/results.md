@@ -78,7 +78,7 @@ Measured values (cluster counts, lensing suppression, dwarf kinematics) are in c
 
 | Result | Assumptions as the paper states them | Paper and place |
 |---|---|---|
-| decrease in power relative to dark matter only "ranging, at z=0, from 1% at k~0.3 h/Mpc to 10% at k~1 h/Mpc and to 30% at k~10 h/Mpc"; cooling raises power, "the dominant effect only for k>70 h/Mpc" | OWLS simulation with AGN feedback, "which we consider to be our most realistic simulation" | van Daalen et al. 2011, arXiv:1104.1174 [src: abstract] |
+| decrease in power relative to dark matter only "ranging, at z = 0, from 1% at k ≈ 0.3 h Mpc⁻¹ to 10% at k ≈ 1 h Mpc⁻¹ and to 30% at k ≈ 10 h Mpc⁻¹"; cooling raises power, "the dominant effect only for k ≳ 70 h Mpc⁻¹" | OWLS simulation with AGN feedback, "which we consider to be our most realistic simulation" | van Daalen et al. 2011, arXiv:1104.1174 [src: abstract] |
 | "single baryonic processes are capable of changing the power spectrum by up to several tens of per cent" | OWLS suite | arXiv:1104.1174 [src: abstract] |
 | at $k=0.5\,h\,\mathrm{Mpc}^{-1}$, $-\exp(-5.990\tilde{f}_{\mathrm{bar,500c}}-0.5107)$ "fits the predictions for the suppression of power of all simulations to within 1%" | cosmo-OWLS, BAHAMAS, EAGLE, Illustris, TNG100, TNG300, Horizon-AGN; baryon fractions within $R_{500c}$ for $M_{500c}$ in $[6\times 10^{13},2\times 10^{14}]$ M☉ | van Daalen et al. 2020, arXiv:1906.00968 [src: Sect. 3.9, inline, Fig. 16 caption] |
 | "differences in the initial conditions of hydrodynamic and N-body simulations that can lead to a ~1% discrepancy in the large-scale power" | OWLS, cosmo-OWLS and BAHAMAS library | arXiv:1906.00968 [src: abstract] |

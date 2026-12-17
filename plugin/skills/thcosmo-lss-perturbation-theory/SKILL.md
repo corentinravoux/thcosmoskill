@@ -43,7 +43,7 @@ an equation or a number enters a manuscript.
 - The consistency relations of LSS follow from Galilean invariance (Peloso & Pietroni 2013, arXiv:1302.0223) [src: abstract]; they fail with equivalence-principle violation and in DHOST/GLPV dark energy, not in Galileon models (Creminelli et al. 2013, arXiv:1312.6074) [src: abstract; arXiv:2203.08232, Sect. 4.5].
 - Two loops: 49 coefficients for the redshift-space galaxy spectrum, $k_{\rm max}$ from 0.20 to 0.34 h/Mpc for an LRG-like sample at z = 0.5, but no significant gain on σ8 (Philcox 2026, arXiv:2610.13867) [src: abstract]; a two-loop analysis of galaxy–galaxy and galaxy–matter spectra reports about 40% gain on σ8 over one loop with conservative priors (arXiv:2606.30713) [src: abstract].
 - EFT full-shape fits suffer prior-volume projection, multi-σ in $H_0$, $w_0$, $w_a$ for DESI DR1 with baseline priors (Bonici et al. 2026, arXiv:2607.02498) [src: abstract].
-- The one-loop EFT of intrinsic alignments (8 parameters) fits halo shapes to k_max = 0.30 h/Mpc at z = 0, NLA and TATT only to 0.05 h/Mpc (Bakx et al. 2023, arXiv:2303.15565) [src: abstract].
+- The one-loop EFT of intrinsic alignments (8 parameters) fits dark-matter halo shapes in N-body simulations to k_max = 0.30 h/Mpc at z = 0, NLA and TATT only to 0.05 h/Mpc (Bakx et al. 2023, arXiv:2303.15565) [src: abstract].
 - Large-deviation one-point PDFs from spherical collapse, with a log-density, are accurate to a few percent (Uhlemann et al. 2016, arXiv:1512.05793) [src: abstract]; they assume no shell crossing (arXiv:1511.08641) [src: abstract].
 
 ## Checks a referee makes
@@ -67,7 +67,7 @@ an equation or a number enters a manuscript.
 - Quoting a tidal bias without its operator: the co-evolution value is $-2/7$ of $b_1-1$ for $b_s$ in velocileptors and $-4/7$ for $b_{s^2}$ in FOLPS (Maus et al. 2024, arXiv:2404.07272) [src: Sect. 3.5, Eqs. 3.15–3.16 (PDF v4)]. <!-- num: not a value -->
 - Using the Eulerian bias b where the Lagrangian $b_L=b-1$ enters the PNG term (arXiv:0710.4560) [src: Eqs. 8–9]. <!-- num: not a value -->
 - Using a phenomenological FoG damping and quoting percent-level growth: Taruya et al. estimate 1–2% systematic errors on distances and about 5% on the growth rate from such models (arXiv:1006.0699) [src: abstract] (forecast).
-- Assuming the universality relation b_φ = 2δ_c(b_1 − 1) for any galaxy sample (arXiv:2607.18229, arXiv:2009.06622) [src: abstracts]. <!-- num: not a value -->
+- Assuming the universality relation b_φ = 2δ_c(b_1 − 1) (arXiv:2607.18229, Eq. 6; arXiv:2009.06622, Sect. 1) for any galaxy sample: it "breaks down for realistic galaxy populations due to PNG assembly bias" (arXiv:2607.18229) [src: abstract]. <!-- num: not a value -->
 - Taking a $k_{\rm max}$ validated for one tracer or one loop order to another; using NLA or TATT in the quasi-linear regime.
 - Treating EdS kernels as exact in interacting dark sectors, where one-loop deviations can significantly exceed the percent level (Wolney et al. 2026, arXiv:2603.12431) [src: abstract].
 - Citing the 2022 state-of-the-art table (redshift-space tracers at one loop) as current: superseded in 2026 (`references/results.md`, history).

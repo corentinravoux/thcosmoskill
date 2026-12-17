@@ -55,7 +55,7 @@ Detail: `thcosmo-inflation/skill#errors-that-recur`, `thcosmo-inflation/approxim
 - The α of α-attractors, the constant-roll α (arXiv:1411.5021, Eq. 7) and the running $\alpha_{\rm S}$ used interchangeably.
 - Starobinsky inflation declared excluded by ACT DR6: with P-ACT-LB it lies on the 2σ boundary for 50–60 e-folds (arXiv:2503.14454) [src: Sect. 4.4]; the shift of $n_s$ comes with DESI BAO and a commensurate shift of τ (arXiv:2512.05108) [src: abstract]; Chudaykin et al. find that the tension with the Starobinsky, Higgs and simplest α-attractor models "holds only for ΛCDM" (arXiv:2607.28445) [src: abstract].
 - The universal α-attractor predictions quoted at large α, where the predictions "coincide with the predictions of generic chaotic inflation models" (arXiv:1311.0472) [src: abstract].
-- Horizon-crossing or slow-roll formulas carried through an ultra-slow-roll phase (arXiv:gr-qc/0503017) [src: abstract], or a smooth Hubble-flow parametrisation of it trusted (arXiv:2606.28005) [src: abstract].
+- Horizon-crossing or slow-roll formulas carried through an ultra-slow-roll phase, where "the horizon-crossing formalism fails" (arXiv:gr-qc/0503017) [src: Sect. VII], or a smooth Hubble-flow parametrisation of it trusted (arXiv:2606.28005) [src: abstract].
 - $\phi^{2}$ or natural inflation used as a viable benchmark: ln B = −11.5 and −6.6 relative to $R^{2}$ for Planck 2018 + BK15 (arXiv:1807.06211) [src: Table 5].
 - The tails of the curvature distribution taken from $f_{\rm NL}$-type expansions: in stochastic δN they decay exponentially (arXiv:1912.05399) [src: abstract].
 
@@ -68,8 +68,8 @@ Detail: `thcosmo-primordial-correlators/skill#errors-that-recur`, `thcosmo-primo
 - An $f_{\rm NL}$ quoted without its variable and sign: Planck templates use $\Phi\equiv(3/5)\zeta$ (arXiv:1905.05697) [src: Sect. 2.1, inline, text after Eq. 2].
 - Cheung et al.'s Eq. 41, labelled $n_s$, read as $n_s-1$ (arXiv:0709.0293). <!-- num: not a value -->
 - The WMAP-era bound $c_s>0.028$ (arXiv:0709.0293, Eq. 47) cited as current; Planck 2018 gives $c_{\mathrm{s}}^{\rm DBI}\geq 0.086$ at 95 % from T+E (arXiv:1905.05697) [src: Eq. 56 (PDF v1)].
-- The single-field squeezed limit called an observable primordial signal: it leads to no deviation from a Gaussian universe "except for projection effects" (arXiv:1305.0824) [src: abstract].
-- One-loop corrections said to rule out PBHs from single-field inflation: the version read speaks of "Constraining" (arXiv:2211.03395) [src: abstract], and the replies find no large-scale one-loop effect (arXiv:2408.08296; arXiv:2605.04815) [src: abstracts].
+- The single-field squeezed limit called an observable primordial signal: in standard slow-roll single-field inflation, Maldacena's squeezed limits lead to "no deviations from a Gaussian universe, except for projection effects" (arXiv:1305.0824) [src: abstract].
+- One-loop corrections said to rule out PBHs from single-field inflation: the version read speaks of "Constraining" (arXiv:2211.03395) [src: title], and the replies find no large-scale one-loop effect (arXiv:2408.08296), or none observable "By assuming separation of scales and adiabaticity of the long mode" (arXiv:2605.04815) [src: abstracts].
 - $\mathrm{e}^{-\pi\mu}$ suppression of collider signals assumed at strong mixing (arXiv:2608.23243) [src: abstract] or with oscillating masses, where the signal "can be exponentially enhanced" relative to it (arXiv:2511.00152) [src: abstract].
 - Constraints moved between shapes through the equilateral normalisation, which "can be very misleading" (arXiv:astro-ph/0405356) [src: abstract].
 - Perturbative results applied to fluctuations $\zeta\gtrsim c_{S}^{2}$, where non-linear corrections become of order one, as for PBH-forming fluctuations (arXiv:0709.0293) [src: Sect. 4.2, inline, footnote 7].
@@ -81,7 +81,7 @@ Detail: `thcosmo-baryogenesis-phase-transitions/skill#errors-that-recur`, `thcos
 
 - The Standard-Model electroweak or QCD transition treated as first order (arXiv:hep-ph/9605288; arXiv:hep-lat/0611014) [src: abstracts].
 - $v_c/T_c\gtrsim 1$ used as gauge independent and sufficient; the 3d-EFT lattice condition reads $\gtrsim 1.33$ for the gauge-invariant discontinuity of the Higgs condensate (arXiv:2506.04939) [src: abstract].
-- The action criterion of Athron et al. (arXiv:2305.02357, Eq. 4.61) used outside the electroweak scale and the radiation era [src: Sect. 4.7.1, text after Eq. 4.61].
+- The popular action criterion that Athron et al. quote from earlier work (arXiv:2305.02357, Eq. 4.61) used outside the electroweak scale and the radiation era, where it is "valid only" [src: Sect. 4.7.1, text after Eq. 4.61].
 - The $(dT/dz)\,\partial V/\partial T$ friction term dropped: it "sometimes is mistakenly ignored by assuming dT/dz = 0" (arXiv:2305.02357) [src: Sect. 5.5.3, inline, text after Eq. 5.61]; the LTE wall velocity applied to runaway walls, where LTE "is not reasonable when γ ≫ 1" [src: Sect. 5.5.3].
 - The leptogenesis neutrino-mass bound applied outside the type-I seesaw (arXiv:2009.07294) [src: Sect. IV.C.1, text after Eq. 111], or the old RIS subtraction used [src: Sect. IV.B, footnote 18].
 - Landau gauge read in the wrong $R_\xi$ convention: one early calculation writes it as ξ → ∞, opposite to the standard way (arXiv:2305.02357) [src: Sect. 2.2.2, footnote 7].
@@ -112,7 +112,7 @@ Detail: `thcosmo-pbh-defects/skill#errors-that-recur`, `thcosmo-pbh-defects/appr
 - The critical-scaling law applied away from threshold (arXiv:2211.05767) [src: Sect. III.A, text after Eq. III.6], or the Press–Schechter factor 2 outside its range (arXiv:2509.25871) [src: abstract]. <!-- num: not a value -->
 - $M=\gamma M_{\rm H}$ used for matter-era or critical-collapse PBHs, or normalised to the particle horizon after inflation (arXiv:2002.12778) [src: Sect. I.C, text after Eq. 4]; Carr et al.'s two $f(M)$, the dark-matter fraction and the number of emitted species, confused [src: Sect. I.A, fourth paragraph; Eq. 12].
 - All PBHs below $M_*$ treated as evaporated without saying that semiclassical evaporation is assumed (arXiv:2211.05767) [src: Sect. V.B].
-- Nambu–Goto bounds on $G\mu$ used for Abelian-Higgs strings (arXiv:2103.16248) [src: abstract]; stable GUT-scale strings quoted as a PTA explanation (arXiv:2307.04691) [src: Sect. 1].
+- Nambu–Goto bounds on $G\mu$ used for Abelian-Higgs strings (arXiv:2103.16248) [src: abstract]; the "originally favoured GUT-scale strings", "firmly excluded" by PTA results, quoted as a PTA explanation (arXiv:2307.04691) [src: Sect. 1, fourth paragraph].
 - The large-separation PBH correlation of Ali-Haïmoud (arXiv:1805.05912, Eq. 18) extrapolated to zero separation, which "mislead to the conclusion that PBHs form in clusters" (as printed) [src: Sect. III, fourth paragraph after Eq. 18]; its normalised correlation $w$ read as an equation of state.
 - The global-string ξ of Gorghetto et al. (arXiv:1806.04677, Eq. 10) compared with the ζ and mean separation of Hindmarsh et al. (arXiv:1908.03522) [src: abstract] without each paper's definition.
 
@@ -140,7 +140,7 @@ Detail: `thcosmo-modified-gravity/skill#errors-that-recur`, `thcosmo-modified-gr
 - Kobayashi's quasi-static $G_{\rm eff}$ (arXiv:1901.07183, Eq. 96 (PDF v2)) used for f(R) or chameleons: it drops the mass terms [src: Sect. 3.4.2].
 - The quasi-static approximation assumed inside the Hubble horizon: at best it breaks down outside the sound horizon of dark energy (arXiv:1503.06831) [src: abstract].
 - Quartic or quintic Horndeski, GLPV or the self-accelerating DGP branch presented as viable dark energy (arXiv:1710.05901; arXiv:1809.03484; arXiv:hep-th/0604086) [src: abstracts].
-- A chameleon or f(R) model called self-accelerating modified gravity: the conformal factor is essentially constant over the last Hubble time, "which precludes the possibility of self-acceleration" (arXiv:1208.4612) [src: abstract].
+- A chameleon or f(R) model called self-accelerating modified gravity: "Under very general conditions", for "a broad class of chameleon, symmetron and dilaton theories", the conformal factor is essentially constant over the last Hubble time, "which precludes the possibility of self-acceleration" (arXiv:1208.4612) [src: abstract].
 - A background fit to DESI read as a test of a modified-gravity class (arXiv:2609.26517) [src: abstract].
 - f(Q) or f(T) cosmologies fitted without addressing strong coupling and ghosts (arXiv:2311.04201; arXiv:2405.14184) [src: abstracts].
 
@@ -167,8 +167,8 @@ Detail: `thcosmo-neutrinos-light-relics/skill#errors-that-recur`, `thcosmo-neutr
 - The phase shift treated as unbreakable evidence of free streaming: its absence "can be compensated by shifting the value of several cosmological parameters" (arXiv:1902.00534) [src: abstract].
 - Dark-radiation BBN fits extrapolated to $\Delta N_{\rm eff}<0$, an extrapolation called "conventional, but unphysical" (arXiv:2507.23354) [src: abstract].
 - Pre-2020 invisible-decay limits used (arXiv:1907.05425), built on the $(m/E)^3$ rate that arXiv:2011.01502 corrects [src: abstract].
-- A lower neutrino abundance assumed to relax the mass bound: the neutrino temperature and $\sum m_\nu$ are "positively correlated" (arXiv:2609.15970) [src: abstract].
-- Secret interactions cited as a working escape for eV sterile neutrinos: the data "clearly rule out the vanilla version" for the short-baseline mass and mixing (arXiv:2106.05913) [src: Sect. 5.3.2]; flavour asymmetries assumed equalised before BBN, where "flavor 'equilibration' is not true in general" (arXiv:2405.06509) [src: abstract].
+- A lower neutrino abundance assumed to relax the mass bound: the neutrino temperature and $\sum m_\nu$ are "positively correlated", "which implies that reducing the pre-recombination radiation density will only worsen the emerging tension" (arXiv:2609.15970) [src: abstract].
+- Secret interactions cited as a working escape for eV sterile neutrinos: the review of Dasgupta & Kopp judges that the results of its Refs. [338, 359, 360] "clearly rule out the vanilla version" for the short-baseline mass and mixing, "for both heavy and light mediators" (arXiv:2106.05913) [src: Sect. 5.3.2]; flavour asymmetries assumed equalised before BBN, where "flavor 'equilibration' is not true in general" (arXiv:2405.06509) [src: abstract].
 
 ### LSS perturbation theory
 <!-- key: lss-perturbation-theory -->
@@ -178,9 +178,9 @@ Detail: `thcosmo-lss-perturbation-theory/skill#errors-that-recur`, `thcosmo-lss-
 - $F_2$, $G_2$ or $P_{13}$ copied from Ivanov's review (arXiv:2212.08488, Eqs. 28, 32) with its printed slips; quote Bernardeau et al. (arXiv:astro-ph/0112551) [src: Eqs. 45–46, 165–166]. <!-- num: not a value -->
 - A loop coefficient moved between Bernardeau et al. (arXiv:astro-ph/0112551, Eq. 36) and Ivanov (arXiv:2212.08488, Sect. 3.1, footnote 1) without the factors of 2π of their Fourier conventions. <!-- num: not a value -->
 - A tidal bias quoted without its operator: the co-evolution value is $-2/7$ of $b_1-1$ for $b_s$ in velocileptors and $-4/7$ for $b_{s^2}$ in FOLPS (arXiv:2404.07272) [src: Sect. 3.5, Eqs. 3.15–3.16 (PDF v4)]. <!-- num: not a value -->
-- The Eulerian bias used where the Lagrangian $b_L=b-1$ enters the PNG term (arXiv:0710.4560) [src: Eqs. 8–9]; $b_\phi=2\delta_c(b_1-1)$ assumed for any galaxy sample (arXiv:2607.18229; arXiv:2009.06622) [src: abstracts]. <!-- num: not a value -->
+- The Eulerian bias used where the Lagrangian $b_L=b-1$ enters the PNG term (arXiv:0710.4560) [src: Eqs. 8–9]; $b_\phi=2\delta_c(b_1-1)$, derived for gravity-only haloes with a universal mass function (arXiv:2607.18229, Eq. 6; arXiv:2009.06622, Sect. 1), assumed for any galaxy sample: it "breaks down for realistic galaxy populations due to PNG assembly bias" (arXiv:2607.18229) [src: abstract]. <!-- num: not a value -->
 - A phenomenological FoG damping used with percent-level growth claims: Taruya et al. estimate 1–2 % systematic errors on distances and about 5 % on the growth rate (arXiv:1006.0699) [src: abstract] (forecast).
-- A $k_{\rm max}$ validated for one tracer or loop order taken to another; NLA or TATT used in the quasi-linear regime, valid only to 0.05 h/Mpc at $z=0$ against 0.30 h/Mpc for the one-loop EFT of IA (arXiv:2303.15565) [src: abstract].
+- A $k_{\rm max}$ validated for one tracer or loop order taken to another; NLA or TATT used in the quasi-linear regime, valid only to 0.05 h/Mpc against 0.30 h/Mpc at $z=0$ for the one-loop EFT of IA, for dark-matter halo shapes in N-body simulations (arXiv:2303.15565) [src: abstract].
 - EdS kernels treated as exact in interacting dark sectors, where one-loop deviations "can significantly exceed the percent level" (arXiv:2603.12431) [src: abstract].
 - The 2022 state-of-the-art table (redshift-space tracers at one loop) cited as current: the two-loop redshift-space galaxy power spectrum was computed in 2026 (arXiv:2610.13867) [src: abstract].
 
@@ -195,7 +195,7 @@ Detail: `thcosmo-nonlinear-structure/skill#errors-that-recur`, `thcosmo-nonlinea
 - The non-linear matter spectrum put in the two-halo term, which "can be extremely wrong at small scales" (arXiv:2303.08752) [src: Sect. 3.4]; HMcode or halofit used for galaxy, gas or cross spectra (arXiv:2303.08752, Sect. 3.7).
 - Very small softening taken as always better: artificial fragmentation in WDM and errors in two-fluid runs (arXiv:2112.05165, Sects. 8.2, 8.6; arXiv:astro-ph/0702575).
 - An FDM mass inferred from a single power-law core–halo relation without its dispersion (arXiv:2110.11882; arXiv:2603.07175).
-- Baryonic cooling said to raise power at weak-lensing scales; it dominates "only for k>70 h/Mpc" (arXiv:1104.1174) [src: abstract].
+- Baryonic cooling said to raise power at weak-lensing scales, "the naive view": cooling is "the dominant effect only for k ≳ 70 h Mpc⁻¹" (arXiv:1104.1174) [src: abstract].
 - The Euler equation of Hui et al. 2017 copied (arXiv:1610.08297, Eq. 25): per Hui 2021 it "has a factor of $\rho^{-1}$ missing in front of the divergence of the stress tensor" (arXiv:2101.11735) [src: footnote 11].
 
 ### Relativistic cosmology
@@ -210,7 +210,7 @@ Detail: `thcosmo-relativistic-cosmology/skill#errors-that-recur`, `thcosmo-relat
 - A multipole copied with or without the $i^{\ell}$ factor (arXiv:1709.09730) [src: footnote 3].
 - A large non-Newtonian lensing bias of the mean flux or of constant-redshift areas claimed (arXiv:1503.08506) [src: abstract]; ray tracing finds the source-averaged amplification compatible with unity (arXiv:2012.07802) [src: abstract].
 - Global backreaction read off a periodic Newtonian simulation, where it vanishes by construction (arXiv:1112.5335, Sect. 2.5).
-- The giant LTB void presented as a live alternative to dark energy: kSZ rules out "the adiabatic void model" (arXiv:1009.3967) and, with free bang time, "simple LTB models" (arXiv:1108.2222) as explanations of dark energy [src: abstracts].
+- The giant LTB void presented as a live alternative to dark energy: kSZ rules out "the adiabatic void model" (arXiv:1009.3967) and, with free bang time, supernovae, the small-angle CMB, the local Hubble rate and kSZ together rule out "simple LTB models" (arXiv:1108.2222) as explanations of dark energy [src: abstracts].
 - Factors of 2 in second-order quantities: "several publications expand $\Phi=\Phi^{(1)}+\frac{1}{2}\Phi^{(2)}$", Di Dio et al. do not (arXiv:1510.04202) [src: Sect. 2.1, text after Eq. 2.4 (PDF v2)]. <!-- num: not a value -->
 
 ### Cosmological perturbations

@@ -62,7 +62,7 @@ an equation or a number enters a manuscript.
 - Copying a multipole $\xi_{\ell}^{(n)}$ with or without the $i^{\ell}$ factor (arXiv:1709.09730, footnote 3).
 - Claiming a large non-Newtonian lensing bias of the mean flux or of constant-redshift areas (arXiv:1503.08506, abstract); ray tracing finds the source-averaged amplification compatible with unity and the area change of constant-cosmic-time surfaces compatible with zero (arXiv:2012.07802, abstract).
 - Reading global backreaction off a periodic Newtonian simulation, where it vanishes by construction (arXiv:1112.5335, Sect. 2.5).
-- Stating the giant LTB void as a live alternative to dark energy: kSZ rules out "the adiabatic void model" (arXiv:1009.3967) and, with free bang time, "simple LTB models" (arXiv:1108.2222) as explanations of dark energy [src: abstracts].
+- Stating the giant LTB void as a live alternative to dark energy: kSZ rules out "the adiabatic void model" (arXiv:1009.3967) and, with free bang time, supernovae, the small-angle CMB, the local Hubble rate and kSZ together rule out "simple LTB models" (arXiv:1108.2222) as explanations of dark energy [src: abstracts].
 
 ## Related skills
 <!-- key: related-skills -->

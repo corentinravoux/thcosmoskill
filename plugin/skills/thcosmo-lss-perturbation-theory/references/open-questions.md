@@ -62,7 +62,7 @@ Snapshot: 2026-10-31
 | "Local bias in density is enough at one loop" | renormalisation requires the tidal operator at second order and the velocity potential at third | Assassi et al., arXiv:1402.5916 [src: abstract] |
 | "Redshift-space biased tracers are known only to one loop in the power spectrum and tree level in the bispectrum" (Snowmass 2022 table) | two-loop redshift-space galaxy power spectrum computed in 2026 | Philcox, arXiv:2610.13867 [src: abstract] |
 | "Phenomenological FoG models are adequate for BAO and RSD" | they bias distances by 1–2% and the growth rate by about 5% (forecast) | Taruya et al., arXiv:1006.0699 [src: abstract] |
-| "NLA/TATT describe halo alignments in the quasi-linear regime" | valid only to 0.05 h/Mpc, against 0.30 h/Mpc for the one-loop EFT of IA, at $z=0$ | Bakx et al., arXiv:2303.15565 [src: abstract] |
+| "NLA/TATT describe halo alignments in the quasi-linear regime" | valid only to 0.05 h/Mpc, against 0.30 h/Mpc for the one-loop EFT of IA, at $z=0$, for dark-matter halo shapes in N-body simulations | Bakx et al., arXiv:2303.15565 [src: abstract] |
 | "b_φ = 2δ_c(b_1 − 1) holds for any tracer" | broken by PNG assembly bias for realistic galaxies | de S. Nascimento & Dalal, arXiv:2607.18229 [src: abstract] |
 
 ## Not verified
