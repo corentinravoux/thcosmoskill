@@ -80,6 +80,9 @@ repository.
   paper has corrected, and known errata in sources.
 - `references/review-rubric.md`: how to review theory prose.
 - `references/review-checklists.md`: checklists per family of domains.
+- `references/field-state-2026.md`: a short cross-domain digest of where
+  theory stands at the end of 2026, per domain the results and open problems
+  an expert holds in mind; the domain skills supersede it.
 - `references/suite-conventions.md`: file contract, provenance rules,
   checking and refreshing a domain.
 - `references/adapters.md`: tools beyond the skills, when they are among
@@ -170,7 +173,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; adapters 3k; conventions 13k; methods-index 2k; review-checklists 1k; review-rubric 1k; stale-claims 12k; suite-conventions 4k.
+Sizes, in thousands of tokens: L1 5k; adapters 3k; conventions 13k; field-state-2026 6k; methods-index 7k; review-checklists 5k; review-rubric 9k; stale-claims 18k; suite-conventions 4k.
 
 Not swept for newer papers since the snapshot of the suite.
 
