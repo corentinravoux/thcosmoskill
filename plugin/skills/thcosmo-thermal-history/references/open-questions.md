@@ -15,7 +15,7 @@ Snapshot: 2026-12-03
 ## Lithium: nuclear physics inside the standard model
 <!-- key: lithium-nuclear-physics-inside-the-standard -->
 
-- **State.** Standard BBN lithium-7 "exceeds observations in old, metal-poor stars by a factor of 3-4" (Taioli et al. 2026, arXiv:2601.12438) [src: abstract].
+- **State.** The primordial $^7$Li abundance predicted by standard BBN "exceeds the value inferred from old metal-poor stars by a factor of approximately three to four" (Taioli et al. 2026, arXiv:2601.12438) [src: abstract].
 - **Recent calculations within the Standard Model.** With first-principles weak rates, electron capture, proton capture and β⁺ decay "provide only percent-level corrections to the dominant 7Be(n,p)7Li channel and cannot resolve the cosmological lithium problem"; the authors call for "a first-principles reassessment of the full BBN nuclear network before invoking physics beyond the Standard Model" (arXiv:2601.12438) [src: abstract]. Non-Maxwellian reaction products "are unable to significantly change the standard picture of BBN in general, and provide a pathway toward a solution of the cosmological lithium problem in particular" (Voronchev 2025, arXiv:2511.15158) [src: abstract].
 - `[der]` Neither paper finds a nuclear-physics resolution; the observational side (stellar depletion, Spite plateau) is in cosmoskill `cosmo-bbn`.
 
