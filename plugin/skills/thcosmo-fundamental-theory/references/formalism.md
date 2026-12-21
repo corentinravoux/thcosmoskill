@@ -12,7 +12,7 @@ The main sources do not share one set of conventions. The hub's atlas (`theoreti
 | Item | Baumann & McAllister 2014 (string inflation, moduli) | Other main sources |
 |---|---|---|
 | Units | natural units with ħ = c ≡ 1 (arXiv:1404.2601) [src: Notation and Conventions] | — |
-| Planck mass | reduced, $M_{\rm pl}^{-2}\equiv 8\pi G=\left(2.4\times 10^{18}\,{\rm GeV}\right)^{-2}\ ,$ "often set equal to one" (arXiv:1404.2601) [src: Notation and Conventions, unnumbered display] | KKLT work in four-dimensional supergravity units without stating $M_{\rm pl}$ in the formulae quoted here (arXiv:hep-th/0301240, Sect. II.C) <!-- num: not a value --> |
+| Planck mass | reduced, $M_{\rm pl}^{-2}\equiv 8\pi G=\left(2.4\times 10^{18}\,{\rm GeV}\right)^{-2}\ ,$ "often set equal to one" (arXiv:1404.2601) [src: Notation and Conventions, unnumbered display] | KKLT: "(We use the system of units Mp = 1.)" (arXiv:hep-th/0301240) [src: Sect. IV.A, text after Eq. 18]; the dS vacuum energy is discussed "in units of Planck density" [src: Sect. III.B] <!-- num: not a value --> |
 | Signature | mostly plus, $(-+++\cdots)$ (arXiv:1404.2601) [src: Notation and Conventions] | — |
 | String scale | $\ell_{\rm s}^{2}\equiv\alpha^{\prime}\ ,\qquad M_{\rm s}^{2}\equiv\frac{1}{\alpha^{\prime}}\ ,$ with the warning "Beware of factors of $2\pi$ in alternative definitions of these quantities in the literature" (arXiv:1404.2601) [src: Notation and Conventions, unnumbered display] | — |
 | Ten-dimensional coupling | $2\kappa^{2}=(2\pi)^{7}(\alpha^{\prime})^{4}\ .$ (arXiv:1404.2601) [src: Notation and Conventions, unnumbered display] | — |

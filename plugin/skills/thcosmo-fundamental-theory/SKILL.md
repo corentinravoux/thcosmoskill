@@ -29,7 +29,7 @@ an equation or a number enters a manuscript.
 <!-- key: what-an-expert-holds-in-mind -->
 
 - KKLT: $K=-3\ln[-i(\rho-\overline{\rho})]$, $W=W_{0}+Ae^{ia\rho}~.$ with a supersymmetric AdS minimum at $W_{0}=-Ae^{-a\,\sigma_{cr}}(1+{2\over 3}\,a\,\sigma_{cr})$ and an anti-D3 uplift $\delta V={8D\over(\rm Im\,\rho)^{3}}$ (arXiv:hep-th/0301240) [src: Eqs. 11, 12, 13, 16]; control needs σ ≫ 1 and aσ > 1, and "it is reasonable to expect that by tuning fluxes one can arrange so that $W_0 \ll 1$" [src: Sect. II.C].
-- LVS balances the leading α′ correction, proportional to $W_0^2$ and falling as the inverse cube of the volume, against non-perturbative terms on small cycles with $a_s\tau_s=\ln{\cal V}$; it needs $\hat\xi>0$ and $h^{1,1}_{+}>1$, gives a non-supersymmetric AdS minimum, and needs an uplift like KKLT (arXiv:1404.2601) [src: Eqs. 3.118, 3.120 (PDF v1); Sect. 3.3.3].
+- LVS balances the leading α′ correction, proportional to $W_0^2$ and falling as the inverse cube of the volume, against non-perturbative terms on small cycles with $a_s\tau_s=\ln{\cal V}$; the review assumes $\hat\xi>0$ ("In this section we will assume that $\hat\xi>0$"); the hierarchy "is only possible" for $h^{1,1}_{+}>1$; it gives a non-supersymmetric AdS minimum, and needs an uplift like KKLT (arXiv:1404.2601) [src: Eqs. 3.118, 3.120 (PDF v1); Sect. 3.3.3].
 - Dine–Seiberg: "when corrections are important, they are not computable, and when they are computable, they are not important" (arXiv:1404.2601) [src: Sect. 3.3.3]; the explicit de Sitter candidates of arXiv:2406.13751 and arXiv:2612.06295 are constructed "at leading order in the α′ and g_s expansions" [src: abstracts].
 - Anti-brane uplift: fully backreacted smeared anti-D3 solutions exist "only if the number of antibranes does not exceed $g_s M^2 / 93$" (Lüst 2026, arXiv:2612.25294) [src: abstract].
 - Refined de Sitter conjecture: $\left|\nabla V\right|\geq\frac{c}{M_{p}}\cdot V\;,$ (arXiv:1810.05506) [src: Eq. 2] or ${\rm min}\left(\nabla_{i}\nabla_{j}V\right)\leq-\frac{c^{\prime}}{M_{p}^{2}}\cdot V\;,$ [src: Eq. 3], with c, c′ of order one, supported "only in parametrically controlled regimes of string theory" [src: text after Eq. 3]; in field-space asymptotics the strong version has $c=\sqrt{2}$ (arXiv:2603.25797) [src: Eq. 2.77], in 4d according to Andriot's summary [src: Sect. 2.4].
@@ -88,7 +88,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 10k; models 10k; open 4k; results 3k; deep/bounces-and-the-null-energy-condition 8k; deep/kklt-de-sitter-control 13k; deep/no-boundary-and-tunnelling 8k.
+Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 10k; models 10k; open 4k; results 3k; deep/bounces-and-the-null-energy-condition 8k; deep/kklt-de-sitter-control 14k; deep/no-boundary-and-tunnelling 8k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 
