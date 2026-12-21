@@ -20,6 +20,9 @@ an equation or a number enters a manuscript.
 | No-go results and the state of de Sitter in string theory; consequences of swampland and TCC for inflation and dark energy; quantum-cosmology theorems; bounce theorems; history of key results | `references/results.md` |
 | Validity of α′ and $g_s$ expansions, two-step stabilisation, KKLT and LVS control, uplift additivity, swampland regimes, minisuperspace and saddle points, LQC effective equations, bounce matching; convention traps; referee checklist | `references/approximations.md` |
 | Debates (de Sitter in string theory, string theory and DESI, inflation and quantum gravity, no-boundary contour and normalisation, LQC consistency, bounces versus inflation), unresolved calculations, misconceptions | `references/open-questions.md` |
+| How a KKLT or LVS de Sitter vacuum is built step by step; singular bulk, anti-brane metastability and conifold runaway, nilpotent goldstino, 10D versus 4D gaugino condensation; what the classical no-go theorems assume and how the refined de Sitter and TCC slope bounds follow <!-- num: not a value --> | `deep/kklt-de-sitter-control.md` |
+| How the no-boundary and tunnelling wave functions are defined; what Picard–Lefschetz finds for each lapse contour; the perturbative-stability objections and replies | `deep/no-boundary-and-tunnelling.md` |
+| How a bounce violates or avoids the NEC; the Horndeski no-go theorem and its loopholes; why single-field ekpyrosis fails and how the entropic mechanism works; anisotropy and mixmaster suppression | `deep/bounces-and-the-null-energy-condition.md` |
 | Bibliography with versions read; subtopics and where they come from | `references/sources.tsv`, `references/subtopics.tsv` |
 
 ## What an expert holds in mind
@@ -82,10 +85,10 @@ Answer at the lowest level that answers the question, then stop.
 |---|---|---|
 | L1 | this file only | the headline equations and values, the state of the domain, the checks a referee makes, the errors that recur |
 | L2 | one file of `references/` | what this file does not hold: the formalism and its conventions, the model landscape, other results and their history, the validity of each approximation, open questions |
-| L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
+| L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 10k; models 10k; open 4k; results 3k.
+Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 10k; models 10k; open 4k; results 3k; deep/bounces-and-the-null-energy-condition 8k; deep/kklt-de-sitter-control 13k; deep/no-boundary-and-tunnelling 8k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 
