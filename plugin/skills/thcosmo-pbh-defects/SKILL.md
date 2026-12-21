@@ -59,7 +59,7 @@ an equation or a number enters a manuscript.
 - Quoting a threshold without its variable or profile, or mixing the compaction peak with $\mu_{\mathrm c}$ of $\zeta$ (for a monochromatic power spectrum and radiation, the review's examples using "$w=1/3$", $\delta_{\mathrm{c}}\approx 0.588$ against $\mu_{\mathrm{c}}\approx 0.628$ from Eq. II.34, arXiv:2211.05767) [src: Sect. II.G.2, inline, Example B.1; Sect. II.G, text before Fig. 9].
 - Thresholding $\mathcal R_c$ or $\zeta$ directly (arXiv:1405.7023; arXiv:1805.03946) [src: abstract].
 - Applying the critical-scaling law or the PS factor 2 outside their ranges (arXiv:2211.05767) [src: Sect. III.A, text after Eq. III.6]; (arXiv:2509.25871) [src: abstract].
-- Using $M=\gamma M_{\rm H}$ for matter-era or critical-collapse PBHs, or normalising to the particle horizon after inflation (arXiv:2002.12778) [src: Sect. I.C, text after Eq. 4].
+- Using $M=\gamma M_{\rm H}$ for matter-era PBHs or for the low-mass PBHs forming through critical collapse, or normalising to the particle horizon after inflation (arXiv:2002.12778) [src: Sect. I.C, text after Eq. 4].
 - Confusing Carr et al.'s two $f(M)$ (dark-matter fraction, emitted species) and the several $\gamma$ of the domain (`references/approximations.md`).
 - Treating all PBHs below $M_*$ as evaporated without saying semiclassical evaporation is assumed (arXiv:2211.05767) [src: Sect. V.B].
 - Using Nambu–Goto bounds on $G\mu$ for Abelian-Higgs strings (arXiv:2103.16248) [src: abstract]; quoting the "originally favoured GUT-scale strings" as a PTA explanation (arXiv:2307.04691) [src: Sect. 1].

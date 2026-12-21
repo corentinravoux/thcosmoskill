@@ -104,7 +104,7 @@ From Caprini & Figueroa 2018 (arXiv:1801.04268), Sect. 4.1. A background well in
 | 2019 | Gauge preheating waves "generically contribute significantly" to $N_{\rm eff}$; with Planck, "the strongest constraints" on the axial coupling | Adshead et al., arXiv:1909.12843 [src: abstract] | current |
 | 2020 | Planck 2018 shortwave bounds, adiabatic and homogeneous | Clarke et al., arXiv:2004.11396 [src: Eqs. 4.8–4.9 (PDF v2)] | superseded in data by arXiv:2507.06930 [src: Table 2] |
 | 2019 | Strong deflagrations overestimated by up to $10^{3}$ | Cutting et al., arXiv:1906.00480 [src: abstract] | current |
-| 2023 | NANOGrav 15-year: cosmological models fit; stable field-theory strings do not | arXiv:2306.16219 [src: abstract] | current; "should not be regarded as evidence for new physics" [src: abstract] |
+| 2023 | NANOGrav 15-year: cosmological models fit; stable field-theory strings do not | arXiv:2306.16219 [src: abstract] | current; "at this stage, should not be regarded as evidence for new physics" [src: abstract] |
 | 2024 | "the collided part of the bubble walls has recently been found to be essential for a correct estimation of the SGWB spectrum", against the envelope approximation | Caprini et al., arXiv:2403.03723 [src: Sect. 2.1, text after Eq. 2.6 (PDF v2)] | current |
 | 2026 | Expanding-universe PT amplitudes of the Minkowski order, with spectra of a different shape (version 2; version 1 had reported amplitudes an order of magnitude lower) | Zou et al., arXiv:2610.14806 [src: abstract] | new, not yet confirmed among the sources read |
 

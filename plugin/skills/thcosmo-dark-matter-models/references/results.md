@@ -65,7 +65,7 @@ Measured limits belong to cosmoskill (`cosmo-neutrinos-dark-matter`, `cosmo-lyma
 | 2014 | Unitarity bound on thermal relics with bound states, about 197 (139) TeV | von Harling & Petraki, arXiv:1407.7874 [src: abstract] | lowered to 140 and below 100 TeV (arXiv:1904.11503) [src: abstract] |
 | 2014 | SIMP: 3 → 2 freeze-out in a hidden sector, sub-GeV dark matter | Hochberg et al., arXiv:1402.5143 [src: abstract, inline] | current |
 | 2018–2020 | 3.5 keV line ruled out as decaying dark matter by blank-sky XMM-Newton data; reply that the bounds are overestimated | arXiv:1812.06976 [src: abstract]; arXiv:2004.06601 [src: abstract] | disputed |
-| 2021–2026 | Post-inflationary axion mass: 40–180 μeV, 95–450 μeV, 17.46(84) μeV in a minimal scaling model | arXiv:2108.05368 [src: abstract]; arXiv:2401.17253 [src: abstract]; arXiv:2609.20801 [src: abstract] | disputed (`open-questions.md`) |
+| 2021–2026 | Post-inflationary axion mass: 40–180 μeV, ≈ 95–450 μeV, 17.46(84) μeV in a minimal scaling model | arXiv:2108.05368 [src: abstract]; arXiv:2401.17253 [src: abstract]; arXiv:2609.20801 [src: abstract] | disputed (`open-questions.md`) |
 | 2026 | Strong-lensing hint of gravothermal core collapse in SIDM | Gilman et al., arXiv:2610.40766 [src: abstract] | a hint; no independent confirmation read |
 
 ## Not verified
