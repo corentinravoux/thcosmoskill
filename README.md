@@ -10,7 +10,7 @@ each model, the range of validity of each approximation, and the statements
 still in circulation that are out of date. When it matters, Claude reads the
 paper again rather than trusting the skill.
 
-**Status: release 0.5.2.** The hub and fifteen domain skills are built.
+**Status: release 0.6.0.** The hub and fifteen domain skills are built.
 Thirteen have dossiers: LSS perturbation theory, inflation, primordial
 correlators, modified gravity, dark energy, dark-matter models, neutrinos
 and light relics, cosmological gravitational waves, baryogenesis and phase
@@ -156,7 +156,7 @@ In build order (plan v2): the pilot, the three domains of milestone 0.2
 
 | Skill | Covers |
 |---|---|
-| `theoretical-cosmology` | hub: routes to the others; conventions atlas; methods index; stale-claims register (built; methods index and stale claims in first versions) |
+| `theoretical-cosmology` | hub: routes to the others; conventions atlas; methods index; stale-claims register; review rubric and checklists; field-state-2026 digest (built) |
 | `thcosmo-lss-perturbation-theory` | SPT, LPT, EFTofLSS, bias, redshift space, velocity statistics, intrinsic alignments, large deviations (pilot: built, six dossiers) |
 | `thcosmo-inflation` | inflationary dynamics and models, reheating, stochastic and eternal inflation (built) |
 | `thcosmo-primordial-correlators` | in-in, EFT of inflation, non-Gaussianity, collider, bootstrap, decoherence, QFT in de Sitter (built) |

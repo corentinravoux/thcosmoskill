@@ -5,6 +5,32 @@ and the record of every gate (the gate log) are kept by the maintainers
 outside the repository since 2026-11-20; paths under `docs/` in the entries
 below refer to the repository before that move.
 
+## 0.6.0 — 2026-12-21
+
+Hub completed after wave 4. Manifest `releases/0.6.0.tsv` (36 sections added,
+38 changed, none moved or retired, against `v0.5.2`).
+
+- **Review rubric.** "Recurrent slips": for each of the fifteen domains, the
+  errors its skill records, each with the paper that corrects it.
+- **Review checklists.** One referee checklist per domain, condensed from
+  each skill's "Checks a referee makes", with pointers to the domain files.
+- **Methods index.** Complete for the fifteen domains (98 methods), with an
+  anchor paper per method; no home is "planned" any more.
+- **Stale claims.** Corrected statements and printed slips of the eleven
+  domains not covered before (64 rows, 10 errata).
+- **Field state 2026** (`references/field-state-2026.md`, new): a short
+  cross-domain digest of the results and open problems an expert holds in
+  mind, each with its paper and place; the domain skills supersede it.
+- **Domain corrections.** Statements the hub took from domain skills were
+  re-read in print; about twenty domain statements regained a dropped hedge,
+  scope or dataset, or a quote as printed (e.g. van Daalen et al. "k ≳ 70 h
+  Mpc⁻¹", the Bakx et al. halo-shape scope, the NANOGrav "at this stage"),
+  and the thermal-history lithium quote now follows the printed v3.
+- **Check.** Every hub addition was re-read in the cited paper; two
+  independent draws followed. The last found no number, equation or random-draw
+  error and six wording or place slips among the items the tools could not
+  pass, all fixed.
+
 ## 0.5.2 — 2026-12-17
 
 Correction release: the line-by-line verification announced in 0.5.1.
