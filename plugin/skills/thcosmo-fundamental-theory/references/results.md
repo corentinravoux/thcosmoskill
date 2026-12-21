@@ -51,7 +51,7 @@ Snapshot: 2026-12-21
 | 2003 | KKLT: metastable de Sitter vacua from fluxes, non-perturbative W and anti-D3-branes | arXiv:hep-th/0301240 [src: abstract] | debated; explicit leading-order candidates in 2024 (arXiv:2406.13751) and 2026 (arXiv:2612.06295) [src: abstracts] |
 | 2005 | LVS: non-supersymmetric AdS minimum at exponentially large volume | arXiv:hep-th/0502058 [src: abstract] | standard; uplift options contested (arXiv:2609.35985) [src: abstract] |
 | 2006 | Weak gravity conjecture; distance conjecture | arXiv:hep-th/0601001; arXiv:hep-th/0605264 [src: abstracts] | conjectures, with string evidence reviewed in arXiv:2102.01111 |
-| 2017–2018 | 10D critiques of the KKLT uplift; rolling-solution reading of flux backgrounds | arXiv:1707.08678; arXiv:1709.03554 [src: abstracts] | reply: 10D agreement with the 4D EFT (arXiv:1908.04788) [src: abstract] |
+| 2017–2018 | 10D critiques of the KKLT uplift; rolling-solution reading of flux backgrounds | arXiv:1707.08678; arXiv:1709.03554 [src: abstracts] | reply to arXiv:1707.08678: 10D agreement with the 4D EFT (arXiv:1908.04788) [src: abstract]; to arXiv:1709.03554: none found |
 | 2018 | De Sitter conjecture, then its refinement | arXiv:1806.08362; arXiv:1807.05193; arXiv:1810.05506 [src: abstracts] | refined form evades the counter-examples at maxima that had been raised (arXiv:1810.05506) [src: abstract] |
 | 2019 | Trans-Planckian censorship conjecture; its bound on the scale of inflation | arXiv:1909.11063; arXiv:1909.11106 [src: abstracts] | conjecture |
 | 2001 | dS/CFT correspondence proposed | arXiv:hep-th/0106113 [src: abstract] | proposal; the dual CFT may be non-unitary |

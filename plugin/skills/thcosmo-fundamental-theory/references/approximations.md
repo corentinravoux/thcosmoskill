@@ -41,7 +41,7 @@ Snapshot: 2026-12-21
 - The refined de Sitter conjecture is supported "only in parametrically controlled regimes of string theory" (arXiv:1810.05506) [src: text after Eq. 3]; the asymptotic version "does not constrain KKLT-like constructions [108] since those vacua are not at parametric control" (arXiv:2102.01111) [src: Sect. 9.1].
 - Andriot: the claims "can be better trusted" in "the classical or asymptotic regimes of string theory", and "most constraints come with assumptions, starting with the regime or the compactification ansatz: this offers ways to circumvent these obstructions" (arXiv:2603.25797) [src: Sect. 2.4].
 - The O(1) constants (c, c′, λ) are not fixed by the conjectures: for the distance conjecture "determining how small this parameter can be is the main open question" (arXiv:2102.01111) [src: Sect. 6.2]; the strong de Sitter conjecture's $c=\sqrt{2}$ applies in field-space asymptotics (arXiv:2603.25797) [src: Eq. 2.77], and in 4d according to Andriot's summary [src: Sect. 2.4].
-- The TCC bound $\int H dt<\ln(M_{pl}/H_f)$ assumes $w\geq-1$ when converted into a lifetime (arXiv:1909.11063) [src: Sect. 2.3, text before Eq. 2.3 (PDF v5)].
+- The TCC bound $\int H dt<\ln(M_{pl}/H_f)$ assumes $w\geq-1$ when converted into a lifetime (arXiv:1909.11063) [src: Eq. 2.1 (PDF v5); Sect. 2.3, text before Eq. 2.3 (PDF v5)].
 
 ## Quantum cosmology
 <!-- key: quantum-cosmology -->
