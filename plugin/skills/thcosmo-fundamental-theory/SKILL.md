@@ -7,7 +7,7 @@ description: Use when deriving, checking or reviewing string cosmology and quant
 
 Snapshot 2026-12-21. Every equation and number names its paper and
 the place it was read; no equation or number is derived by an agent.
-Conventions: reduced Planck mass and mostly-plus signature in Baumann & McAllister (arXiv:1404.2601), whose equations are cited with their printed book-format numbers (3.113), not the arXiv HTML ones; swampland and TCC bounds in Planck units, TCC results in d dimensions; ħ explicit in quantum cosmology (arXiv:2303.08802). <!-- num: not a value --> Re-read the cited paper before
+Conventions: reduced Planck mass and mostly-plus signature in Baumann & McAllister (arXiv:1404.2601), whose equations are cited with their printed book-format numbers (3.113), not the arXiv HTML ones; swampland and TCC bounds in Planck units, TCC results in d dimensions; ħ mostly explicit in quantum cosmology (arXiv:2303.08802). <!-- num: not a value --> Re-read the cited paper before
 an equation or a number enters a manuscript.
 
 ## File map
@@ -25,17 +25,17 @@ an equation or a number enters a manuscript.
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->
 
-- KKLT: $K=-3\ln[-i(\rho-\overline{\rho})]$, $W=W_{0}+Ae^{ia\rho}~.$ with a supersymmetric AdS minimum at $W_{0}=-Ae^{-a\,\sigma_{cr}}(1+{2\over 3}\,a\,\sigma_{cr})$ and an anti-D3 uplift $\delta V={8D\over(\rm Im\,\rho)^{3}}$ (arXiv:hep-th/0301240) [src: Eqs. 11, 12, 13, 16]; control needs σ ≫ 1 and aσ > 1, hence $W_0\ll1$ by flux tuning [src: Sect. II.C].
+- KKLT: $K=-3\ln[-i(\rho-\overline{\rho})]$, $W=W_{0}+Ae^{ia\rho}~.$ with a supersymmetric AdS minimum at $W_{0}=-Ae^{-a\,\sigma_{cr}}(1+{2\over 3}\,a\,\sigma_{cr})$ and an anti-D3 uplift $\delta V={8D\over(\rm Im\,\rho)^{3}}$ (arXiv:hep-th/0301240) [src: Eqs. 11, 12, 13, 16]; control needs σ ≫ 1 and aσ > 1, and "it is reasonable to expect that by tuning fluxes one can arrange so that $W_0 \ll 1$" [src: Sect. II.C].
 - LVS balances the leading α′ correction, proportional to $W_0^2$ and falling as the inverse cube of the volume, against non-perturbative terms on small cycles with $a_s\tau_s=\ln{\cal V}$; it needs $\hat\xi>0$ and $h^{1,1}_{+}>1$, gives a non-supersymmetric AdS minimum, and needs an uplift like KKLT (arXiv:1404.2601) [src: Eqs. 3.118, 3.120 (PDF v1); Sect. 3.3.3].
-- Dine–Seiberg: "when corrections are important, they are not computable, and when they are computable, they are not important" (arXiv:1404.2601) [src: Sect. 3.3.3]; explicit de Sitter candidates exist only "at leading order in the α′ and g_s expansions" (arXiv:2406.13751; arXiv:2612.06295) [src: abstracts].
+- Dine–Seiberg: "when corrections are important, they are not computable, and when they are computable, they are not important" (arXiv:1404.2601) [src: Sect. 3.3.3]; the explicit de Sitter candidates of arXiv:2406.13751 and arXiv:2612.06295 are constructed "at leading order in the α′ and g_s expansions" [src: abstracts].
 - Anti-brane uplift: fully backreacted smeared anti-D3 solutions exist "only if the number of antibranes does not exceed $g_s M^2 / 93$" (Lüst 2026, arXiv:2612.25294) [src: abstract].
 - Refined de Sitter conjecture: $\left|\nabla V\right|\geq\frac{c}{M_{p}}\cdot V\;,$ (arXiv:1810.05506) [src: Eq. 2] or ${\rm min}\left(\nabla_{i}\nabla_{j}V\right)\leq-\frac{c^{\prime}}{M_{p}^{2}}\cdot V\;,$ [src: Eq. 3], with c, c′ of order one, supported "only in parametrically controlled regimes of string theory" [src: text after Eq. 3]; in field-space asymptotics the strong version has $c=\sqrt{2}$ (arXiv:2603.25797) [src: Eq. 2.77], in 4d according to Andriot's summary [src: Sect. 2.4].
 - Distance conjecture: a tower $M(Q)\sim M(P)\,e^{-\lambda\Delta\phi}$ at infinite distance, λ "expected to be an O(1) constant" but not fixed (arXiv:2102.01111) [src: Eq. 6.2 (PDF v2); Sect. 6.2].
-- TCC: $\displaystyle\frac{a_{f}}{a_{i}}\cdot l_{pl}<\frac{1}{H_{f}}\Rightarrow\int_{t_{i}}^{t_{f}}Hdt<{\rm\ln}{M_{pl}\over H_{f}}.$ (arXiv:1909.11063) [src: Eq. 2.1 (PDF v5)]; it "forbids long-lived meta-stable dS spaces, but allows sufficiently short-lived ones" [src: abstract]; if inflation is to provide a successful scenario of structure formation, it requires an energy scale below $10^9$ GeV and predicts negligible tensors (arXiv:1909.11106) [src: abstract].
+- TCC: $\displaystyle\frac{a_{f}}{a_{i}}\cdot l_{pl}<\frac{1}{H_{f}}\Rightarrow\int_{t_{i}}^{t_{f}}Hdt<{\rm\ln}{M_{pl}\over H_{f}}.$ (arXiv:1909.11063) [src: Eq. 2.1 (PDF v5)]; it "forbids long-lived meta-stable dS spaces, but allows sufficiently short-lived ones" [src: abstract]; if inflation is to provide a successful scenario of structure formation, its energy scale must be below $10^9$ GeV, and demanding the correct amplitude of the perturbations then leads to negligible tensors (arXiv:1909.11106) [src: abstract].
 - Andriot's 2026 reading: "there is up to now no example of a fully well-controlled 4d de Sitter solution from string theory"; exponential quintessence from string asymptotics is discarded by the latest observations, a matter coupling can give an effective phantom regime (arXiv:2603.25797) [src: Sect. 3.3].
 - Eta problem: $m_{\phi}^{2}=\frac{V(0)}{M_{\rm pl}^{2}}+\cdots=3H^{2}+\cdots\qquad\Rightarrow\qquad\eta=1+\cdots\ .$ for a generic F-term inflaton in ${\cal N}=1$ supergravity (arXiv:1404.2601) [src: Eq. 4.19 (PDF v1)]; "no model is completely successful on all points of the above checklist" [src: Sect. 4.6].
 - Wheeler–DeWitt in minisuperspace: $\left[\frac{\hbar^{2}}{48\pi^{4}}\left(\frac{1}{a}\frac{\partial^{2}}{\partial a^{2}}-\frac{6}{a^{3}}\frac{\partial^{2}}{\partial\phi^{2}}\right)-3a+a^{3}V(\phi)\right]\Psi(a,\phi)=0\,.$ (arXiv:2303.08802) [src: Eq. 63]; the no-boundary weight $\displaystyle\Psi^{\star}\Psi\approx e^{\frac{8\pi^{2}}{\hbar H^{2}}}$ [src: Eq. 113], with which "smaller potential values come out as preferred" [src: Sect. 3.2, text after Eq. 113].
-- The Lorentzian path integral with no-boundary conditions gives "precisely the inverse of the famous Hartle-Hawking result" (arXiv:1703.02076) [src: abstract]; the standard no-boundary wave function also follows from a Lorentzian contour defined by Picard–Lefschetz theory (arXiv:1705.05340) [src: abstract].
+- In a minisuperspace calculation with a positive cosmological constant, the Lorentzian path integral with no-boundary conditions has a dominant saddle that "contributes a semiclassical exponential factor which is precisely the inverse of the famous Hartle-Hawking result" (arXiv:1703.02076) [src: abstract]; "the standard no-boundary wave function has a natural expression in terms of a Lorentzian path integral with its contour defined by Picard-Lefschetz theory" (arXiv:1705.05340) [src: abstract].
 - LQC: $\left[\frac{\dot{a}(t)}{{a(t)}}\right]^{2}=\frac{8\pi G}{3}\rho(t)\left[1-\frac{\rho(t)}{\rho_{\mathrm{max}}}\right],\qquad\rho(t)=\frac{C^{2}}{2a^{6}(t)},$ with $\rho_{\rm{max}}\approx 0.41\,\rho_{{}_{\rm Pl}}$ for the LQG area gap (arXiv:2612.10143) [src: Eq. 2; Sect. 2.2].
 - A regular bounce with flat sections in GR requires violating the NEC (arXiv:1603.05834) [src: Sect. V.G]; ekpyrosis uses $V(\phi)\,=-|V_{0}|\exp\left(\sqrt{\frac{2}{p}}\frac{\phi}{m_{\mathrm{Pl}}}\right)$ with $p\ll1$, so w ≫ 1 [src: Eq. 35; Sect. II.D].
 
@@ -85,7 +85,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; approximations 3k; formalism 10k; models 10k; open 3k; results 3k.
+Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 10k; models 10k; open 4k; results 3k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 

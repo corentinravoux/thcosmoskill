@@ -18,16 +18,16 @@ Snapshot: 2026-12-21
 <!-- key: two-step-moduli-stabilisation-integrating-out -->
 - **Assumes:** the complex-structure moduli and dilaton have supersymmetric masses $m_{\rm flux}$ well above the Kähler-modulus mass, which is proportional to $W_0$ (arXiv:1404.2601) [src: Sect. 3.3.3].
 - **Validity:** "integrating out the complex structure moduli and dilaton is consistent when these fields have large supersymmetric masses, which is the generic situation", as Baumann & McAllister summarise their Ref. 365 (arXiv:1404.2601) [src: Sect. 3.3.3].
-- **How it fails:** for $h^{1,2}_{-}=0$ (arXiv:1404.2601) the dilaton "does not acquire a mass of order $m_{\rm flux}$, and it is not consistent to integrate out τ before studying the Kähler moduli" [src: Sect. 3.3.3, inline].
+- **How it fails:** for $h^{1,2}_{-}=0$ (arXiv:1404.2601), as Baumann & McAllister quote from their Refs. 361, 362, the dilaton "does not acquire a mass of order $m_{\rm flux}$, and it is not consistent to integrate out τ before studying the Kähler moduli" [src: Sect. 3.3.3, inline].
 
 ### KKLT control conditions
 <!-- key: kklt-control-conditions -->
-- **Assumes:** σ ≫ 1 (supergravity and α′ corrections under control) and aσ > 1 (single-instanton term reliable), which requires $W_0\ll1$ (arXiv:hep-th/0301240) [src: Sect. II.C]; in Baumann & McAllister's notation $a(T+\bar{T})_{\star}\gg 1$ and $(T+\bar{T})_{\star}\gg 1$ (arXiv:1404.2601) [src: Sect. 3.3.3].
+- **Assumes:** σ ≫ 1 (supergravity and α′ corrections under control) and aσ > 1 (single-instanton term reliable), not met "Generically, if the fluxes break supersymmetry", KKLT finding it "reasonable to expect that by tuning fluxes one can arrange so that $W_0 \ll 1$" (arXiv:hep-th/0301240) [src: Sect. II.C]; in Baumann & McAllister's notation $a(T+\bar{T})_{\star}\gg 1$ and $(T+\bar{T})_{\star}\gg 1$ (arXiv:1404.2601) [src: Sect. 3.3.3].
 - **How it fails:** anti-brane backreaction (singular approximate solutions, arXiv:1404.2601, Sect. 3.4.2); a bound on the number of anti-branes, $g_s M^2 / 93$ (arXiv:2612.25294) [src: abstract]; the flattening of the uplift found from 10D by Moritz et al. (arXiv:1707.08678) [src: abstract].
 
 ### LVS expansion
 <!-- key: lvs-expansion -->
-- **Assumes:** ${\cal V}\gg\hat{\xi}\gg 1$ (arXiv:1404.2601) [src: Sect. 3.3.3, footnote 70]; $\hat\xi>0$; at least one small cycle that is a rigid exceptional divisor [src: Sect. 3.3.3].
+- **Assumes:** ${\cal V}\gg\hat{\xi}\gg 1$ (arXiv:1404.2601) [src: Sect. 3.3.3, footnote 29]; $\hat\xi>0$; at least one small cycle that is a rigid exceptional divisor [src: Sect. 3.3.3].
 - **How it fails:** the $N_b-1$ flat directions of the leading potential may be destabilised by further corrections, "leading to an LVS saddle point rather than a minimum" (arXiv:1404.2601) [src: Sect. 3.3.3]; with a T-brane uplift the string-frame volume is bounded by a topological number "often $\mathcal{O}(1)$ or smaller" (arXiv:2609.35985) [src: abstract].
 
 ### Additivity of uplift sectors
@@ -49,26 +49,26 @@ Snapshot: 2026-12-21
 ### Minisuperspace and the semiclassical (saddle-point) approximation
 <!-- key: minisuperspace-and-the-semiclassical-saddle -->
 - **Assumes:** homogeneous closed FLRW with a scalar (arXiv:2303.08802) [src: Eq. 59], perturbations added on top; the wave function evaluated as a sum over saddle points (arXiv:2303.08802) [src: Eq. 106].
-- **How it fails:** which saddles contribute depends on the contour; the Lorentzian Picard–Lefschetz treatment of Feldbrugge et al. selects a saddle whose weight is "precisely the inverse of the famous Hartle-Hawking result" (arXiv:1703.02076) [src: abstract], while Diaz Dorronsoro et al. obtain the standard no-boundary wave function from a different Lorentzian contour (arXiv:1705.05340) [src: abstract]. Normalisation by the gravitational path integral changes the probabilities (arXiv:2602.02682) [src: abstract].
+- **How it fails:** which saddles contribute depends on the contour; in the minisuperspace model with a positive cosmological constant, the Lorentzian Picard–Lefschetz treatment of Feldbrugge et al. finds a dominant saddle whose semiclassical exponential factor is "precisely the inverse of the famous Hartle-Hawking result" (arXiv:1703.02076) [src: abstract], while Diaz Dorronsoro et al. show that "the standard no-boundary wave function has a natural expression in terms of a Lorentzian path integral with its contour defined by Picard-Lefschetz theory" (arXiv:1705.05340) [src: abstract]. Normalisation by the gravitational path integral changes the probabilities (arXiv:2602.02682) [src: abstract].
 - **Referee expects:** the contour and lapse range stated; arXiv:2303.08802 for the review.
 
 ### LQC effective equations
 <!-- key: lqc-effective-equations -->
 - **Assumes:** sharply peaked Gaussian states; Eq. 2 of arXiv:2612.10143 "tracks the trajectory followed by the peak of $\Psi_{\rm phy}$, ignoring the fluctuations encoded in the width of the wave packet" (arXiv:2612.10143) [src: Sect. 2.2]; "for completeness, it has also been extended to widely-spread Gaussian states by adding appropriate corrections" [src: Sect. 2.2].
-- **How it fails:** Bojowald et al. find current models incompatible with a consistent space-time structure or carrying physical singularities (arXiv:2507.08116) [src: abstract]; the cuscuton representation reproduces the background only and "does not establish agreement of the inhomogeneous theories or their perturbations" (arXiv:2609.35222) [src: abstract].
+- **How it fails:** Bojowald et al. find current models incompatible with a consistent space-time structure or carrying physical singularities (arXiv:2507.08116) [src: abstract]; the cuscuton representation reproduces the modified LQC background Friedmann equation, but "the corresponding perturbation theory is not uniquely determined by the background alone" (arXiv:2609.35222) [src: Sect. VI.B].
 
 ## Bounces
 <!-- key: bounces -->
 
-- **Flat sections in GR** require NEC violation at the bounce (arXiv:1603.05834) [src: Sect. V.G]; neglecting curvature "may not be as generic as one would spontaneously think" [src: Sect. V.G].
-- **Matching across the bounce**: Finelli & Brandenberger keep scale invariance "if this contracting phase can be matched via a nonsingular bounce to an expanding Friedmann cosmology" (arXiv:hep-th/0112249) [src: abstract]; the ekpyrotic bounce is singular in the low-energy EFT, "The time when the two branes collide corresponds to a singular bounce from the point of view of the low energy effective field theory" (arXiv:1603.05834) [src: Sect. II.D].
+- **Flat sections in GR** require NEC violation at the bounce (arXiv:1603.05834) [src: Sect. V.G]; the argument for neglecting curvature is valid "In many cases of interest", "but it may not be as generic as one would spontaneously think" [src: Sect. V.G].
+- **Matching across the bounce**: Finelli & Brandenberger keep the scale invariance of the curvature fluctuations "if this contracting phase can be matched via a nonsingular bounce to an expanding Friedmann cosmology" (arXiv:hep-th/0112249) [src: abstract]; the ekpyrotic bounce is singular in the low-energy EFT, "The time when the two branes collide corresponds to a singular bounce from the point of view of the low energy effective field theory" (arXiv:1603.05834) [src: Sect. II.D].
 
 ## Convention traps
 <!-- key: convention-traps -->
 
 - Factors of 2π in $\ell_s$ and $M_s$: Baumann & McAllister warn "Beware of factors of $2\pi$ in alternative definitions of these quantities in the literature" (arXiv:1404.2601) [src: Notation and Conventions]. <!-- num: not a value -->
 - The power of $M_p$ in the de Sitter conjecture depends on the dimension; Ooguri et al. write the 4d formulas only (arXiv:1810.05506) [src: footnote 1].
-- TCC papers state results in d dimensions with the reduced Planck mass set to one, $M_{pl}=m_{pl}/\sqrt{8\pi}$ (arXiv:1909.11063) [src: Sect. 3.1, text after Eq. 3.3 (PDF v5)].
+- Bedroya & Vafa state results in d dimensions with the reduced Planck mass set to one, $M_{pl}=m_{pl}/\sqrt{8\pi}$ (arXiv:1909.11063) [src: Sect. 3.1, text after Eq. 3.3 (PDF v5)].
 - The ekpyrotic potential of arXiv:1603.05834 (Eq. 35) uses $m_{\rm Pl}$, "the Planck mass", while Kallosh et al. write $M_p$ for a canonically normalised field (arXiv:hep-th/0104073) [src: abstract]; neither is converted here.
 - Baumann & McAllister's equation and section numbers differ between the printed book-format PDF (3.113) and the arXiv HTML (319) for every equation of this skill (arXiv:1404.2601). <!-- num: not a value -->
 
