@@ -10,7 +10,7 @@ each model, the range of validity of each approximation, and the statements
 still in circulation that are out of date. When it matters, Claude reads the
 paper again rather than trusting the skill.
 
-**Status: release 0.6.0.** The hub and fifteen domain skills are built.
+**Status: release 0.6.0.** The hub and sixteen domain skills are built.
 Thirteen have dossiers: LSS perturbation theory, inflation, primordial
 correlators, modified gravity, dark energy, dark-matter models, neutrinos
 and light relics, cosmological gravitational waves, baryogenesis and phase
@@ -172,7 +172,7 @@ In build order (plan v2): the pilot, the three domains of milestone 0.2
 | `thcosmo-cmb-physics` | acoustic physics, polarisation, secondary anisotropies, spectral distortions (built) |
 | `thcosmo-nonlinear-structure` | collapse, mass function, halo model, Vlasov–Poisson, baryonic effects (built) |
 | `thcosmo-relativistic-cosmology` | relativistic observables, lensing formalism, backreaction, numerical relativity (built) |
-| `thcosmo-fundamental-theory` | string cosmology, de Sitter, swampland, quantum cosmology, alternatives to inflation |
+| `thcosmo-fundamental-theory` | string cosmology, de Sitter, swampland, quantum cosmology, alternatives to inflation (built) |
 | `thcosmo-cosmic-dawn-igm` | IGM, Lyα forest theory, 21 cm, reionisation modelling |
 | `thcosmo-theory-codes` | Boltzmann codes and forks, PT codes, solvers (built only if the evaluation asks for it) |
 | `thcosmo-tensions-model-building` | theory responses to H0, S8, DESI dark energy and other anomalies (last) |

@@ -1,0 +1,55 @@
+key	id	version	first_author	year	title	role
+Baumann2014	1404.2601	v1	Baumann	2014	Inflation and String Theory	review
+Kachru2003	hep-th/0301240	v2	Kachru	2003	de Sitter Vacua in String Theory	foundation
+Balasubramanian2005	hep-th/0502058	v2	Balasubramanian	2005	Systematics of Moduli Stabilisation in Calabi-Yau Flux Compactifications	foundation
+Giddings2002	hep-th/0105097	v2	Giddings	2002	Hierarchies from Fluxes in String Compactifications	foundation
+Kachru2003b	hep-th/0308055	v2	Kachru	2003	Towards Inflation in String Theory	foundation
+Silverstein2008	0803.3085	v2	Silverstein	2008	Monodromy in the CMB: Gravity Waves and String Inflation	model
+McAllister2008	0808.0706	v2	McAllister	2008	Gravity Waves and Linear Inflation from Axion Monodromy	model
+Sethi2018	1709.03554	v3	Sethi	2018	Supersymmetry Breaking by Fluxes	critique
+Danielsson2018	1804.01120	v2	Danielsson	2018	What if string theory has no de Sitter vacua?	critique
+Moritz2018	1707.08678	v2	Moritz	2018	Towards de Sitter from 10D	critique
+Kachru2019	1908.04788	v3	Kachru	2019	de Sitter Vacua from Ten Dimensions	results
+McAllister2024	2406.13751	v2	McAllister	2024	Candidate de Sitter Vacua	results
+Lust2026	2612.25294	v1	Lüst	2026	How Many Anti-Branes Fit in a Klebanov-Strassler Throat?	critique
+Compagnin2026	2612.06295	v1	Compagnin	2026	A Landscape from a Polytope: One Million Candidate de Sitter Vacua	results
+Junghans2026	2609.35985	v1	Junghans	2026	Control Problem of de Sitter Vacua with T-brane Uplift	critique
+vanBeest2021	2102.01111	v2	van Beest	2021	Lectures on the Swampland Program in String Compactifications	lectures
+Andriot2026	2603.25797	v2	Andriot	2026	Dark energy from string theory: an introductory review	review
+Obied2018	1806.08362	v3	Obied	2018	De Sitter Space and the Swampland	foundation
+Ooguri2018	1810.05506	v2	Ooguri	2018	Distance and de Sitter Conjectures on the Swampland	foundation
+Garg2018	1807.05193	v2	Garg	2018	Bounds on Slow Roll and the de Sitter Swampland	foundation
+Ooguri2006	hep-th/0605264	v1	Ooguri	2006	On the Geometry of the String Landscape and the Swampland	foundation
+ArkaniHamed2006	hep-th/0601001	v2	Arkani-Hamed	2006	The String Landscape, Black Holes and Gravity as the Weakest Force	foundation
+Agrawal2018	1806.09718	v2	Agrawal	2018	On the Cosmological Implications of the String Swampland	results
+Bedroya2019	1909.11063	v5	Bedroya	2019	Trans-Planckian Censorship and the Swampland	foundation
+Bedroya2019b	1909.11106	v3	Bedroya	2019	Trans-Planckian Censorship and Inflationary Cosmology	results
+Guleryuz2026	2610.27319	v1	Guleryuz	2026	Classical and Stochastic Trans-Planckian Censorship	results
+Anchordoqui2026	2608.11086	v1	Anchordoqui	2026	Distance-Higuchi Bounds on Inflationary Field Ranges and Lifetimes	results
+Cicoli2008	0808.0691	v3	Cicoli	2008	Fibre Inflation: Observable Gravity Waves from IIB String Compactifications	model
+Silverstein2004	hep-th/0310221	v3	Silverstein	2004	Scalar Speed Limits and Cosmology: Acceleration from D-cceleration	model
+BICEPKeck2021	2110.00483	v1	BICEP/Keck Collaboration	2021	BICEP / Keck XIII: Improved Constraints on Primordial Gravitational Waves using Planck, WMAP, and BICEP/Keck Observations through the 2018 Observing Season	constraint
+Hannestad2026	2611.27265	v1	Hannestad	2026	Features investigated: A detailed study of axion monodromy inflation using CLiENT	constraint
+Vafa2026	2610.04909	v3	Vafa	2026	The Phenomenology of the Dark Dimension and Non-Supersymmetric Strings	review
+Lehners2023	2303.08802	v3	Lehners	2023	Review of the No-Boundary Wave Function	review
+Feldbrugge2017	1703.02076	v1	Feldbrugge	2017	Lorentzian Quantum Cosmology	critique
+Feldbrugge2017b	1705.00192	v2	Feldbrugge	2017	No smooth beginning for spacetime	critique
+DiazDorronsoro2017	1705.05340	v2	Diaz Dorronsoro	2017	The Real No-Boundary Wave Function in Lorentzian Quantum Cosmology	results
+Abdalla2026	2602.02682	v1	Abdalla	2026	Consistent Evaluation of the No-Boundary Proposal	critique
+Freivogel2026	2612.00161	v1	Freivogel	2026	A Pretty Good Measurement in Quantum Cosmology	results
+Ashtekar2026	2612.10143	v1	Ashtekar	2026	Loop Quantum Cosmology: A Review of the Current Status	review
+Ashtekar2006	gr-qc/0602086	v2	Ashtekar	2006	Quantum Nature of the Big Bang	foundation
+Bojowald2025	2507.08116	v1	Bojowald	2025	Singularities in loop quantum cosmology	critique
+Afshordi2026	2609.35222	v1	Afshordi	2026	A Cuscuton Representation of the Loop Quantum Cosmology Bounce	method
+Flauger2022	2203.07629	v1	Flauger	2022	Snowmass White Paper: Cosmology at the Theory Frontier	review
+Strominger2001	hep-th/0106113	v2	Strominger	2001	The dS/CFT Correspondence	foundation
+McFadden2009	0907.5542	v2	McFadden	2009	Holography for Cosmology	model
+Afshordi2016	1607.04878	v2	Afshordi	2016	From Planck data to Planck era: Observational tests of Holographic Cosmology	constraint
+AraujoRegado2025	2511.04511	v3	Araujo-Regado	2025	Holographic Cosmology at Finite Time	results
+Bedroya2025	2511.15784	v2	Bedroya	2025	Holographic Constraints on the String Landscape	critique
+Brandenberger2016	1603.05834	v2	Brandenberger	2016	Bouncing Cosmologies: Progress and Problems	review
+Khoury2001	hep-th/0103239	v3	Khoury	2001	The Ekpyrotic Universe: Colliding Branes and the Origin of the Hot Big Bang	foundation
+Finelli2002	hep-th/0112249	v2	Finelli	2002	On the Generation of a Scale-Invariant Spectrum of Adiabatic Fluctuations in Cosmological Models with a Contracting Phase	foundation
+Nayeri2006	hep-th/0511140	v2	Nayeri	2006	Producing a Scale-Invariant Spectrum of Perturbations in a Hagedorn Phase of String Cosmology	foundation
+Kallosh2001	hep-th/0104073	v3	Kallosh	2001	Pyrotechnic Universe	critique
+Khaldieh2026	2607.07815	v3	Khaldieh	2026	Causal Horizons, Geodesic Completeness and Stability in Slow Contraction Cosmology	results

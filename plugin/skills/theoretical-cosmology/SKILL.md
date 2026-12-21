@@ -8,15 +8,15 @@ description: Use when reviewing, deriving, planning or fact-checking theoretical
 ## State of the suite
 <!-- key: state-of-the-suite -->
 
-Version 0.6.0 <!-- num: not a value -->: the hub and fifteen domain skills are built,
+Version 0.6.0 <!-- num: not a value -->: the hub and sixteen domain skills are built,
 `thcosmo-lss-perturbation-theory`, `thcosmo-inflation`,
 `thcosmo-primordial-correlators`, `thcosmo-modified-gravity`,
 `thcosmo-dark-energy`, `thcosmo-dark-matter-models`,
 `thcosmo-neutrinos-light-relics`, `thcosmo-cosmological-gravitational-waves`,
 `thcosmo-baryogenesis-phase-transitions`, `thcosmo-pbh-defects`,
 `thcosmo-cosmological-perturbations`, `thcosmo-nonlinear-structure` and
-`thcosmo-relativistic-cosmology` (all with dossiers), `thcosmo-thermal-history`
-and `thcosmo-cmb-physics` (no dossiers yet); the others
+`thcosmo-relativistic-cosmology` (all with dossiers), `thcosmo-thermal-history`,
+`thcosmo-cmb-physics` and `thcosmo-fundamental-theory` (no dossiers yet); the others
 are planned, in the order of the build plan (in the maintainers' archive). Until a domain is built, say that the suite holds no material on
 it, answer from general knowledge only if the asker accepts that, label such
 an answer as unsourced, and never present it as coming from the suite.
@@ -46,7 +46,7 @@ map; its content supersedes this hub.
 | Acoustic physics, Thomson scattering, polarisation, damping, reionisation imprint, ISW, SZ and CMB-lensing theory, spectral distortions | `thcosmo-cmb-physics` | built (W3) |
 | Spherical and ellipsoidal collapse, excursion sets, mass-function theory, halo model, Vlasov–Poisson and N-body theory, wave dark-matter dynamics, baryonic effects on the matter power spectrum | `thcosmo-nonlinear-structure` | built (W4) |
 | Relativistic effects in observables, light propagation and the lensing formalism, backreaction and averaging, inhomogeneous exact solutions, numerical relativity and relativistic N-body | `thcosmo-relativistic-cosmology` | built (W4) |
-| String cosmology, moduli, de Sitter constructions, swampland conjectures, trans-Planckian questions, quantum cosmology, holography, alternatives to inflation (bounces, ekpyrosis, emergent) | `thcosmo-fundamental-theory` | planned |
+| String cosmology, moduli, de Sitter constructions, swampland conjectures, trans-Planckian questions, quantum cosmology, holography, alternatives to inflation (bounces, ekpyrosis, emergent) | `thcosmo-fundamental-theory` | built (W5) |
 | IGM thermal state, Lyα forest theory, 21 cm brightness temperature, reionisation modelling | `thcosmo-cosmic-dawn-igm` | planned |
 | Theory codes: Boltzmann solvers and their forks, perturbation-theory codes, inflation solvers, phase-transition and BBN codes, relativistic and modified-gravity N-body (built only if the evaluation asks for it) | `thcosmo-theory-codes` | conditional |
 | Theory responses to tensions and anomalies (H0, S8, DESI dark energy, neutrino mass, lensing amplitude): which models survive which data, by whom, and on what grounds | `thcosmo-tensions-model-building` | planned (last) |
