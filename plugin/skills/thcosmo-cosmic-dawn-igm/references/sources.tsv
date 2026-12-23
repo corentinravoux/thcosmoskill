@@ -138,3 +138,38 @@ Sharma2026	2611.17299	v2	Sharma	2026	Simulation-Based Priors and BAO Shifts from
 Tep2026	2612.32615	v1	Tep	2026	Conditional collapsed mass fractions for subgrid modelling	method
 Yap2026	2609.35713	v1	Yap	2026	Tide-and-Seek: Anisotropic scale-dependent bias in the Lyman-alpha forest and designer samples	model
 Zhu2026	2608.10066	v1	Zhu	2026	The Last Crossing in Excursion-Set Theory of Cosmic Reionization	method
+Furlanetto2002	astro-ph/0206308	v2	Furlanetto	2002	The 21 cm Forest: Radio Absorption Spectra as Probes of Minihalos Before Reionization	foundation
+Furlanetto2006e	astro-ph/0604223	v1	Furlanetto	2006	The 21 Centimeter Forest	foundation
+Meiksin2011	1102.1362	v2	Meiksin	2011	The micro-structure of the intergalactic medium I: the 21cm signature from dynamical minihaloes	method
+Shimabukuro2014	1403.1605	v2	Shimabukuro	2014	Probing small-scale cosmological fluctuations with the 21 cm forest: effects of neutrino mass, running spectral index and warm dark matter	method
+Thyagarajan2020	2006.10070	v2	Thyagarajan	2020	Statistical Detection of IGM Structures during Cosmic Reionization using Absorption of the Redshifted 21 cm line by HI against Compact Background Radio Sources	method
+Soltinsky2021	2105.02250	v3	Šoltinský	2021	The detectability of strong 21 centimetre forest absorbers from the diffuse intergalactic medium in late reionisation models	results
+Shimabukuro2022	2212.08409	v2	Shimabukuro	2022	Impact of dark matter-baryon relative velocity on the 21cm forest	results
+Shao2023	2307.04130	v1	Shao	2023	The 21-cm forest as a simultaneous probe of dark matter and cosmic heating history	forecast
+Naruse2024	2404.01034	v2	Naruse	2024	Survival of Gas in Subhalos and Its Impact on the 21 cm Forest Signals: Insights from Hydrodynamic Simulations	results
+Shao2024	2411.17094	v2	Shao	2024	Analytical modeling of the one-dimensional power spectrum of 21-cm forest based on a halo model method	method
+Soltinsky2024	2412.06879	v2	Šoltinský	2024	Prospects of a statistical detection of the 21-cm forest and its potential to constrain the thermal state of the neutral IGM during reionization	critique
+Cang2026	2606.24665	v1	Cang	2026	Exploring the Cosmic Dawn through the 21 cm Forest and High-redshift Radio Sources with the SKA	review
+Soltinsky2026	2607.15341	v1	Šoltinský	2026	Forest without Trees is still Fruitful: Constraints on the thermal state of the neutral IGM at $z\approx5.6$ with the 21-cm forest power spectrum	constraint
+Zhang2026	2612.03315	v1	Zhang	2026	The temperature of neutral patches in the Universe at reionization constrained by the dark 21-cm forest	constraint
+Machacek2000	astro-ph/0007198	v1	Machacek	2000	Simulations of Pregalactic Structure Formation with Radiative Feedback	foundation
+Fialkov2011	1110.2111	v2	Fialkov	2011	Impact of the Relative Motion between the Dark Matter and Baryons on the First Stars	method
+Fialkov2012	1212.0513	v1	Fialkov	2012	The 21-cm signature of the first stars during the Lyman-Werner feedback era	results
+Visbal2014	1402.0882	v2	Visbal	2014	High-Redshift Star Formation in a Time-Dependent Lyman-Werner Background	method
+Mirocha2017	1710.02530	v1	Mirocha	2017	Unique Signatures of Population III Stars in the Global 21-cm Signal	model
+Schauer2020	2008.05663	v3	Schauer	2020	The influence of streaming velocities and Lyman-Werner radiation on the formation of the first stars	method
+Kulkarni2020	2010.04169	v2	Kulkarni	2020	The critical dark matter halo mass for Population III star formation: dependence on Lyman-Werner radiation, baryon-dark matter streaming velocity, and redshift	method
+Magg2021	2110.15948	v1	Magg	2021	Effect of the cosmological transition to metal-enriched star-formation on the hydrogen 21-cm signal	results
+GesseyJones2022	2202.02099	v3	Gessey-Jones	2022	Impact of the Primordial Stellar Initial Mass Function on the 21-cm Signal	results
+Cruz2024	2407.18294	v2	Cruz	2024	The First Billion Years in Seconds: An Effective Model for the 21-cm Signal with Population III Stars	model
+Ishiyama2025	2501.17540	v2	Ishiyama	2025	A Semi-analytic Framework of Population III and Subsequent Galaxy Formation on Cosmological N-body Simulations	critique
+Hegde2025	2507.19581	v2	Hegde	2025	Efficient semi-analytic modelling of Pop III star formation from Cosmic Dawn to Reionization	model
+Du2026	2603.29947	v2	Du	2026	Constraining Lyman-Werner Feedback from Velocity Acoustic Oscillations in the Cosmic Dawn 21 cm Signal	forecast
+Ukai2026	2604.02814	v2	Ukai	2026	Inferring population III star properties from the 21-cm global signal	forecast
+Feathers2026	2605.29876	v2	Feathers	2026	Exploring the High-Redshift 21-cm Signal via Self-Consistent Simulations using Artificial Neural Network Emulation	results
+Munoz2021	2110.13919	v2	Muñoz	2021	The Impact of the First Galaxies on Cosmic Dawn and Reionization	model
+Cain2024	2405.02397	v2	Cain	2024	The hydrodynamic response of small-scale structure to reionization drives large IGM temperature fluctuations that persist to z = 4	results
+Libanore2025	2509.08886	v2	Libanore	2025	A New Boundary Condition on Reionization	method
+Feron2025	2509.13920	v2	Feron	2025	Recovering the Coupled Treatment of Redshift-Space Distortions and the Lightcone Effect after Diffuse Foreground Removal	critique
+Zier2026	2605.15310	v2	Zier	2026	Introducing the Lumina project: large-volume radiation-hydrodynamic simulations of the epochs of hydrogen and helium reionization	results
+Neyer2026	2609.28390	v1	Neyer	2026	The Lumina Project: Morphology of Ionized Bubbles and Neutral Islands	results

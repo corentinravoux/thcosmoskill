@@ -1,6 +1,6 @@
 # Models of the intergalactic medium, cosmic dawn and reionisation
 
-Scope: models of the ultraviolet background and of helium reionisation, of the Lyα forest, of the cosmic-dawn 21 cm signal, and of hydrogen reionisation (photon counting, density threshold, excursion set, abundance matching, late end).
+Scope: models of the ultraviolet background and of helium reionisation, of the Lyα forest, of the cosmic-dawn 21 cm signal (with Population III stars), and of hydrogen reionisation (photon counting, density threshold, excursion set, abundance matching, late end).
 
 Snapshot: 2026-12-23
 
@@ -67,6 +67,15 @@ Statuses quote published verdicts only. Measured spectra, limits and histories a
 - **Predictions:** "a much stronger absorption feature" in the global signal (arXiv:1802.07432) [src: abstract], and an enhanced power spectrum (arXiv:1902.02438) [src: abstract].
 - **Consistency:** Venumadhav et al. 2018 find that the CMB heating mediated by Lyα photons is "more dramatic" in scenarios with an enhanced radio background, where it can reduce the depth of the absorption "by almost a factor of two relative to the case with no sources of heating" (arXiv:1804.02406) [src: abstract]. Reply: none found.
 - **Observational status:** if the EDGES feature is real, the background excess must be at least 1.9 times the CMB at 78 MHz in their models (arXiv:1902.02438) [src: abstract]; the SARAS 3 spectrum rejects the best-fitting EDGES profile "with 95.3% confidence" (Singh et al. 2022, arXiv:2112.06778) [src: abstract]. The motivation is therefore contested, not the model's consistency `[der]`.
+- **Status date:** 2026-12-23
+
+### Population III stars in molecular-cooling halos
+<!-- key: population-iii-stars-in-molecular-cooling-halos -->
+- **Defining equations:** two populations, Population III in halos below the atomic-cooling mass $M_{\rm atom}$ and Population II above it; ${\rm SFRD}^{\rm(III)}=\int dM_{h}\dfrac{dn}{dM_{h}}\dot{M}_{*}^{\rm(III)}f_{\rm duty}^{\rm(III)}.$ (Muñoz et al. 2022, arXiv:2110.13919) [src: Sect. 2.2, Eq. 7], $dn/dM_h$ being the halo mass function, $\dot{M}_{*}^{\rm(III)}$ the star-formation rate of a halo and $f_{\rm duty}^{\rm(III)}$ its duty cycle; the lower cutoff is the larger of a photoionisation-feedback mass and the molecular-cooling mass [src: Sect. 2.2, text around Eqs. 9–10], given in `formalism.md`, "Minimum halo mass for Population III stars".
+- **Parameters:** stellar fraction and its slope with halo mass; $A_{\rm LW},\beta_{\rm LW},A_{v_{\rm cb}},\beta_{v_{\rm cb}}$; escape fraction and X-ray luminosity of these galaxies; "the PopIII parameters are entirely unknown" (arXiv:2110.13919) [src: Sects. 2.2, 2.3 and 6]. Photon output: 12,900 LW and 17,900 Lyman-series photons per baryon, against 6200 and 9690 for Population II, assumed values that depend on the initial mass function (Cruz et al. 2024, arXiv:2407.18294) [src: Sect. III B 1]. Models with halo histories add the delay between the first supernovae and Population II, 10 to 100 Myr in Magg et al. 2022 (arXiv:2110.15948) [src: abstract].
+- **Predictions:** in the fiducial model of Muñoz et al., Population III stars move the minimum of the global signal from z ≈ 12.5 to z ≈ 15 and lower the power, because their hosts are less biased (arXiv:2110.13919) [src: Sects. 3.3.1 and 3.3.2]. X-rays from their remnants preferentially heat the gas at early times and give the trough broad, asymmetric wings, even if only a few such stars form in each halo before the transition, "provided that the PopIII IMF is sufficiently top-heavy and at least some PopIII stars form in binaries" (Mirocha et al. 2018, arXiv:1710.02530) [src: abstract]. The streaming velocity imprints acoustic oscillations at $k=0.05$–0.5 Mpc⁻¹, largest during X-ray heating (arXiv:2110.13919) [src: Sect. 5.1, "Power Spectrum"].
+- **Consistency:** the simulations of Kulkarni et al. 2021 deviate from the redshift-independent product of the two feedback factors, towards less suppression, for $J_{21}\geq10$, a regime reached only at z ≲ 6 in the 21cmFAST runs (arXiv:2110.13919) [src: Sect. 2.2, text after Eq. 11]; Feathers et al. 2026 find that models without halo merger histories cannot properly account for the transition to Population II (arXiv:2605.29876) [src: abstract]. Reply: none found in this search (2026-12-23).
+- **Observational status:** no verdict on this model from a dataset was found in this search (2026-12-23); the efficiency of the LW feedback "remains poorly constrained due to the lack of direct observations of Pop III stars" (Du et al. 2026, arXiv:2603.29947) [src: abstract].
 - **Status date:** 2026-12-23
 
 ### Zeus21 effective model

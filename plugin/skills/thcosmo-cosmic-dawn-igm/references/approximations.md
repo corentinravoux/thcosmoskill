@@ -9,7 +9,7 @@ Snapshot: 2026-12-23
 
 - **Assumes:** unshocked gas, photoheated long after reionisation; Hui & Gnedin derive it for overdensity ≲ 5 and uniform reionisation (arXiv:astro-ph/9612232) [src: abstract].
 - **Validated:** McQuinn & Upton Sanderbeck 2016 state that it should roughly apply Δz ~ 1–2 after a reionisation event (arXiv:1505.07875) [src: abstract]; in the CROC simulations the tight relation appears once the volume-weighted neutral fraction is in the range $10^{-4}$–$10^{-3}$ (arXiv:2310.15226) [src: abstract].
-- **Fails:** during reionisation: recently reionised regions "should exhibit a mildly inverted" relation (arXiv:1807.09282) [src: Sect. 5 (PDF v2)], and He II reionisation produces a wide dispersion (arXiv:0807.2799) [src: abstract].
+- **Fails:** during reionisation: recently reionised regions "should exhibit a mildly inverted" relation (arXiv:1807.09282) [src: Sect. 5 (PDF v2)], and He II reionisation produces a wide dispersion (arXiv:0807.2799) [src: abstract]. In radiation-hydrodynamic simulations with 2 $h^{-1}$ kpc resolution, the expansion of filaments and minihalos after H I reionisation drives, after Δz = 1, a 1–1.5 dex scatter (3σ) in the temperature at mean density, somewhat less if X-rays have significantly pre-heated the gas, and the complex thermal structure can persist to at least $z=4$ in much of the IGM (Cain et al. 2024, arXiv:2405.02397) [src: Sects. 3 and 4]; given enough time the relation does relax to a power law with the expected slope, as in their run reionised at $z=9$ [src: Sect. 3].
 - **Cite:** Hui & Gnedin 1997; McQuinn & Upton Sanderbeck 2016 (arXiv:1505.07875).
 
 ## Optically thin photoheating
@@ -100,6 +100,14 @@ Snapshot: 2026-12-23
 - **Fails:** when ionisation fluctuations are strong: about 30 % error at k ~ 0.1–1 h/Mpc at the half-ionised epoch (arXiv:1104.2094) [src: abstract].
 - **Cite:** Barkana & Loeb 2005 (arXiv:astro-ph/0409572); Mao et al. 2012 (arXiv:1104.2094).
 
+## Light-cone effect and redshift-space distortions applied in sequence
+<!-- key: light-cone-effect-and-redshift-space -->
+
+- **Assumes:** the two effects are independent: peculiar velocities are applied to coeval cubes, and the light cone is assembled from their slices afterwards (Feron & Chapman 2025, arXiv:2509.13920) [src: Sect. 2.2, first paragraph].
+- **Validated:** no regime of validity was found in this search (2026-12-23); for a 1000-hour SKAO-low observation the largest differences during reionisation lie where the noise sensitivity is greater than the signal, but at cosmic dawn the major ones lie outside that region (arXiv:2509.13920) [src: abstract].
+- **Fails:** applying both together, with partial contributions of coeval cells, changes the shape of the power spectrum over all Fourier scales and boosts it at small scales, k > 1.5 (units printed as Mpc); the change remains recoverable after semi-blind foreground removal (arXiv:2509.13920) [src: abstract].
+- **Cite:** Feron & Chapman 2025 (arXiv:2509.13920), who first presented the coupled method in Chapman & Santos 2019 [src: Sect. 1].
+
 ## Perturbative 21 cm bias expansion
 <!-- key: perturbative-21-cm-bias-expansion -->
 
@@ -107,6 +115,23 @@ Snapshot: 2026-12-23
 - **Validated:** a few percent for $k\lesssim0.8\,h$/Mpc and neutral fraction ≳ 0.4 against THESAN (arXiv:2205.06270) [src: abstract].
 - **Fails:** late in reionisation, "for which the ionized bubbles are largest": at a neutral fraction of 0.18 the error is below 10 % only at $k\lesssim0.1\,h$ Mpc⁻¹ for the ionisation field (arXiv:1806.08372) [src: Sect. 5.1, text on Fig. 4].
 - **Cite:** McQuinn & D'Aloisio 2018 (arXiv:1806.08372); Qin et al. 2022 (arXiv:2205.06270).
+
+## Real-space 21 cm forest
+<!-- key: real-space-21-cm-forest -->
+
+- **Assumes:** the Hubble flow alone; peculiar velocities neglected. Shao et al. 2023 "expect that its effect on the overall amplitude of the signal and the 1D power spectrum is small" (arXiv:2307.04130) [src: Methods, "The 21-cm forest signal", last paragraph]; Shao et al. 2025 consider the impact on the overall amplitude "relatively weak" (arXiv:2411.17094) [src: Sect. II A, text after Eq. 6 (PDF v2)].
+- **Validated:** on large scales: in the fiducial model of Šoltinský et al. 2025, at $z=6$ with an X-ray efficiency of 0.01 and a mean neutral fraction of 0.25, the power is not affected at $k\lesssim20$ MHz⁻¹ (arXiv:2412.06879) [src: Sect. 3.2, paragraph on physical mechanisms].
+- **Fails:** at smaller scales in the same model, where peculiar velocities raise the power "as they force the absorption features to cluster more"; neglecting them "might lead to misinterpretation of the observations, especially the dark matter constraints" of Shao et al. 2023 (arXiv:2412.06879) [src: Appendix B]. The affected power is, for the set-ups studied there, "either below the noise limit or even not accessible due to the limited spectral resolution" [src: Sect. 3.2, paragraph on physical mechanisms]. For line counts, the maximum optical depth is up to a factor of ∼ 10 smaller without them (arXiv:2105.02250) [src: Sect. 5].
+- **Cite:** Šoltinský et al. 2021 (arXiv:2105.02250); Šoltinský et al. 2025 (arXiv:2412.06879).
+
+## Static isothermal minihalos above a Jeans mass
+<!-- key: static-isothermal-minihalos-above-a-jeans-mass -->
+
+- **Assumes:** gas at the virial temperature in hydrostatic equilibrium, no gas outside the virial radius or a separate infall model, and a sharp minimum mass set by the temperature of the IGM (arXiv:1403.1605) [src: Sects. II A–II D (PDF v2)].
+- **Validated:** Furlanetto 2006 states that other gas profiles "will modify the absorption statistics, though not dramatically", and that the Sheth–Tormen mass function changes his results by ≲ 25 % (arXiv:astro-ph/0604223) [src: Sect. 6, second paragraph].
+- **Fails:** under heating, whose quantitative effects on minihalos "remain controversial": Furlanetto cites Oh & Haiman 2003 for an "entropy floor" that suppresses accretion, and notes that heating injected after the gas has reached relatively high densities "may actually have only a modest effect" (arXiv:astro-ph/0604223) [src: Sect. 6, text after Eq. 13]. The dynamical model of Meiksin 2011 forms no dense central peak when the gas is heated gradually (arXiv:1102.1362) [src: Sect. 6 (PDF v2)].
+- **Numerical trap:** papers define the Jeans and filtering masses with the full or half the Jeans length as radius, a factor of 8 in mass; Naruse et al. 2026 take the smaller one (arXiv:2611.36870) [src: Sect. 1, footnote 1]. Using the uniform-gas optical depth for pixels finer than a halo makes the maximum optical depth of minihalos "several times larger" [src: arXiv:2611.36870, Appendix B].
+- **Cite:** Furlanetto & Loeb 2002 (arXiv:astro-ph/0206308); Meiksin 2011 (arXiv:1102.1362).
 
 ## Constant clumping factor in the filling-factor equation
 <!-- key: constant-clumping-factor-in-the-filling-factor -->
@@ -146,4 +171,5 @@ Snapshot: 2026-12-23
 - `[der]` Do escape fraction and clumping factor use the same boundary between IGM and galaxies?
 - `[der]` Is the clumping factor weighted by the recombination coefficient, and at which temperature?
 - `[der]` Is the semi-numerical code photon-conserving, or corrected, and has the resolution dependence of the H I bias been tested?
+- `[der]` Does a 21 cm forest prediction include peculiar velocities, state its minimum halo mass and its definition, and vary the heating together with the dark-matter model?
 - `[der]` Is the filling factor $Q$ compared with a mass-weighted or a volume-weighted ionised fraction?

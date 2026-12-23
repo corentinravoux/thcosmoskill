@@ -1,6 +1,6 @@
 ---
 name: thcosmo-cosmic-dawn-igm
-description: Use when deriving, checking or reviewing the theory of the intergalactic medium, cosmic dawn or reionisation — photoheating, temperature–density relation, He II reionisation, filtering scale, Gunn–Peterson, damping wing, FGPA, Lyα forest bias and EFT, UV background, 21 cm spin temperature, Wouthuysen–Field, Lyα and X-ray heating, global signal, 21 cm power spectrum and RSD, clumping factor, photon budget, excursion-set bubbles, 21cmFAST, SCRIPT.
+description: Use when deriving, checking or reviewing the theory of the intergalactic medium, cosmic dawn or reionisation — photoheating, temperature–density relation, filtering scale, Gunn–Peterson, damping wing, FGPA, Lyα forest bias and EFT, UV background, 21 cm spin temperature, Wouthuysen–Field, Lyα and X-ray heating, global signal, 21 cm power spectrum, 21 cm forest, minihalos, Population III stars, Lyman–Werner feedback, clumping factor, photon budget, excursion-set bubbles, 21cmFAST, SCRIPT.
 ---
 
 # Cosmic dawn and the intergalactic medium — expert reference
@@ -15,11 +15,11 @@ an equation or a number enters a manuscript.
 
 | Question | Load |
 |---|---|
-| Conventions; ionisation equilibrium and heating; temperature–density relation; filtering scale; Gunn–Peterson depth and damping wing; FGPA, forest bias and effective field theory; ultraviolet background; spin temperature and Wouthuysen–Field coupling; Lyα and X-ray heating, global signal; 21 cm power spectrum; 21 cm forest; filling-factor equation and clumping; bubble models and semi-numerical codes | `references/formalism.md` |
-| Cards: background synthesis, helium reionisation by quasars, FGPA, forest effective field theory, standard 21 cm signal, excess radio background, Zeus21, photon counting, outside-in, excursion sets and 21cmFAST, SCRIPT, AMBER, late reionisation | `references/models.md` |
-| Post-front temperatures, smoothing scale, forest and background effects, heating floors, accuracy of perturbative 21 cm models, clumping values, history of key results | `references/results.md` |
+| Conventions; ionisation equilibrium and heating; temperature–density relation; filtering scale; Gunn–Peterson depth and damping wing; FGPA, forest bias and effective field theory; ultraviolet background; spin temperature and Wouthuysen–Field coupling; Lyα and X-ray heating, global signal; minimum halo mass for Population III stars; 21 cm power spectrum; 21 cm forest and minihalos; filling-factor equation and clumping; bubble models and semi-numerical codes | `references/formalism.md` |
+| Cards: background synthesis, helium reionisation by quasars, FGPA, forest effective field theory, standard 21 cm signal, excess radio background, Population III stars, Zeus21, photon counting, outside-in, excursion sets and 21cmFAST, SCRIPT, AMBER, late reionisation | `references/models.md` |
+| Post-front temperatures, smoothing scale, forest and background effects, heating floors, accuracy of perturbative 21 cm models, 21 cm forest absorbers, effect of Population III stars, clumping values, history of key results | `references/results.md` |
 | When each approximation holds and how it fails; convention traps; referee checklist | `references/approximations.md` |
-| CMB and Lyα heating disputes, multiple scattering, EDGES, photon budget, end of reionisation, helium timing, forest modelling, forecasts, stale claims | `references/open-questions.md` |
+| CMB and Lyα heating disputes, multiple scattering, EDGES, what the 21 cm forest probes, which halos form Population III stars, photon budget, end of reionisation, helium timing, forest modelling, forecasts, stale claims | `references/open-questions.md` |
 | How $x_\alpha$, $S_\alpha$ and the colour temperature follow from the resonant line profile (recoil, spin exchange, Fokker–Planck expansion); ranges of the fits; how the Lyα heating rate is obtained and why published rates differ; the two arguments on CMB heating step by step | `deep/lyman-alpha-coupling-and-heating.md` |
 | How the bias expansion of a line-of-sight dependent tracer, the velocity-gradient bias, the one-loop 3D flux power and its integral to the 1D power are obtained; the counterterms of the 1D power; priors on the coefficients from simulations | `deep/forest-bias-and-one-loop-eft.md` |
 | How an excursion-set ionisation field is built (barrier, filter, flagging, partial cells, sinks, mean free path); where photons are lost and how much; the conserving and calibrated schemes and their effect on history, H I bias and 21 cm power; what radiative transfer tests | `deep/excursion-set-reionisation-and-photon-conservation.md` |
@@ -39,6 +39,8 @@ an equation or a number enters a manuscript.
 - The diffusion approximation overestimates the Lyα recoil heating efficiency 3.8 times in the case computed from the full transfer equation, point continuum sources at $z=10$ in gas at 10 K (arXiv:2607.03400) [src: Sect. 3 (PDF v1)].
 - In linear theory the 21 cm power is a polynomial in $\mu^2$ whose $\mu^4$ term isolates the density power (arXiv:astro-ph/0409572) [src: Sect. 4, Eq. 6 and text after Eq. 8]; when ionisation fluctuations are strong, as at the half-ionised epoch, linear theory errs by about 30 % at k ~ 0.1–1 h/Mpc (arXiv:1104.2094) [src: abstract].
 - During reionisation the 21 cm field can be expanded in bias operators: a few percent for $k\lesssim0.8\,h$/Mpc and neutral fraction ≳ 0.4 against the THESAN simulations (arXiv:2205.06270) [src: abstract].
+- Counts of 21 cm forest absorbers do not separate warm dark matter from heating of the gas, since both reduce them; the one-dimensional power spectrum is proposed to break the degeneracy (arXiv:2307.04130) [src: Results, paragraphs before and on Fig. 3], in a calculation that neglects peculiar velocities [src: Methods, "The 21-cm forest signal"], which raise the small-scale power (arXiv:2412.06879) [src: Appendix B].
+- With H₂ self-shielding, raising the Lyman–Werner background from zero to $J_{21}$ doubles the critical halo mass for Population III stars, an increase nearly an order of magnitude smaller than in earlier results without self-shielding (arXiv:2010.04169) [src: Sect. 5, item 3]; whether that mass depends on redshift differs between simulations (arXiv:2008.05663) [src: Sect. 4.3].
 - ${dQ_{\rm HII}\over dt}={\dot{n}_{\rm ion}\over\bar{n}_{\rm H}}-{Q_{\rm HII}\over\bar{t}_{\rm rec}}$ (arXiv:astro-ph/9809058) [src: Sect. 3.1, Eq. 20] assumes that all escaping photons are absorbed by the diffuse gas and can return values above one; its escape fraction and clumping factor "are not independent" (arXiv:2208.02260) [src: Sect. 5.1, text after Eq. 36].
 - Simulated clumping factors peak at 5–20 after an ionisation front and relax to about 3 within 300 Myr (arXiv:2002.02467) [src: abstract]; the mean free path and photoionisation rate measured at $z=5$–6 give about 12 under ionisation equilibrium (arXiv:2406.18186) [src: abstract].
 - Excursion-set ionisation maps do not conserve photon number, and their large-scale H I bias can be non-converged by as much as 20–25 % in conservative implementations with cells of 5–10 $h^{-1}$cMpc, even when the photon non-conservation is only 3–4 % (arXiv:1807.00836) [src: abstract].
@@ -63,6 +65,7 @@ an equation or a number enters a manuscript.
 - Copying the velocity factor of Pritchard & Loeb 2012, Eq. 7 (arXiv:1109.6012), which is printed inverted with respect to the optical depth of arXiv:astro-ph/0608032, Eq. 16.
 - Treating the EDGES profile as an established signal: SARAS 3 rejects its best fit at 95.3 % confidence (arXiv:2112.06778) [src: abstract].
 - Comparing clumping factors with different definitions (arXiv:2208.02260, Sect. 5.1; arXiv:2606.18382, abstract).
+- Using a fitted minimum halo mass for Population III stars outside the fluxes, velocities and redshifts of its simulations (arXiv:2501.17540) [src: Sect. 3.2; Appendix A].
 
 ## Related skills
 <!-- key: related-skills -->
@@ -86,7 +89,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; approximations 5k; formalism 18k; models 6k; open 4k; results 4k; deep/excursion-set-reionisation-and-photon-conservation 13k; deep/forest-bias-and-one-loop-eft 15k; deep/lyman-alpha-coupling-and-heating 15k.
+Sizes, in thousands of tokens: L1 5k; approximations 6k; formalism 23k; models 7k; open 7k; results 6k; deep/excursion-set-reionisation-and-photon-conservation 13k; deep/forest-bias-and-one-loop-eft 15k; deep/lyman-alpha-coupling-and-heating 15k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 
