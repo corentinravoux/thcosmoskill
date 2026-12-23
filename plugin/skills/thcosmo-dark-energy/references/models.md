@@ -123,7 +123,7 @@ Status as an H0 solution: `thcosmo-tensions-model-building`. The cards give the 
 - **Parameters:** couplings λ, β, α, γ, masses M and m; phenomenologically $f_{\rm NEDE}(z_*)$ (arXiv:2302.09032) [src: Sect. III.D].
 - **Predictions:** a first-order phase transition with a short percolation phase; the trigger sets the initial conditions of the decaying NEDE fluid (arXiv:2302.09032) [src: Sect. III.D]. Hot NEDE with dark SU(N) → SU(N−1) breaking, a dark-matter multiplet interacting with dark radiation, and "dark radiation matter decoupling" (Garny et al., arXiv:2508.03795) [src: abstract].
 - **Consistency:** none found in this run.
-- **Observational status:** the hot NEDE–DRMD authors report agreement with SH0ES at 1.4σ against 5.7σ in ΛCDM with Planck 2018, Pantheon+ and DESI DR2 BAO (arXiv:2508.03795) [src: abstract]; not independently assessed here.
+- **Observational status:** the hot NEDE–DRMD authors report agreement with SH0ES at 1.4σ against 5.7σ in ΛCDM with Planck 2018, Pantheon+ and DESI DR2 BAO, in a simplified three-parameter model (arXiv:2508.03795) [src: abstract; Table I (PDF v2)]; with ACT DR6 and SPT-3G D1 included, Schöneberg et al. (2026, arXiv:2607.13282) find a residual tension Δ_DMAP = 4.90σ for this model [src: Table I (PDF v1)]. Comparison of the responses: `thcosmo-tensions-model-building`.
 - **Status date:** 2026-11-03
 
 ## Phenomenological classes

@@ -57,10 +57,10 @@ From arXiv:2107.10291, Table 1 (PDF v2), arXiv:2312.09814, Table 1 (PDF v3), arX
 | Decaying dark matter to dark radiation | 4.5σ, 3.47 | not included | not included |
 | Source | Schöneberg et al. 2021, arXiv:2107.10291 [src: Table 1 (PDF v2)] | arXiv:2312.09814 [src: Table 1 (PDF v3)] | arXiv:2607.13282 [src: Table I (PDF v1)]; curved case arXiv:2607.13283 [src: Sect. IV.D (PDF v1)] |
 
-- Datasets. Olympics: Planck 2018, BAO and Pantheon against the SH0ES $M_B$ (arXiv:2107.10291) [src: Table 1, caption (PDF v2)]. Khalife et al.: Planck, SPT-3G 2018, BAO up to eBOSS DR16 and supernovae against a later SH0ES value, with AIC and DMAP computed only for ΛCDM and extended models with Q_MPCL ≤ 4σ (arXiv:2312.09814) [src: Sect. 2; Table 1, caption (PDF v3)]. World Cup: Planck, ACT DR6, SPT-3G D1, lensing, DESI DR2 and Pantheon+ against H0DN, with the neutrino mass free (Schöneberg et al. 2026, arXiv:2607.13282) [src: main text, data paragraph; Table I (PDF v1)]. Eq. 5 of the Olympics defines ΔAIC as model minus ΛCDM, so negative is better there; the World Cup prints −ΔAIC.
+- Datasets. Olympics: Planck 2018, BAO and Pantheon against the SH0ES $M_B$ (arXiv:2107.10291) [src: Table 1, caption (PDF v2)]. Khalife et al.: Planck, SPT-3G 2018, BAO up to eBOSS DR16 and supernovae against a later SH0ES value, with AIC and DMAP computed only for ΛCDM and extended models with Q_MPCL ≤ 4σ (arXiv:2312.09814) [src: Sect. 2; Table 1, caption (PDF v3)]. World Cup: Planck, ACT DR6, SPT-3G D1, lensing, DESI DR2 and Pantheon+ against the SH0ES prior $M_B=-19.253\pm0.027$ of Riess et al. 2022, with the neutrino mass free (Schöneberg et al. 2026, arXiv:2607.13282) [src: Eq. 1 and data paragraph; Table I (PDF v1)]. Eq. 5 of the Olympics defines ΔAIC as model minus ΛCDM, so negative is better there; the World Cup prints −ΔAIC.
 - The verdicts in their own words. Olympics: the varying electron mass, with and without curvature, is "the only model receiving a 'gold medal' for passing all three criteria"; EDE, NEDE, EMG and Majoron "all win 'silver medals'" (arXiv:2107.10291) [src: Sect. 4.2 (PDF v2)]. Khalife et al.: "the time-varying electron mass and the Majoron models are now ruled out at more than 3σ", models with varying mass and curvature or with EDE reduce the tension "to 1.0–2.9σ", and none "is favored with enough statistical significance to become the next concordance model" (arXiv:2312.09814) [src: abstract].
 - World Cup: "no models reduce tension to a fully satisfactory level, nor are favored over ΛCDM in the absence of local $H_0$ information" (arXiv:2607.13282) [src: main text, conclusions (PDF v1)]. In the full baseline group E "gives the best overall performance", group M "an intermediate improvement", group R "performs only marginally better than ΛCDM", groups L and E+L "perform worst overall" (arXiv:2607.13283) [src: Sect. VI]; the ranking "should not be interpreted as evidence that any specific implementation is the correct theory" [src: same place].
-- What the success rests on: in Khalife et al. the three surviving models pass "only thanks to a larger error bar on $H_0$ rather than predicting a larger mean value for it", with $\Delta$AIC without SH0ES "always positive" (arXiv:2312.09814) [src: Sect. 2 (PDF v3)].
+- What the success rests on: in Khalife et al. the three surviving models pass "only thanks to a larger error bar on $H_0$ rather than predicting a larger mean value for it", with $\Delta$AIC without SH0ES "always positive"; the exception they name is varying $m_e$ with curvature and free Σm_ν, whose mean rises to 69.75 km/s/Mpc (arXiv:2312.09814) [src: Sect. 2; Table 1 (PDF v3)].
 
 ### What moves the World Cup numbers
 <!-- key: what-moves-the-world-cup-numbers -->
@@ -72,12 +72,12 @@ From arXiv:2607.13283, at the places given in the last column, all PDF v1:
 | ACT DR6 removed | most models in groups R, M and E "reduce the residual tension to approximately 3–3.5σ"; cold NEDE "approximately 2.3σ" | [src: Sect. VI (PDF v1)] |
 | CPL dark energy added | "none of the models benefit"; tension metrics "increase by up to 0.5σ" except for DRMD, where they "remain about the same" | [src: Sect. IV.C (PDF v1)] |
 | Curvature added | "the impact of curvature is minor" overall; varying $m_e$: Δ_DMAP from 4.3σ to 3.5σ; RnR: tension lower by "about −0.4σ to −0.7σ depending on the metric" | [src: Sect. IV.D (PDF v1)] |
-| BBN likelihood | raises the tension in $M_B$ "by about ∼ 0.4 − 0.7σ"; the effect depends on PArthENoPE or PRIMAT rates | [src: Sect. V.H; Sect. V.G (PDF v1)] |
-| DES Y6 prior $S_8=0.789\pm0.012$ | raises the tension "by around +0.5σ" for group E; WZDR "unaffected"; varying $m_e$ −0.3σ, with curvature −1.4σ | [src: Sects. V.F, V.H (PDF v1)] |
-| Oscillation prior on Σm_ν | at most −0.2σ for WZDR, NEDE and varying $m_e$; with curvature down to 2.9σ | [src: Sect. V.D (PDF v1)] |
+| BBN likelihood | raises the tension in $M_B$ "by about ∼ 0.4 − 0.7σ" for the finalists tested, EMG not among them; the effect depends on PArthENoPE or PRIMAT rates | [src: Sect. V.H; Sect. V.G (PDF v1)] |
+| DES Y6 prior $S_8=0.789\pm0.012$ | raises the tension in $M_B$ "by around +0.5σ" for group E, by up to 0.7σ; WZDR "unaffected"; varying $m_e$ −0.3σ, with curvature −1.4σ | [src: Sects. V.F, V.H (PDF v1)] |
+| Oscillation prior on Σm_ν | at most −0.2σ in $M_B$ for WZDR, NEDE and varying $m_e$; varying $m_e$ with curvature falls to 2.9σ | [src: Sect. V.D (PDF v1)] |
 | Baryonic feedback marginalised | "does not fluctuate by more than ±0.2σ" | [src: Sect. V.E (PDF v1)] |
 
-- Within the same analysis, the preference for w0wa over Λ in CMB+BAO+SN is 2.28σ for the base model and becomes 1.23σ for varying $m_e$ and 1.51σ for WZDR once the $M_B$ prior is added (arXiv:2607.13283) [src: Table VII (PDF v1)].
+- Within the same analysis, the preference for w0wa over Λ in CMB+BAO+SN is 2.28σ for the base model, 2.27σ for varying $m_e$ and 2.18σ for WZDR; once the $M_B$ prior is added it is 2.66σ, 1.23σ and 1.51σ (arXiv:2607.13283) [src: Table VII (PDF v1)].
 
 ## Responses to the Hubble tension: preferences and bounds
 <!-- key: responses-to-the-hubble-tension-preferences-and -->
@@ -87,21 +87,21 @@ From arXiv:2607.13283, at the places given in the last column, all PDF v1:
 | Axion-like EDE | $f_{\rm EDE}<0.070$ (95% CL), Hubble tension 3.6σ | SPT-3G D1 + ACT DR6 + Planck, no BAO | Khalife et al. 2025, arXiv:2507.23355 [src: abstract] |
 | same | $f_{\rm EDE}=0.055^{+0.024}_{-0.047}$ (68% CL), tension 2.6σ, "a weak preference for AEDE over ΛCDM" | the three CMB experiments + DESI | arXiv:2507.23355 [src: abstract] |
 | same | "residual tension with SH0ES of ∼ 2σ"; profile likelihood without SH0ES $f_{\rm EDE}=0.09\pm0.03$, $H_0=71.0\pm1.1$ km/s/Mpc; Δχ² of −35.4 when SH0ES is included | Planck ℓ < 1000 + ACT DR6 + lensing + Pantheon-plus + DESI DR2 | Poulin et al. 2025, arXiv:2505.08051 [src: abstract] |
-| same | $f_{\rm EDE}<0.014$ | DESI DR2 and ACT DR6 among the data | Toda & Seto 2025, arXiv:2508.09025 [src: abstract] |
+| same, with exponent n = 2 | $f_{\rm EDE}<0.014$ (tabulated as a 68% constraint), tension 3.62σ | ACT DR6 + Planck cut at ℓ < 1000 (TT) and 600 (TE, EE) + lensing + DESI DR2 + Pantheon+; no $M_B$ prior | Toda & Seto 2025, arXiv:2508.09025 [src: abstract; Sects. II.2, III and IV.2, Table II (PDF v2)] |
 | EDE with JWST luminosity functions | $H_0=72.76\pm1.00$ km/s/Mpc, agreement with SH0ES "at the 0.1σ level" | CMB + DESI + JWST UV luminosity functions; the galaxies at z = 11 and 12.5 "play a key role" | Du et al. 2026, arXiv:2611.32552 [src: abstract] |
-| Hot NEDE with DRMD | agreement with SH0ES "at the 1.4σ level, compared to a 5.7σ tension in ΛCDM" | Planck 2018, Pantheon+, DESI DR2 BAO; no ACT or SPT | Garny et al. 2025, arXiv:2508.03795 [src: abstract] |
+| Hot NEDE with DRMD, simplified three-parameter model | agreement with SH0ES "at the 1.4σ level, compared to a 5.7σ tension in ΛCDM" (Q_DMAP; the Gaussian measure gives 1.8σ against 4.4σ) | Planck 2018, Pantheon+, DESI DR2 BAO; no ACT or SPT | Garny et al. 2025, arXiv:2508.03795 [src: abstract; Table I (PDF v2)] |
 | Self-interacting dark radiation, with running $\alpha_s$, $\beta_s$ | $\Delta N_{\rm eff}<0.58$ (95% CL), tension 2.2σ; with DRMD <0.68 and "below 2σ" | Planck, ACT DR6, DESI DR2, uncalibrated Pantheon+ | Garny et al. 2026, arXiv:2604.26541 [src: abstract] |
 | WZDR and nuADaM | ACT DR6 closes "most of the parameter space that previously enabled higher values of $H_0$" | adds ACT DR6 to earlier Planck-based fits | Cvetko et al. 2025, arXiv:2512.19633 [src: abstract] |
-| Free-streaming and self-interacting radiation | $N_{\rm eff}=2.86\pm0.13$; $N_{\rm idr}<0.134$ | ACT DR6 with Planck, lensing and DESI first-year data | Calabrese et al. 2025, arXiv:2503.14454 [src: abstract] |
+| Free-streaming and self-interacting radiation | $N_{\rm eff}=2.86\pm0.13$; $N_{\rm idr}<0.134$ (95%) | ACT DR6 with Planck, lensing and DESI first-year data | Calabrese et al. 2025, arXiv:2503.14454 [src: abstract] |
 | EDE; magnetic fields; free recombination | $H_0=69.9^{+0.8}_{-1.5}$; 69.1 ± 0.5; 69.6 ± 1.0 km/s/Mpc | same data; BOSS in place of DESI BAO lowers the central values by 1–1.5 km/s/Mpc | arXiv:2503.14454 [src: abstract] |
 | A dark-matter subcomponent coupled to dark radiation | largest $H_0$ in the 95% region 70.1 km/s/Mpc without SH0ES, 72.5 with it | Planck 2018, ACT DR6, BAO, large-scale structure, supernovae | Buen-Abad et al. 2025, arXiv:2511.16554 [src: abstract] |
 | Varying $m_e(z)$, perturbative | "fully resolves the Hubble tension" for Planck + ACT with lensing; "cannot fully resolve" it "once DESI DR2 BAO data are added" | data-driven minimal change of best fit | Lee & Zhou 2026, arXiv:2606.06495 [src: abstract] |
-| Free ionisation history | $H_0$ < 80.1 (CMB) and < 70.7 km/s/Mpc (CMB + BAO), 95% upper limits | "assuming no other changes are made to the standard cosmological model"; data before DESI DR2 | Lynch et al. 2024, arXiv:2404.05715 [src: abstract] |
-| Varying $m_e$ | $m_e/m_{e0}$ = 1.0078 ± 0.0047; with the fine-structure constant also free, 1.0034 ± 0.0050 and $\alpha/\alpha_0$ = 1.0039 ± 0.0016 | DESI DR2 and ACT DR6 among the data | arXiv:2508.09025 [src: abstract] |
+| Free ionisation history | $H_0$ < 80.1 (CMB) and < 70.7 km/s/Mpc (CMB + BAO), 95% upper limits | "assuming no other changes are made to the standard cosmological model"; Planck 2018, BAO of eBOSS DR16 and the SDSS main galaxy sample | Lynch et al. 2024, arXiv:2404.05715 [src: abstract; Sect. III (PDF v3)] |
+| Varying $m_e$ | $m_e/m_{e0}$ = 1.0078 ± 0.0047; with the fine-structure constant also free, 1.0034 ± 0.0050 and $\alpha/\alpha_0$ = 1.0039 ± 0.0016 | the same data as for EDE in this paper, no $M_B$ prior | arXiv:2508.09025 [src: abstract; Table II (PDF v2)] |
 | Electron-density fluctuations | with a distance-ladder prior, $H_0=71.1\pm0.7$ and an improved fit relative to ΛCDM (Planck) but $69.3\pm0.5$ km/s/Mpc and "no preference over ΛCDM" (ACT and SPT-3G) | includes the modified photon transport | Lynch et al. 2026, arXiv:2610.05147 [src: abstract] |
 | Primordial magnetic fields | preference "∼ 1.8σ with Planck + DESI", "∼ 3σ with Planck + DESI + SH0ES-calibrated SN", for 5–10 pico-Gauss | present-day total field strength; non-helical fields, Batchelor spectrum, MHD simulations | Jedamzik et al. 2025, arXiv:2503.09599 [src: abstract] |
 | Interacting dark energy | $H_0=70.8^{+1.4}_{-1.7}$ km/s/Mpc, tension below ∼ 1.3σ; "lower $\Omega_m$ and higher $\sigma_8$ values, which may not be fully consistent with large-scale structure data at the perturbation level" | Planck 2018 + DESI (first year) | Giarè et al. 2024, arXiv:2404.15232 [src: abstract] |
-| Proca-Nuevo vector–tensor dark energy | tension from 5.8σ to 2.3σ with BAO, 1.5σ without; matching the matter power spectrum "requires a mild amount of tuning" | CMB against local measurements | Chiang et al. 2025, arXiv:2511.21071 [src: abstract] |
+| Proca-Nuevo vector–tensor dark energy | tension from 5.8σ to 2.3σ with BAO, 1.5σ without; matching the matter power spectrum "requires a mild amount of tuning" | CMB against local measurements; DESI DR1 BAO | Chiang et al. 2025, arXiv:2511.21071 [src: abstract; Sect. 1 (PDF v2)] |
 | Dark matter to dark radiation at low z | "no reduction in the Hubble tension"; S8 tension 2.3σ to 1.9σ | DES Y1 3x2pt, Planck 2018, supernovae, BAO | Chen et al. 2020, arXiv:2011.04606 [src: abstract] |
 | Local void in ΛLTB | "can successfully explain away the $H_0$ tension", but favoured over ΛCDM "only if one solely considers supernovae" at 0.023 < z < 0.15; with the full supernova sample "the $H_0$ tension is not solved" | CMB, BAO, supernovae, chronometers, y-distortion, kSZ | Camarena et al. 2022, arXiv:2205.05422 [src: abstract] |
 
@@ -122,7 +122,7 @@ From arXiv:2607.13283, at the places given in the last column, all PDF v1:
 - The mismatch depends on the CMB data: 2.8σ between DESI DR2 and SPT-3G, ACT and Planck together (Camphuis et al. 2025, arXiv:2506.20707) [src: abstract], 1.6σ for ACT with Planck (Louis et al. 2025, arXiv:2503.14452) [src: abstract].
 - With DESI DR2 and CMB, Σm_ν < 0.064 eV in ΛCDM and < 0.16 eV in the w0wa model (95% limits) (arXiv:2503.14738) [src: abstract].
 - Effective masses: $-160\pm90$ meV with first-year DESI data, the suppression of power from the minimum mass sum being "excluded at 99% confidence" (arXiv:2405.00836) [src: abstract]; with Planck, ACT and DESI, a 2.8–3.3σ tension with oscillation experiments in ΛCDM, while w0wa favours "larger masses consistent with laboratory data", $0.06_{-0.10}^{+0.15}$ eV (68%) (arXiv:2407.10965) [src: abstract]; geometry $-0.07\pm0.10$ eV and growth $-0.13^{+0.10}_{-0.12}$ eV, their difference being consistent with zero at 0.4σ (arXiv:2610.20977) [src: abstract].
-- A frequentist check: the 95% limit is 53 meV for DESI DR2, Planck PR4 and CMB lensing, and "only w0waCDM exhibits profiles with a minimum at a positive value" among the ΛCDM extensions with curvature or w0wa (Chebat et al. 2025, arXiv:2507.12401) [src: abstract].
+- A frequentist check: the 95% limit in ΛCDM is 53 meV for DESI DR2, Planck PR4 and CMB lensing; it relaxes "past 59 meV again" with curvature or w0wa, and "only w0waCDM exhibits profiles with a minimum at a positive value" among the ΛCDM extensions with curvature or w0wa (Chebat et al. 2025, arXiv:2507.12401) [src: abstract].
 - Optical depth: within ΛCDM, DESI BAO, high-ℓ CMB and CMB lensing give $\tau=0.090\pm0.012$, "in ≃ 3–5σ tension with Planck low-ℓ polarization data when taken at face value" (arXiv:2504.16932) [src: abstract]; raising τ to about 0.09 lowers the preference for evolving dark energy "from ≃ 3σ to ≃ 1.5σ" [src: same place].
 
 ## History of the key results
@@ -132,10 +132,10 @@ From arXiv:2607.13283, at the places given in the last column, all PDF v1:
 |---|---|---|
 | 2016 | $r_s$ and $H_0$ as two anchors of one ladder; dark radiation as an early-time response, disfavoured by the "preliminary" high-ℓ polarisation | Bernal et al., arXiv:1607.05617 [src: abstract] |
 | 2018 | early dark energy (two scalar-field models) reaches the SH0ES value with Planck data | Poulin et al., arXiv:1811.04083 [src: abstract] |
-| 2019 | new early dark energy: a first-order transition before recombination, $H_0=71.4\pm1.0$ km/s/Mpc | Niedermann & Sloth, arXiv:1910.10739 [src: abstract] |
+| 2019 | new early dark energy: a first-order transition before recombination, $H_0=71.4\pm1.0$ km/s/Mpc with SH0ES in the fit | Niedermann & Sloth, arXiv:1910.10739 [src: abstract; Sect. IV (PDF v5)] |
 | 2018–2019 | the model-based sound horizon exceeds the empirical one by 2–3σ; a change is likely in "the two decades of scale factor evolution prior to recombination" | Aylor et al., arXiv:1811.00537 [src: abstract] |
 | 2019 | a slightly larger electron mass "could play a role in the Hubble tension" | Hart & Chluba, arXiv:1912.03986 [src: abstract] |
-| 2020 | EDE fitted to CMB data raises σ8 and changes $P(k)$; large-scale-structure data tighten the limits or break the degeneracies | Hill et al., arXiv:2003.07355; Ivanov et al., arXiv:2006.11235; D'Amico et al., arXiv:2006.12420 [src: abstracts] |
+| 2020 | EDE fitted to CMB and SH0ES data changes $P(k)$ on small scales; large-scale-structure data tighten the limits or break the degeneracies | Hill et al., arXiv:2003.07355; Ivanov et al., arXiv:2006.11235; D'Amico et al., arXiv:2006.12420 [src: abstracts] |
 | 2020 | the reply: prior choice, not a disagreement between data and model | Smith et al., arXiv:2009.10740 [src: abstract] |
 | 2020 | early recombination by a varying electron mass, with curvature; by magnetically induced clumping | Sekiguchi & Takahashi, arXiv:2007.03381; Jedamzik & Pogosian, arXiv:2004.09487 [src: abstracts] |
 | 2021 | $M_B$ prior instead of $H_0$; a uniform comparison of models (the "Olympics") | arXiv:2101.08641 [src: abstract]; arXiv:2107.10291 [src: abstract] |
@@ -146,10 +146,10 @@ From arXiv:2607.13283, at the places given in the last column, all PDF v1:
 | 2024 | negative effective neutrino masses | arXiv:2405.00836; Green & Meyers, arXiv:2407.07878 [src: abstracts] |
 | 2025 | with ACT DR6, models built to raise $H_0$ or to lower the clustering amplitude inferred from the primary CMB "are not favored over ΛCDM" | arXiv:2503.14454 [src: abstract] |
 | 2025 | a high optical depth as a common way to relax the neutrino-mass tension and the preference for evolving dark energy | arXiv:2504.16932; Jhaveri et al., arXiv:2504.21813 [src: abstracts] |
-| 2026 | uniform comparison (the "World Cup") with ACT DR6, SPT-3G D1 and DESI DR2 | arXiv:2607.13282, arXiv:2607.13283 [src: abstracts] |
+| 2026 | uniform comparison (the "World Cup") with ACT DR6, SPT-3G D1 and DESI DR2 | arXiv:2607.13282, arXiv:2607.13283 [src: abstracts; data releases: arXiv:2607.13282, main text, data paragraph (PDF v1)] |
 
 ## Not verified
 <!-- key: not-verified -->
 
 - The Olympics and Khalife et al. columns are copied from one table each; their other dataset combinations are not transcribed.
-- The value of $H_0$ used as the local measurement differs between rows (SH0ES of several years, H0DN); check it in the paper before comparing two tensions.
+- The value of $H_0$ used as the local measurement differs between rows (SH0ES of several years, or a combination of local measurements); the World Cup uses a SH0ES prior on $M_B$ (arXiv:2607.13282) [src: Eq. 1]. Check it in the paper before comparing two tensions.
