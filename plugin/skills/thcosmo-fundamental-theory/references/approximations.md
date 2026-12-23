@@ -23,7 +23,7 @@ Snapshot: 2026-12-21
 ### KKLT control conditions
 <!-- key: kklt-control-conditions -->
 - **Assumes:** σ ≫ 1 (supergravity and α′ corrections under control) and aσ > 1 (single-instanton term reliable), not met "Generically, if the fluxes break supersymmetry", KKLT finding it "reasonable to expect that by tuning fluxes one can arrange so that $W_0 \ll 1$" (arXiv:hep-th/0301240) [src: Sect. II.C]; in Baumann & McAllister's notation $a(T+\bar{T})_{\star}\gg 1$ and $(T+\bar{T})_{\star}\gg 1$ (arXiv:1404.2601) [src: Sect. 3.3.3].
-- **How it fails:** anti-brane backreaction (singular approximate solutions, arXiv:1404.2601, Sect. 3.4.2); a bound on the number of anti-branes, $g_s M^2 / 93$ (arXiv:2612.25294) [src: abstract]; the flattening of the uplift found from 10D by Moritz et al. (arXiv:1707.08678) [src: abstract].
+- **How it fails:** anti-brane backreaction (singular approximate solutions, arXiv:1404.2601, Sect. 3.4.2); a bound on the number of anti-branes, $g_s M^2 / 93$, for numerical solutions smeared over the tip of the Klebanov–Strassler throat (arXiv:2612.25294) [src: abstract]; the flattening of the uplift found from 10D by Moritz et al. (arXiv:1707.08678) [src: abstract].
 
 ### LVS expansion
 <!-- key: lvs-expansion -->
