@@ -6,8 +6,8 @@ domains, condensed from the "Checks a referee makes" of each domain
 Each list is a pointer, not the check itself: the conditions, the sizes and
 the papers are in the domain file named in bold. A list matches on topic; a
 finding needs the sentence that fails the check (`review-rubric.md`).
-`thcosmo-tensions-model-building` and `thcosmo-theory-codes` are not built:
-the suite holds no checklist for them.
+`thcosmo-tensions-model-building` keeps its checklist in its own
+`approximations.md`; `thcosmo-theory-codes` is not built.
 
 Snapshot: 2026-10-30; lists written 2026-12-17, those of the last two of the seventeen built domains 2026-12-23
 

@@ -8,7 +8,7 @@ description: Use when reviewing, deriving, planning or fact-checking theoretical
 ## State of the suite
 <!-- key: state-of-the-suite -->
 
-Version 0.7.0 <!-- num: not a value -->: the hub and seventeen domain skills are built,
+Version 0.7.0 <!-- num: not a value -->: the hub and eighteen domain skills are built,
 `thcosmo-lss-perturbation-theory`, `thcosmo-inflation`,
 `thcosmo-primordial-correlators`, `thcosmo-modified-gravity`,
 `thcosmo-dark-energy`, `thcosmo-dark-matter-models`,
@@ -16,9 +16,9 @@ Version 0.7.0 <!-- num: not a value -->: the hub and seventeen domain skills are
 `thcosmo-baryogenesis-phase-transitions`, `thcosmo-pbh-defects`,
 `thcosmo-cosmological-perturbations`, `thcosmo-nonlinear-structure`,
 `thcosmo-relativistic-cosmology`, `thcosmo-fundamental-theory` and
-`thcosmo-cosmic-dawn-igm` (all with dossiers), `thcosmo-thermal-history` and
-`thcosmo-cmb-physics` (no dossiers yet); the others
-are planned, in the order of the build plan (in the maintainers' archive). Until a domain is built, say that the suite holds no material on
+`thcosmo-cosmic-dawn-igm` (all with dossiers), `thcosmo-thermal-history`,
+`thcosmo-cmb-physics` and `thcosmo-tensions-model-building` (no dossiers yet);
+`thcosmo-theory-codes` is not built. Until a domain is built, say that the suite holds no material on
 it, answer from general knowledge only if the asker accepts that, label such
 an answer as unsourced, and never present it as coming from the suite.
 
@@ -50,7 +50,7 @@ map; its content supersedes this hub.
 | String cosmology, moduli, de Sitter constructions, swampland conjectures, trans-Planckian questions, quantum cosmology, holography, alternatives to inflation (bounces, ekpyrosis, emergent) | `thcosmo-fundamental-theory` | built (W5) |
 | IGM thermal state, Lyα forest theory, 21 cm brightness temperature, 21 cm forest, Population III stars and their feedback, reionisation modelling | `thcosmo-cosmic-dawn-igm` | built (W5) |
 | Theory codes: Boltzmann solvers and their forks, perturbation-theory codes, inflation solvers, phase-transition and BBN codes, relativistic and modified-gravity N-body (built only if the evaluation asks for it) | `thcosmo-theory-codes` | conditional |
-| Theory responses to tensions and anomalies (H0, S8, DESI dark energy, neutrino mass, lensing amplitude): which models survive which data, by whom, and on what grounds | `thcosmo-tensions-model-building` | planned (last) |
+| Theory responses to tensions and anomalies (H0, S8, DESI dark energy, neutrino mass, lensing amplitude): which models survive which data, by whom, and on what grounds | `thcosmo-tensions-model-building` | built (W6) |
 
 Topics shared by several skills have one home; the others point to it. The
 boundaries, and five rules for topics that fit two skills, are in

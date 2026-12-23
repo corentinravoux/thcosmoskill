@@ -73,9 +73,9 @@ an equation or a number enters a manuscript.
 
 - `thcosmo-modified-gravity`: the speed of tensors after GW170817, graviton decay and the Horndeski and DHOST conditions (`deep/speed-of-tensors-constraints.md`); here only the propagation equations.
 - `thcosmo-inflation`: inflationary dynamics, $r$ and $n_s$ of each model; `thcosmo-primordial-correlators`: tensor non-Gaussianity and loops.
-- `thcosmo-baryogenesis-phase-transitions` (planned): nucleation, wall velocity, effective potential; here only the GW spectra.
-- `thcosmo-pbh-defects` (planned): defect networks and PBH abundance; here only their GW signals.
-- `thcosmo-cosmological-perturbations` (planned): the gauge question of second-order tensors.
+- `thcosmo-baryogenesis-phase-transitions`: nucleation, wall velocity, effective potential; here only the GW spectra.
+- `thcosmo-pbh-defects`: defect networks and PBH abundance; here only their GW signals.
+- `thcosmo-cosmological-perturbations`: the gauge question of second-order tensors.
 - `thcosmo-neutrinos-light-relics`: the Standard-Model $N_{\rm eff}$ behind the radiation bound.
 - cosmoskill `cosmo-early-universe-exotica` (measured backgrounds, PTA fits), `cosmo-multimessenger` (standard sirens), `cosmo-cmb` and `cosmo-inflation-primordial` (r bounds).
 

@@ -40,7 +40,7 @@ Snapshot: 2026-11-19
 ## The neutrino-mass tension as seen from theory
 <!-- key: the-neutrino-mass-tension-as-seen-from-theory -->
 
-The theory responses to the preference of CMB + DESI for small or "negative" $\sum m_\nu$ are the subject of `thcosmo-tensions-model-building` (planned); the measured bounds are in cosmoskill `cosmo-neutrinos-dark-matter`. Facts a theorist needs here:
+The theory responses to the preference of CMB + DESI for small or "negative" $\sum m_\nu$ are the subject of `thcosmo-tensions-model-building`; the measured bounds are in cosmoskill `cosmo-neutrinos-dark-matter`. Facts a theorist needs here:
 
 - Green & Meyers attribute the preference for negative masses to "larger than expected lensing of the CMB in both the two- and four-point lensing statistics", find it "not easily explained by changes to the expansion history" and "likely distinct" from the DESI preference for dynamical dark energy, and expect it "likely to persist" (arXiv:2407.07878) [src: abstract].
 - Elbers et al. define an effective mass parameter that extends consistently to negative values; in ΛCDM with Planck, ACT and DESI they find a 2.8–3.3σ tension with oscillation experiments, and in $w_0w_a$ and mirage dark energy Σm_ν,eff = 0.06 (−0.10/+0.15) eV and $0.04_{-0.11}^{+0.15}$ eV (68%) (arXiv:2407.10965) [src: abstract]. The two papers differ on the role of dark energy: Elbers et al. find that evolving dark energy favours larger masses, Green & Meyers that the lensing excess is likely distinct from it [der].

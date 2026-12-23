@@ -10,16 +10,15 @@ each model, the range of validity of each approximation, and the statements
 still in circulation that are out of date. When it matters, Claude reads the
 paper again rather than trusting the skill.
 
-**Status: release 0.7.0.** The hub and seventeen domain skills are built.
+**Status: release 0.7.0.** The hub and eighteen domain skills are built.
 Fifteen have dossiers: LSS perturbation theory, inflation, primordial
 correlators, modified gravity, dark energy, dark-matter models, neutrinos
 and light relics, cosmological gravitational waves, baryogenesis and phase
 transitions, primordial black holes and defects, cosmological
 perturbations, nonlinear structure, relativistic cosmology, fundamental
-theory, cosmic dawn and the intergalactic medium. Thermal history and CMB
-physics have no dossiers yet. 1557 distinct sources checked
-against arXiv. The other domains are planned, in the order of the build
-plan kept with the maintainers.
+theory, cosmic dawn and the intergalactic medium. Thermal history, CMB
+physics and the tensions domain have no dossiers yet. 1557 distinct sources checked
+against arXiv. `thcosmo-theory-codes` is not built.
 Until a domain exists, the hub says that the suite holds no material on it.
 
 The package is the theory companion of
@@ -152,7 +151,7 @@ Each answer ends with a line such as
 
 ## Domains
 
-In build order; the last two are not built.
+In build order; the last but one is not built.
 
 | Skill | Covers |
 |---|---|
@@ -175,7 +174,7 @@ In build order; the last two are not built.
 | `thcosmo-fundamental-theory` | string cosmology, de Sitter, swampland, quantum cosmology, alternatives to inflation (built) |
 | `thcosmo-cosmic-dawn-igm` | IGM, Lyα forest theory, 21 cm, reionisation modelling (built) |
 | `thcosmo-theory-codes` | Boltzmann codes and forks, PT codes, solvers (built only if the evaluation asks for it) |
-| `thcosmo-tensions-model-building` | theory responses to H0, S8, DESI dark energy and other anomalies (last) |
+| `thcosmo-tensions-model-building` | theory responses to H0, S8, DESI dark energy and other anomalies (built) |
 
 Each domain skill has the same shape: a `SKILL.md`, five reference
 files (`formalism`, `models` with one card per model, `results`,

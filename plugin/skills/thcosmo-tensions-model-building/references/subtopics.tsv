@@ -1,0 +1,13 @@
+key	title	from	files	status
+general-arguments	General arguments and necessary conditions for the Hubble tension: sound horizon, inverse distance ladder, supernova calibration, degeneracy directions	CosmoVerse arXiv:2504.01669, Sects. 1.2, 2.1.19, 4.2.1; Knox & Millea arXiv:1908.03663, Sects. III, V	formalism.md; results.md; open-questions.md	covered
+early-energy	Early dark energy, new early dark energy and early modified gravity	CosmoVerse arXiv:2504.01669, Sects. 4.1.1, 4.1.2, 4.3.2; H0 World Cup arXiv:2607.13283, Sects. II.A-II.D	models.md; results.md; approximations.md; open-questions.md	covered
+extra-radiation	Extra, self-interacting, stepped and matter-coupled dark radiation	CosmoVerse arXiv:2504.01669, Sect. 4.1.3; H0 World Cup arXiv:2607.13283, Sects. II.G-II.J	models.md; results.md; open-questions.md	covered
+recombination	Modified recombination, varying electron mass, primordial magnetic fields	CosmoVerse arXiv:2504.01669, Sects. 4.5.2, 4.8; H0 World Cup arXiv:2607.13283, Sects. II.E, II.F	models.md; results.md; open-questions.md	covered
+late-time	Late dark energy, interacting dark sectors, late modified gravity, decaying dark matter	CosmoVerse arXiv:2504.01669, Sects. 4.2.1-4.2.3, 4.3.1, 4.4.3	models.md; results.md; open-questions.md	covered
+local-physics	Local voids, transitions of the gravitational constant, screened fifth forces	CosmoVerse arXiv:2504.01669, Sects. 4.5.1, 4.9	models.md; results.md	covered
+s8-growth	Responses to the S8 and growth tensions, baryonic feedback included	CosmoVerse arXiv:2504.01669, Sects. 2.2, 4.4.3, 4.9	formalism.md; models.md; results.md; open-questions.md	covered
+desi-evolving-de	Theory readings of the DESI preference for evolving dark energy	CosmoVerse arXiv:2504.01669, Sects. 2.3.4, 4.2.1; Li et al. arXiv:2606.21826	models.md; results.md; open-questions.md	covered
+neutrino-mass-lensing-tau	Neutrino-mass tension and effective negative masses, lensing amplitude, optical depth	CosmoVerse arXiv:2504.01669, Sects. 2.3.1, 2.3.5	formalism.md; models.md; approximations.md; open-questions.md	covered
+statistics	Statistical traps: priors, profiles, tension metrics, model comparison, combinations of datasets in tension	CosmoVerse arXiv:2504.01669, Sects. 3.1.6-3.1.8, 3.6	formalism.md; approximations.md	covered
+scoreboard	Uniform comparisons of responses to the Hubble tension as printed	H0 Olympics arXiv:2107.10291, Sect. 4; Khalife et al. arXiv:2312.09814; H0 World Cup arXiv:2607.13282	results.md	covered
+other-anomalies	Theory responses to birefringence, early massive galaxies, lithium and dipoles, briefly	CosmoVerse arXiv:2504.01669, Sects. 2.3.3, 2.3.6, 2.3.7, 2.3.10	open-questions.md	thin

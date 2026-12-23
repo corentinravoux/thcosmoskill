@@ -68,7 +68,7 @@ an equation or a number enters a manuscript.
 <!-- key: related-skills -->
 
 - `thcosmo-modified-gravity`: theories that modify gravity (Horndeski, DHOST, f(R), Proca, massive gravity), the EFT of dark energy and α, μ–Σ frameworks, screening, the speed of tensors, and phantom crossing in scalar–tensor theories. Here only minimally coupled fields, fluids and dark-sector interactions in GR.
-- `thcosmo-tensions-model-building` (planned): early dark energy and other models as responses to the H0, S8 and DESI tensions, and their status. Here only the formalism of early dark energy.
+- `thcosmo-tensions-model-building`: early dark energy and other models as responses to the H0, S8 and DESI tensions, and their status. Here only the formalism of early dark energy.
 - `thcosmo-dark-matter-models`: dark-matter candidates; dark matter–dark energy interactions belong here.
 - `thcosmo-fundamental-theory`: de Sitter in string theory, swampland conjectures, string quintessence (arXiv:1806.08362; arXiv:2603.25797).
 - `thcosmo-cosmological-perturbations`: gauge-invariant perturbation theory and Boltzmann hierarchies.

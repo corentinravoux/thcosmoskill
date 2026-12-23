@@ -103,7 +103,7 @@ How the waves of preheating are computed, from the primary papers and the lattic
 ## First-order phase transitions
 <!-- key: first-order-phase-transitions -->
 
-The dynamics of nucleation, bubble walls and the effective potential belong to `thcosmo-baryogenesis-phase-transitions` (planned); here only the parameters that enter the spectra and the spectral templates. The parameters $(H_{*},\beta,\alpha,v_{\rm w})$ are defined in Caprini et al. 2019 (arXiv:1910.13125), Sect. 2. <!-- num: not a value -->
+The dynamics of nucleation, bubble walls and the effective potential belong to `thcosmo-baryogenesis-phase-transitions`; here only the parameters that enter the spectra and the spectral templates. The parameters $(H_{*},\beta,\alpha,v_{\rm w})$ are defined in Caprini et al. 2019 (arXiv:1910.13125), Sect. 2. <!-- num: not a value -->
 
 - Nucleation probability per unit volume and time, and inverse duration: $\mathcal{P}=A(t)e^{-S_{\text{c}}(t)}.$ (arXiv:1910.13125) [src: Eq. 1]; $\beta(T)=\frac{d}{dt}\ln\mathcal{P}(T)\,,$ [src: Eq. 2]. Mean bubble separation: $R_{*}=\frac{(8\pi)^{\frac{1}{3}}}{\beta}\,\text{Max}(v_{\text{w}},c_{\text{s}})\,.$ [src: Eq. 6].
 - Strength in the bag model, with $p_{+}=\frac{1}{3}\,a_{+}T^{4}-\epsilon\,,\quad e_{+}=a_{+}T^{4}+\epsilon\,,\quad p_{-}=\frac{1}{3}\,a_{-}T^{4}\,,\quad e_{-}=a_{-}T^{4}\,,$ (arXiv:1910.13125) [src: Eq. 8]: $\alpha=\frac{\epsilon}{a_{+}T^{4}}\,.$ [src: Eq. 9]; beyond the bag model, the trace-anomaly and energy definitions $\alpha_{\theta}\equiv\frac{4}{3}\frac{\Delta\theta(T_{\text{n}})}{w_{+}(T_{\text{n}})}\,,$ [src: Eq. 12] and $\alpha_{e}\equiv\frac{4}{3}\frac{\Delta e(T_{\text{n}})}{w_{+}(T_{\text{n}})}\,.$ [src: Eq. 13].
@@ -128,7 +128,7 @@ The dynamics of nucleation, bubble walls and the effective potential belong to `
 ## Topological defects
 <!-- key: topological-defects -->
 
-Network formation and evolution belong to `thcosmo-pbh-defects` (planned); here only what enters the spectra.
+Network formation and evolution belong to `thcosmo-pbh-defects`; here only what enters the spectra.
 
 Cosmic-string loops, from Caprini & Figueroa 2018 (arXiv:1801.04268), Sect. 9.2, Nambu–Goto picture:
 
@@ -149,7 +149,7 @@ Domain walls, from Roshan & White 2024 (arXiv:2401.04388), Sect. IV.B, in signat
 ## Scalar-induced gravitational waves
 <!-- key: scalar-induced-gravitational-waves -->
 
-Second-order tensor modes sourced by first-order scalar perturbations, introduced for the radiation era by Ananda, Clarkson & Wands 2007 (arXiv:gr-qc/0612013) [src: abstract] and over "all observable wavelengths" by Baumann et al. 2007 (arXiv:hep-th/0703290) [src: abstract]; formulas below from the review of Domènech 2021 (arXiv:2109.01398), which uses the reduced Planck mass $M_{\rm pl}$ [src: Eq. 5.1]. The gauge dependence of second-order tensors is a question for `thcosmo-cosmological-perturbations` (planned); its essentials are in `approximations.md`. <!-- num: not a value -->
+Second-order tensor modes sourced by first-order scalar perturbations, introduced for the radiation era by Ananda, Clarkson & Wands 2007 (arXiv:gr-qc/0612013) [src: abstract] and over "all observable wavelengths" by Baumann et al. 2007 (arXiv:hep-th/0703290) [src: abstract]; formulas below from the review of Domènech 2021 (arXiv:2109.01398), which uses the reduced Planck mass $M_{\rm pl}$ [src: Eq. 5.1]. The gauge dependence of second-order tensors is a question for `thcosmo-cosmological-perturbations`; its essentials are in `approximations.md`. <!-- num: not a value -->
 
 - For an epoch of constant $w$ and $c_s$ after inflation, a peak entering during it and an instantaneous transition to radiation domination, for $k\gg k_{\rm rh}$: $\Omega_{\rm GW,rh}=\left(\frac{k}{k_{\rm rh}}\right)^{-2b}\int_{0}^{\infty}dv\int_{|1-v|}^{1+v}du\,{\cal T}(u,v,b,c_{s}){{\cal P}_{\cal R}(ku)}{{\cal P}_{\cal R}(kv)}\,,$ (arXiv:2109.01398) [src: Eq. 10.2], with $b=\frac{1-3w}{1+3w}\quad{\rm and}\quad y=1-\frac{1-c_{s}^{2}(u-v)^{2}}{2c_{s}^{2}uv}\,.$ [src: Eq. 10.5]; Eq. 10.3 gives the general transfer function and "is not valid for $c_{s}=0$" [src: Sect. 10.1, text after Eq. 10.5].
 - Radiation domination ($b=0$): ${\cal T}_{RD}(u,v,c_{s},w=1/3)=\frac{y^{2}}{3c_{s}^{4}}\left(\frac{4v^{2}-(1-u^{2}+v^{2})^{2}}{4u^{2}v^{2}}\right)^{2}\times\left\{\frac{\pi^{2}}{4}y^{2}\Theta[c_{s}(u+v)-1]+\left(1-\frac{1}{2}y\ln\left|\frac{1+y}{1-y}\right|\right)^{2}\right\}\,,$ (arXiv:2109.01398) [src: Eq. 10.6], which "recovers the result of Kohri and Terada [63] after taking into account all numerical factors in (2.7)" [src: Sect. 10.1.1, text after Eq. 10.6]; Kohri & Terada 2018 (arXiv:1804.08577) computed the universal integral analytically [src: abstract].

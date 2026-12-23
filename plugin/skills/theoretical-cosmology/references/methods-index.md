@@ -7,8 +7,9 @@ when one derives the method step by step. Anchor: the review or foundation
 paper on which the home section is built, as its domain cites it; the
 equations and places are in the home section, not here. First version at
 the first milestone (plan v2, stage 4); completed for the seventeen built
-domains after W4 and W5. `thcosmo-tensions-model-building` and
-`thcosmo-theory-codes` are not built: a method whose only home would be
+domains after W4 and W5. The tension and
+model-comparison metrics of `thcosmo-tensions-model-building` are not listed
+yet. `thcosmo-theory-codes` is not built: a method whose only home would be
 there is marked "not built".
 
 Snapshot: 2026-11-02; completed 2026-12-17, last two domains 2026-12-23

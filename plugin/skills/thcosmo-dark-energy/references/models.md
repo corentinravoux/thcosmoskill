@@ -106,7 +106,7 @@ Snapshot: 2026-11-03
 ## Early dark energy
 <!-- key: early-dark-energy -->
 
-Status as an H0 solution: `thcosmo-tensions-model-building` (planned). The cards give the theory and the consistency issues.
+Status as an H0 solution: `thcosmo-tensions-model-building`. The cards give the theory and the consistency issues.
 
 ### Axion-like early dark energy
 <!-- key: axion-like-early-dark-energy -->

@@ -160,7 +160,7 @@ Effective mass and abundance used in cosmological fits:
 ## Neutrino asymmetries, $N_{\rm eff}$ and BBN
 <!-- key: neutrino-asymmetries-n-rm-eff-and-bbn -->
 
-The BBN calculation itself belongs to `thcosmo-thermal-history` (planned); only what the $N_{\rm eff}$ question needs is given here. <!-- num: not a value -->
+The BBN calculation itself belongs to `thcosmo-thermal-history`; only what the $N_{\rm eff}$ question needs is given here. <!-- num: not a value -->
 
 - If neutrinos are at equilibrium at the freeze-out of the weak reactions listed before Eq. 14, at $T_{\gamma,\mathrm{FO}}\sim 0.8$ MeV (arXiv:2405.06509) [src: Sect. II.C, inline, text before Eq. 14], with degeneracy parameters $\xi_{\alpha}^{\mathrm{BBN}}$, the electron (anti)neutrino chemical potential modifies the equilibrium ratio as $\frac{n_{n}}{n_{p}}=\left.\frac{n_{n}}{n_{p}}\right\rvert_{\xi_{e}=0}\times e^{-\xi_{e}^{\mathrm{BBN}}}\,.$ (Froustey & Pitrou 2024, arXiv:2405.06509) [src: Eq. 14].
 - The extra energy density gives $\Delta N_{\mathrm{eff}}=\sum_{\alpha=e,\mu,\tau}{\left[\frac{30}{7}\left(\frac{\xi_{\alpha}^{\mathrm{BBN}}}{\pi}\right)^{2}+\frac{15}{7}\left(\frac{\xi_{\alpha}^{\mathrm{BBN}}}{\pi}\right)^{4}\right]}\,.$ (arXiv:2405.06509) [src: Eq. 15]. The formula "does not take into account a possible reheating", which is valid "if we assume that all initial asymmetries are equal, which is virtually the only case when this formula can be applied anyway" [src: Sect. II.C, text after Eq. 15]. The "so-called 'clock effect'" of the higher expansion rate (credited there to its Refs. [68–70]) scales as $(\xi_{\alpha}^{\mathrm{BBN}})^{2}$ and "is very small and is hidden by the changes given in Eq. (14)" [src: Sect. II.C, text after Eq. 15].

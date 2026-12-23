@@ -12,8 +12,8 @@ differ, the domain file is right. **Verify before citing**: re-read the
 paper at the place named before a number or a quotation enters a
 manuscript. Measured values belong to the observational suite (cosmoskill);
 they appear here only where a model's status depends on them.
-`thcosmo-tensions-model-building` and `thcosmo-theory-codes` are not built:
-the suite has no digest for them.
+`thcosmo-tensions-model-building` is not digested here yet: read its
+`SKILL.md`. `thcosmo-theory-codes` is not built.
 
 Snapshot: 2026-12-17; last two domains 2026-12-23
 
