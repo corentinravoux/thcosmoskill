@@ -1,6 +1,6 @@
 # Models of cosmological gravitational-wave sources
 
-Scope: the source landscape of cosmological stochastic gravitational-wave backgrounds, one card per model or class, chosen by literature weight in the reviews of Caprini & Figueroa (arXiv:1801.04268), Roshan & White (arXiv:2401.04388) and Domènech (arXiv:2109.01398) and in the 2025–2026 literature; formalism in `formalism.md`, model-independent results in `results.md`. The dynamics of the transitions and the evolution of defect networks belong to `thcosmo-baryogenesis-phase-transitions` and `thcosmo-pbh-defects` (both planned); measured backgrounds belong to cosmoskill `cosmo-early-universe-exotica`.
+Scope: the source landscape of cosmological stochastic gravitational-wave backgrounds, one card per model or class, chosen by literature weight in the reviews of Caprini & Figueroa (arXiv:1801.04268), Roshan & White (arXiv:2401.04388) and Domènech (arXiv:2109.01398) and in the 2025–2026 literature; formalism in `formalism.md`, model-independent results in `results.md`. The dynamics of the transitions and the evolution of defect networks belong to `thcosmo-baryogenesis-phase-transitions` and `thcosmo-pbh-defects`; measured backgrounds belong to cosmoskill `cosmo-early-universe-exotica`.
 
 Snapshot: 2026-11-12
 
