@@ -86,7 +86,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; approximations 5k; formalism 18k; models 6k; open 4k; results 4k; deep/excursion-set-reionisation-and-photon-conservation 13k; deep/forest-bias-and-one-loop-eft 14k; deep/lyman-alpha-coupling-and-heating 15k.
+Sizes, in thousands of tokens: L1 5k; approximations 5k; formalism 18k; models 6k; open 4k; results 4k; deep/excursion-set-reionisation-and-photon-conservation 13k; deep/forest-bias-and-one-loop-eft 15k; deep/lyman-alpha-coupling-and-heating 15k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 
