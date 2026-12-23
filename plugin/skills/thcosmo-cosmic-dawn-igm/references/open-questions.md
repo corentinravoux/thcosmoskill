@@ -33,14 +33,14 @@ Snapshot: 2026-12-23
 - **For new physics.** The reported amplitude requires "either colder than expected gas, or an excess radio background" if confirmed (Fialkov & Barkana 2019, arXiv:1902.02438) [src: abstract]. Dark-matter cooling is in `thcosmo-dark-matter-models`.
 - **Against.** SARAS 3 rejects the best-fitting profile with 95.3 % confidence and suggests that it "is not evidence for new astrophysics or non-standard cosmology" (Singh et al. 2022, arXiv:2112.06778) [src: abstract].
 - **2026.** The EDGES analysis pipeline and raw data are now public for scrutiny (Murray et al., arXiv:2605.16643) [src: abstract]. Cosmic-ray heating cannot produce the flattened trough without efficiencies "over two orders of magnitude above the local ones" (Pagano et al., arXiv:2611.15858) [src: abstract].
-- **What decides it.** Independent spectra; and, as a **forecast**, the 21 cm optical depth imprinted on CMB anisotropies, which depends on the spin temperature alone: a compact array of 55 × 55 dishes of 6 m observing for 4000 hours would establish an EDGES-like optical depth at 4.2σ (Fronenberg et al. 2026, arXiv:2610.40300) [src: abstract]. The effect itself is proposed by Holder et al. 2026, "a few percent around 100 MHz" (arXiv:2605.22934) [src: abstract].
+- **What decides it.** Independent spectra; and, as a **forecast**, the 21 cm optical depth imprinted on CMB anisotropies, which depends on the spin temperature alone: a compact array of 55 × 55 dishes of 6 m observing for 4000 hours would establish an EDGES-like optical depth at 4.2σ (Fronenberg 2026, arXiv:2610.40300) [src: abstract]. The effect itself is proposed by Holder et al. 2026, "a few percent around 100 MHz" (arXiv:2605.22934) [src: abstract].
 
 ## Photon budget and clumping
 <!-- key: photon-budget-and-clumping -->
 
 - **Too many photons?** Muñoz et al. 2024: galaxies observed down to $M_{\rm UV}<-15$, with JWST-inferred efficiencies, "would end" reionisation "too early" (arXiv:2404.07250) [src: abstract].
 - **More sinks.** Davies et al. 2021 derive $6.1^{+11}_{-2.4}$ photons per baryon from a short mean free path at $z=6$ combined with the dark-pixel fraction (arXiv:2105.10518) [src: abstract]; Davies et al. 2024 find C ≈ 12 (arXiv:2406.18186) [src: abstract]. Austin et al. 2025 need a recombination-weighted $C=6.2^{+4.1}_{-2.1}$ at z ≃ 6, with the luminosity function extrapolated to $M_{\rm UV}=-13.5$, and say that this "resolves the ionizing photon budget crisis" (arXiv:2512.10839) [src: abstract].
-- **Against strong clumping.** Radiation-hydrodynamics gives a relaxed value near 3 (arXiv:2002.02467) [src: abstract] and Oku et al. find C ~ 3 at $z=6$ (arXiv:2511.09364) [src: abstract]. Gaikwad et al. 2026 revise the mean free path upward by modelling patchy reionisation and the quasar proximity effect, which supports early onset "without invoking excessive IGM clumping" (arXiv:2612.02601) [src: abstract].
+- **Against strong clumping.** Radiation-hydrodynamics gives a relaxed value near 3 (arXiv:2002.02467) [src: abstract] and Oku & Cen find C ~ 3 at $z=6$ (arXiv:2511.09364) [src: abstract]. Gaikwad et al. 2026 revise the mean free path upward by modelling patchy reionisation and the quasar proximity effect, which supports early onset "without invoking excessive IGM clumping" (arXiv:2612.02601) [src: abstract].
 - `[der]` The factors compared here have different definitions (fixed Case B coefficient, recombination-weighted, density only), so part of the spread is definitional; see `formalism.md`.
 - **What decides it.** Mean-free-path measurements that model the same patchy medium, and simulations that resolve unrelaxed gas and report clumping with a stated definition.
 
@@ -50,13 +50,13 @@ Snapshot: 2026-12-23
 - A late end, z ≈ 5.3, reproduces the opacity scatter if the emissivity peaks near z ~ 6.8 and falls (Kulkarni et al. 2019, arXiv:1809.06374) [src: abstract]. A self-consistent background with a fluctuating mean free path "significantly improves agreement" at z ~ 5.6 as well (Davies & Furlanetto 2016, arXiv:1509.07131) [src: abstract].
 - The origin of the decline is unsettled: D'Aloisio et al. 2026 favour evolution of the escape fraction over suppression of star formation by photoheating (arXiv:2611.38158) [src: abstract].
 - Codes disagree: CROC and Thesan give different photoionisation-rate power spectra at the same neutral fraction, and small-scale differences "remain partially unexplained" (Gnedin 2025, arXiv:2504.10571) [src: abstract].
-- Lyα correlations beyond 200 cMpc at $z=6$ challenge large-volume simulations; Sarkar et al. 2026 find the observed correlation length driven disproportionately by a rare pair of highly transmissive sightlines and reconcile it with models through cosmic variance (arXiv:2606.08368) [src: abstract].
+- Lyα correlations beyond 200 cMpc at $z=6$ challenge large-volume simulations; Sarkar & Choudhury 2026 find the observed correlation length driven disproportionately by a rare pair of highly transmissive sightlines and reconcile it with models through cosmic variance (arXiv:2606.08368) [src: abstract].
 
 ## Did helium reionise early?
 <!-- key: did-helium-reionise-early -->
 
 - JWST finds many faint active nuclei at $z\gtrsim4$. Cain et al. 2026 find a highly super-Eddington majority of "Little Blue Dots" disfavoured, provided that helium reionisation ends no earlier than z ≈ 3 (arXiv:2608.28745) [src: abstract]. Iršič et al. 2026 exclude at 2σ a contribution of faint quasars with $M_{\rm UV}>-21.6$ if their spectra are hard enough to raise the He III regions by $2\times10^4$ K or more (arXiv:2609.16992) [src: abstract].
-- **What decides it.** The extreme-ultraviolet spectra and escape fractions of these objects; and, as a **forecast**, kinetic Sunyaev–Zel'dovich cross-correlations, signal-to-noise ratio about 2.5 for VRO with SO and 10 for MegaMapper with CMB-HD in an optimistic model with negligible foreground residuals (Madden et al. 2026, arXiv:2612.25803) [src: abstract].
+- **What decides it.** The extreme-ultraviolet spectra and escape fractions of these objects; and, as a **forecast**, kinetic Sunyaev–Zel'dovich cross-correlations, signal-to-noise ratio about 2.5 for VRO with SO and 10 for MegaMapper with CMB-HD in an optimistic model with negligible foreground residuals (Madden & Smith 2026, arXiv:2612.25803) [src: abstract].
 
 ## Modelling the forest for cosmology
 <!-- key: modelling-the-forest-for-cosmology -->

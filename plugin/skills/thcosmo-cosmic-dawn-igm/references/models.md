@@ -114,7 +114,7 @@ Statuses quote published verdicts only. Measured spectra, limits and histories a
 - **Parameters:** the ionising efficiency $\zeta$, and the minimum halo mass through the collapsed fraction (arXiv:1807.00836) [src: Sect. 4.1, first paragraph; Sect. 2]; an extended version with inhomogeneous recombination, radiative feedback and the thermal evolution has "five free parameters" (Maity & Choudhury 2022, arXiv:2204.05268) [src: abstract].
 - **Predictions:** "a resolution-independent value of" the H I bias (arXiv:1807.00836) [src: abstract].
 - **Consistency:** none found.
-- **Observational status:** the default extended models "prefer a late end of reionization" at $z$ ≲ 6 (arXiv:2204.05268) [src: abstract]; the fiducial ensemble gives shorter Lyα opacity correlations than the extended XQR-30 sample at $z=6$, but 17.5 % of the single realisations reproduce the signal (Sarkar et al. 2026, arXiv:2606.08368) [src: abstract].
+- **Observational status:** the default extended models "prefer a late end of reionization" at $z$ ≲ 6 (arXiv:2204.05268) [src: abstract]; the fiducial ensemble gives shorter Lyα opacity correlations than the extended XQR-30 sample at $z=6$, but 17.5 % of the single realisations reproduce the signal (Sarkar & Choudhury 2026, arXiv:2606.08368) [src: abstract].
 - **Status date:** 2026-12-23
 
 ### Abundance matching of reionisation redshift (AMBER)
