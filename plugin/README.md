@@ -8,7 +8,8 @@ Ask Claude about a model, a derivation, a convention or a theoretical
 result, and the skills give it the governing equations with the paper and
 equation number that fix each one, the model landscape, the range of
 validity of each approximation, and which statements in circulation are out
-of date. Base release 0.1.0: the domain skills are planned, not yet built.
+of date. Seventeen domain skills are built; the hub says which topics have
+none yet.
 
 ## How it answers
 

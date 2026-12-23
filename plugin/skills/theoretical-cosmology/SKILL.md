@@ -15,9 +15,9 @@ Version 0.6.0 <!-- num: not a value -->: the hub and seventeen domain skills are
 `thcosmo-neutrinos-light-relics`, `thcosmo-cosmological-gravitational-waves`,
 `thcosmo-baryogenesis-phase-transitions`, `thcosmo-pbh-defects`,
 `thcosmo-cosmological-perturbations`, `thcosmo-nonlinear-structure`,
-`thcosmo-relativistic-cosmology` and `thcosmo-fundamental-theory` (all with
-dossiers), `thcosmo-thermal-history`, `thcosmo-cmb-physics` and
-`thcosmo-cosmic-dawn-igm` (no dossiers yet); the others
+`thcosmo-relativistic-cosmology`, `thcosmo-fundamental-theory` and
+`thcosmo-cosmic-dawn-igm` (all with dossiers), `thcosmo-thermal-history` and
+`thcosmo-cmb-physics` (no dossiers yet); the others
 are planned, in the order of the build plan (in the maintainers' archive). Until a domain is built, say that the suite holds no material on
 it, answer from general knowledge only if the asker accepts that, label such
 an answer as unsourced, and never present it as coming from the suite.
@@ -48,7 +48,7 @@ map; its content supersedes this hub.
 | Spherical and ellipsoidal collapse, excursion sets, mass-function theory, halo model, Vlasov–Poisson and N-body theory, wave dark-matter dynamics, baryonic effects on the matter power spectrum | `thcosmo-nonlinear-structure` | built (W4) |
 | Relativistic effects in observables, light propagation and the lensing formalism, backreaction and averaging, inhomogeneous exact solutions, numerical relativity and relativistic N-body | `thcosmo-relativistic-cosmology` | built (W4) |
 | String cosmology, moduli, de Sitter constructions, swampland conjectures, trans-Planckian questions, quantum cosmology, holography, alternatives to inflation (bounces, ekpyrosis, emergent) | `thcosmo-fundamental-theory` | built (W5) |
-| IGM thermal state, Lyα forest theory, 21 cm brightness temperature, reionisation modelling | `thcosmo-cosmic-dawn-igm` | built (W5) |
+| IGM thermal state, Lyα forest theory, 21 cm brightness temperature, 21 cm forest, Population III stars and their feedback, reionisation modelling | `thcosmo-cosmic-dawn-igm` | built (W5) |
 | Theory codes: Boltzmann solvers and their forks, perturbation-theory codes, inflation solvers, phase-transition and BBN codes, relativistic and modified-gravity N-body (built only if the evaluation asks for it) | `thcosmo-theory-codes` | conditional |
 | Theory responses to tensions and anomalies (H0, S8, DESI dark energy, neutrino mass, lensing amplitude): which models survive which data, by whom, and on what grounds | `thcosmo-tensions-model-building` | planned (last) |
 
@@ -174,7 +174,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; adapters 3k; conventions 13k; field-state-2026 8k; methods-index 7k; review-checklists 5k; review-rubric 9k; stale-claims 18k; suite-conventions 4k.
+Sizes, in thousands of tokens: L1 5k; adapters 3k; conventions 13k; field-state-2026 9k; methods-index 9k; review-checklists 6k; review-rubric 11k; stale-claims 23k; suite-conventions 4k.
 
 Not swept for newer papers since the snapshot of the suite.
 

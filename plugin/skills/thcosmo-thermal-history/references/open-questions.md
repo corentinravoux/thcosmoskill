@@ -44,7 +44,7 @@ Snapshot: 2026-12-03
 <!-- key: dark-ages -->
 
 - **Early ionisation burst.** Weiner et al. 2026 find "a preference of approximately $\sim 2-2.5σ$" for a redshift-localised contribution to τ, with the preferred era "somewhat discrepant depending on the higher-$\ell$ reprocessing used" (arXiv:2610.12552) [src: abstract, inline]; no reply found in this run. "If such a source is present at $40\lesssim z\lesssim150$, LiteBIRD should be able to detect it" (**forecast**) [src: abstract, inline].
-- **Measurement prospects.** For dark-ages 21 cm power spectra, foreground avoidance techniques end up "typically losing an order of magnitude of sensitivity", so "some level of foreground subtraction will be necessary to enable dark ages 21 cm cosmology with experiments of the scale believed to be achievable in the near term" (Pober & Smith 2025, arXiv:2507.22993) [src: abstract]. The 21 cm theory is in `thcosmo-cosmic-dawn-igm` (not built).
+- **Measurement prospects.** For dark-ages 21 cm power spectra, foreground avoidance techniques end up "typically losing an order of magnitude of sensitivity", so "some level of foreground subtraction will be necessary to enable dark ages 21 cm cosmology with experiments of the scale believed to be achievable in the near term" (Pober & Smith 2025, arXiv:2507.22993) [src: abstract]. The 21 cm theory is in `thcosmo-cosmic-dawn-igm`.
 
 ## Standard-Model thermodynamics
 <!-- key: standard-model-thermodynamics -->

@@ -6,12 +6,12 @@ others point to it. Home: `skill/file#key`, with the dossier of `deep/`
 when one derives the method step by step. Anchor: the review or foundation
 paper on which the home section is built, as its domain cites it; the
 equations and places are in the home section, not here. First version at
-the first milestone (plan v2, stage 4); completed for the fifteen built
-domains after W4. `thcosmo-fundamental-theory`, `thcosmo-cosmic-dawn-igm`
-and `thcosmo-theory-codes` are not built: a method whose only home would be
+the first milestone (plan v2, stage 4); completed for the seventeen built
+domains after W4 and W5. `thcosmo-tensions-model-building` and
+`thcosmo-theory-codes` are not built: a method whose only home would be
 there is marked "not built".
 
-Snapshot: 2026-11-02; completed 2026-12-17
+Snapshot: 2026-11-02; completed 2026-12-17, last two domains 2026-12-23
 
 ## Field theory in cosmological backgrounds
 <!-- key: field-theory-in-cosmological-backgrounds -->
@@ -38,7 +38,21 @@ Snapshot: 2026-11-02; completed 2026-12-17
 | Screening mechanisms (chameleon, symmetron, k-mouflage, Vainshtein) | `thcosmo-modified-gravity/formalism#screening-mechanisms`; dossier `deep/screening-mechanisms` | Joyce et al. 2014, arXiv:1407.0059 |
 | Tensor propagation in modified gravity (speed, friction, graviton decay) | `thcosmo-modified-gravity/formalism#the-tensor-sector`; dossier `deep/speed-of-tensors-constraints`; on cosmological backgrounds: `thcosmo-cosmological-gravitational-waves/formalism#propagation-on-cosmological-backgrounds-and-in` | Ezquiaga & Zumalacárregui 2018, arXiv:1807.09241 |
 | Finite-temperature effective potential, daisy resummation, 3d EFT | `thcosmo-baryogenesis-phase-transitions/formalism#finite-temperature-effective-potential` | Athron et al. 2023, arXiv:2305.02357 |
-| Fundamental-theory methods (string compactifications, swampland, quantum cosmology) | not built (`thcosmo-fundamental-theory`) | — |
+
+## Quantum gravity and string-theory methods
+<!-- key: quantum-gravity-and-string-theory-methods -->
+
+| Method | Home | Anchor |
+|---|---|---|
+| Moduli stabilisation in type IIB flux compactifications (KKLT, LVS, uplift) and its control | `thcosmo-fundamental-theory/formalism#moduli-stabilisation-in-type-iib-flux`; control: `approximations#controlled-expansions-in-string`; dossier `deep/kklt-de-sitter-control` | Baumann & McAllister 2014, arXiv:1404.2601; Kachru et al. 2003, arXiv:hep-th/0301240 |
+| Swampland conjectures (weak gravity, distance, de Sitter) | `thcosmo-fundamental-theory/formalism#swampland-conjectures`; regime: `approximations#swampland-statements-regime-of-validity`; no-go theorems and slope bounds: dossier `deep/kklt-de-sitter-control#part-d-classical-no-go-theorems-and-the-slope` | van Beest et al. 2021, arXiv:2102.01111 |
+| Trans-Planckian censorship bounds | `thcosmo-fundamental-theory/formalism#trans-planckian-censorship` | Bedroya & Vafa 2019, arXiv:1909.11063 |
+| String inflation (eta problem, brane–antibrane potential, DBI) | `thcosmo-fundamental-theory/formalism#string-inflation`; cards `models#string-inflation` | Baumann & McAllister 2014, arXiv:1404.2601 |
+| String quintessence, critical slope and asymptotic acceleration | `thcosmo-fundamental-theory/formalism#string-quintessence-and-asymptotic-acceleration` | Andriot 2026, arXiv:2603.25797 |
+| Wheeler–DeWitt equation, no-boundary and tunnelling states, Picard–Lefschetz contours | `thcosmo-fundamental-theory/formalism#quantum-cosmology-wheeler-dewitt-and-the-no`; dossier `deep/no-boundary-and-tunnelling` | Lehners 2023, arXiv:2303.08802 |
+| Loop quantum cosmology and its effective equation | `thcosmo-fundamental-theory/formalism#loop-quantum-cosmology`; validity: `approximations#lqc-effective-equations` | Ashtekar et al. 2026, arXiv:2612.10143 |
+| Cosmological holography (dS/CFT, holographic cosmology) | `thcosmo-fundamental-theory/formalism#cosmological-holography`; correlators in de Sitter: `thcosmo-primordial-correlators/formalism#qft-in-de-sitter-and-infrared-effects` | McFadden & Skenderis 2009, arXiv:0907.5542; Flauger et al. 2022, arXiv:2203.07629 |
+| Bounces, ekpyrosis and string gas; null energy condition and stability | `thcosmo-fundamental-theory/formalism#bounces-ekpyrosis-and-emergent-scenarios`; dossier `deep/bounces-and-the-null-energy-condition` | Brandenberger & Peter 2016, arXiv:1603.05834; Kobayashi 2016, arXiv:1606.05831 |
 
 ## Relativistic perturbations and Boltzmann methods
 <!-- key: relativistic-perturbations-and-boltzmann-methods -->
@@ -140,7 +154,25 @@ Snapshot: 2026-11-02; completed 2026-12-17
 | ISW and moving-lens effects | `thcosmo-cmb-physics/formalism#integrated-sachs-wolfe-and-moving-lens-effects` | Nishizawa 2014, arXiv:1404.5102 |
 | Sunyaev–Zeldovich effects, relativistic corrections | `thcosmo-cmb-physics/formalism#sunyaev-zeldovich-effects` | Bianchini & Maniyar 2025, arXiv:2501.13913; Itoh, Kohyama & Nozawa 1997, arXiv:astro-ph/9712289 |
 | CMB lensing (remapping, lensed spectra, reconstruction) | `thcosmo-cmb-physics/formalism#cmb-lensing` | Lewis & Challinor 2006, arXiv:astro-ph/0601594 |
-| IGM, Lyα forest and 21 cm theory | not built (`thcosmo-cosmic-dawn-igm`) | — |
+
+## Intergalactic medium and 21 cm methods
+<!-- key: intergalactic-medium-and-21-cm-methods -->
+
+| Method | Home | Anchor |
+|---|---|---|
+| Ionisation equilibrium, photoheating and the temperature–density relation | `thcosmo-cosmic-dawn-igm/formalism#ionisation-equilibrium-and-thermal-evolution-of`, `#temperature-density-relation` | Hui & Gnedin 1996, arXiv:astro-ph/9612232; McQuinn & Upton Sanderbeck 2015, arXiv:1505.07875 |
+| Pressure smoothing and the filtering scale | `thcosmo-cosmic-dawn-igm/formalism#pressure-smoothing` | Gnedin & Hui 1997, arXiv:astro-ph/9706219 |
+| Gunn–Peterson opacity and the damping wing | `thcosmo-cosmic-dawn-igm/formalism#gunn-peterson-opacity-and-the-damping-wing` | Miralda-Escudé 1997, arXiv:astro-ph/9708253 |
+| Fluctuating Gunn–Peterson approximation and the forest bias | `thcosmo-cosmic-dawn-igm/formalism#lyalpha-forest-fluctuating-gunn-peterson`; validity: `approximations#local-transformation-biases-of-the-forest` | Croft et al. 1997, arXiv:astro-ph/9708018; Seljak 2012, arXiv:1201.0594 |
+| Effective field theory of the Lyα forest, 3D to 1D power | `thcosmo-cosmic-dawn-igm/formalism#lyalpha-forest-in-effective-field-theory`; dossier `deep/forest-bias-and-one-loop-eft` | Ivanov 2023, arXiv:2309.10133 |
+| Ultraviolet background and its fluctuations | `thcosmo-cosmic-dawn-igm/formalism#ultraviolet-background-and-its-fluctuations` | Gnedin & Madau 2022, arXiv:2208.02260; Gontcho A Gontcho et al. 2014, arXiv:1404.7425 |
+| 21 cm brightness, spin temperature and the Wouthuysen–Field coupling | `thcosmo-cosmic-dawn-igm/formalism#cm-brightness-temperature-and-spin-temperature`; dossier `deep/lyman-alpha-coupling-and-heating` | Furlanetto, Oh & Briggs 2006, arXiv:astro-ph/0608032; Hirata 2005, arXiv:astro-ph/0507102 |
+| Lyα and X-ray backgrounds, heating and the global signal | `thcosmo-cosmic-dawn-igm/formalism#lyalpha-and-x-ray-backgrounds-heating-and-the`; dossier `deep/lyman-alpha-coupling-and-heating` | Pritchard & Loeb 2011, arXiv:1109.6012 |
+| Minimum halo mass for Population III stars (Lyman–Werner feedback, streaming) | `thcosmo-cosmic-dawn-igm/formalism#minimum-halo-mass-for-population-iii-stars` | Kulkarni, Visbal & Bryan 2020, arXiv:2010.04169 |
+| 21 cm power spectrum, redshift-space distortions and bias expansion | `thcosmo-cosmic-dawn-igm/formalism#cm-power-spectrum-and-redshift-space-distortions`; validity: `approximations#perturbative-21-cm-bias-expansion` | Barkana & Loeb 2004, arXiv:astro-ph/0409572; McQuinn & D'Aloisio 2018, arXiv:1806.08372 |
+| 21 cm forest and minihalos | `thcosmo-cosmic-dawn-igm/formalism#cm-forest-and-minihalos`; validity: `approximations#real-space-21-cm-forest`, `#static-isothermal-minihalos-above-a-jeans-mass` | Furlanetto & Loeb 2002, arXiv:astro-ph/0206308 |
+| Filling-factor equation, clumping and sinks | `thcosmo-cosmic-dawn-igm/formalism#reionisation-equation-clumping-and-sinks` | Madau, Haardt & Rees 1998, arXiv:astro-ph/9809058; Gnedin & Madau 2022, arXiv:2208.02260 |
+| Excursion-set bubbles, semi-numerical codes and photon conservation | `thcosmo-cosmic-dawn-igm/formalism#bubble-models-excursion-sets-and-semi-numerical`; dossier `deep/excursion-set-reionisation-and-photon-conservation` | Furlanetto, Zaldarriaga & Hernquist 2004, arXiv:astro-ph/0403697; Choudhury & Paranjape 2018, arXiv:1807.00836 |
 
 ## Numerical methods
 <!-- key: numerical-methods -->

@@ -61,7 +61,7 @@ Snapshot: 2026-12-08
 <!-- key: newtonian-gravity-in-simulations -->
 
 - **Assumes:** weak-field, non-relativistic limit and sub-horizon scales; the Poisson equation "is however a priori invalid on super-horizon scales", and "If a simulation is initialised with density perturbations in the synchronous gauge and other quantities are interpreted in the Newtonian gauge, then the Poisson equation consistently links the two" (arXiv:2112.05165) [src: Sect. 2.3, text after Eq. 12].
-- **Cite:** Angulo & Hahn (arXiv:2112.05165, Sects. 2.2–2.4); relativistic simulations belong to `thcosmo-relativistic-cosmology` (not built).
+- **Cite:** Angulo & Hahn (arXiv:2112.05165, Sects. 2.2–2.4); relativistic simulations belong to `thcosmo-relativistic-cosmology`.
 
 ## Fluid (Madelung) description of wave dark matter
 <!-- key: fluid-madelung-description-of-wave-dark-matter -->

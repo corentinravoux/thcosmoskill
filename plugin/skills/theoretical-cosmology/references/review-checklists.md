@@ -6,10 +6,10 @@ domains, condensed from the "Checks a referee makes" of each domain
 Each list is a pointer, not the check itself: the conditions, the sizes and
 the papers are in the domain file named in bold. A list matches on topic; a
 finding needs the sentence that fails the check (`review-rubric.md`).
-`thcosmo-fundamental-theory` and `thcosmo-cosmic-dawn-igm` are not built:
+`thcosmo-tensions-model-building` and `thcosmo-theory-codes` are not built:
 the suite holds no checklist for them.
 
-Snapshot: 2026-10-30; lists written 2026-12-17 from the fifteen built domains
+Snapshot: 2026-10-30; lists written 2026-12-17, those of the last two of the seventeen built domains 2026-12-23
 
 ## Early universe
 <!-- key: early-universe -->
@@ -61,6 +61,16 @@ Snapshot: 2026-10-30; lists written 2026-12-17 from the fifteen built domains
 - strings: Nambu–Goto or field theory, loop model, $f_{\rm NG}$, intercommutation probability, $\sqrt\kappa$ for metastable strings; walls: area parameter, bias mechanism, $C_{\rm ann}$
 - clustering: no small-separation extrapolation of the large-separation correlation; global defects: σ-model or field theory and the extrapolation in $\log(m_r/H)$
 - GW spectra taken from `thcosmo-cosmological-gravitational-waves`, not rederived
+
+**Fundamental theory** (`thcosmo-fundamental-theory/approximations#referee-checklist`)
+- regime of each string-theory claim: order in α′ and $g_s$, value of $g_sM$ or of the volume, parametric control or not (arXiv:1404.2601, Sect. 3.3.3; arXiv:2612.06295)
+- de Sitter construction: every modulus stabilised, two-step procedure justified, uplift backreaction and anti-brane bound addressed (arXiv:1707.08678; arXiv:1908.04788; arXiv:2612.25294)
+- swampland argument: which conjecture (original, refined, strong, asymptotic, TCC), which constant, which regime; not cited as a theorem (arXiv:1810.05506; arXiv:2603.25797, Sect. 2.4)
+- string inflation: the checklist of arXiv:1404.2601, Sect. 4.6, with the corrections to the inflaton potential from every moduli-stabilising effect
+- quantum cosmology: contour, lapse range and normalisation stated (arXiv:1703.02076; arXiv:1705.05340; arXiv:2602.02682)
+- LQC: assumptions on the state behind the effective equation; quantisation scheme of the perturbations named (arXiv:2612.10143, Sects. 2.2, 5.3)
+- bounce: how the NEC is violated, stability of the violating sector, anisotropy and curvature through contraction (arXiv:1603.05834, Sects. V.G, VI)
+- observational verdicts with dataset and pivot; measured values from cosmoskill, not from theory papers
 
 ## Dark sector
 <!-- key: dark-sector -->
@@ -136,6 +146,17 @@ Snapshot: 2026-10-30; lists written 2026-12-17 from the fifteen built domains
 - backreaction: averaging hypersurface, domain and light-cone map; no global backreaction from periodic Newtonian boxes (arXiv:1112.5335)
 - inhomogeneous exact models: observer position, bang time, kSZ and CMB constraints (arXiv:1108.2222; arXiv:1009.3967)
 - relativistic simulations: weak-field or fluid approach and its limits, gauge of the outputs, Newtonian comparison (arXiv:1604.06065; arXiv:1711.06681; arXiv:2003.08014); second-order counts: terms kept and expansion convention
+
+**Cosmic dawn and the intergalactic medium** (`thcosmo-cosmic-dawn-igm/approximations#referee-checklist`)
+- temperature–density relation applied after, not during, H I or He II reionisation (arXiv:1807.09282; arXiv:0807.2799); smoothing scale varied independently of the instantaneous temperature (arXiv:astro-ph/9706219)
+- forest bias of the transmitted flux or of its contrast; sign of the velocity bias consistent with the definition of η (arXiv:1201.0594; arXiv:2309.10133)
+- background and temperature fluctuations included when forest scales exceed the mean free path (arXiv:1404.7425)
+- Lyα heating: diffusion approximation or full transfer (arXiv:2607.03400); a CMB heating term added that Meiksin 2021 argues cancels (arXiv:2105.14516)
+- 21 cm model with Lyα scattering in the wings (arXiv:2101.01777; arXiv:2601.14360)
+- escape fraction and clumping factor with the same boundary between IGM and galaxies (arXiv:2208.02260, Sect. 5.1); clumping weighted by the recombination coefficient or not, and at which temperature (arXiv:2606.18382)
+- semi-numerical code: photon-conserving, or corrected (arXiv:2112.05184); resolution dependence of the H I bias tested (arXiv:1807.00836)
+- 21 cm forest: peculiar velocities included (arXiv:2412.06879), minimum halo mass and its definition stated, heating varied together with the dark-matter model (arXiv:2307.04130)
+- filling factor $Q$ compared with a mass-weighted or a volume-weighted ionised fraction (arXiv:2004.07854)
 
 ## Foundations
 <!-- key: foundations -->

@@ -3,12 +3,12 @@
 Scope: what to look for when reviewing a theory chapter, paper or proposal
 section, and how to report it. The red flags and the calibration rule are the
 skeleton of the base release; the recurrent slips, each with the paper that
-corrects it, were added after W4 from the "Errors that recur" of the fifteen
-domain skills and the convention traps of their `approximations.md`. Each
-domain skill supersedes this list for its domain: follow the pointer before
+corrects it, were added after W4 and W5 from the "Errors that recur" of the
+seventeen domain skills and the convention traps of their `approximations.md`.
+Each domain skill supersedes this list for its domain: follow the pointer before
 reporting a slip.
 
-Snapshot: 2026-10-30; recurrent slips 2026-12-17
+Snapshot: 2026-10-30; recurrent slips 2026-12-17, last two domains 2026-12-23
 
 ## Red flags
 <!-- key: red-flags -->
@@ -252,3 +252,35 @@ Detail: `thcosmo-cmb-physics/skill#errors-that-recur`, `thcosmo-cmb-physics/appr
 - The cluster y of Bianchini & Maniyar (arXiv:2501.13913, Sect. 3.1.1, Eq. 16), which integrates $T_e$, used where Chluba's cosmological y (arXiv:2502.05188, Sect. 4.1, Eq. 17), which integrates $T_e-T_z$, is meant.
 - The non-relativistic tSZ spectrum used for hot clusters: one "has to go beyond the lowest orders" for $k_{\rm B}T_{\rm e}\gtrsim 5\,{\rm keV}$ (arXiv:2502.05188) [src: Sect. 3.2, inline, paragraph after Eq. 4].
 - The CMB τ treated as model independent, or the Planck low-ℓ τ as settled (`thcosmo-cmb-physics/open-questions`; arXiv:2504.16932, arXiv:2508.21069, arXiv:2607.26373).
+
+### Fundamental theory
+<!-- key: fundamental-theory -->
+
+Detail: `thcosmo-fundamental-theory/skill#errors-that-recur`, `thcosmo-fundamental-theory/approximations#convention-traps`.
+
+- The KKLT-type vacua of 2024 and 2026 called established: both papers present candidates "at leading order in the α′ and g_s expansions" (arXiv:2406.13751; arXiv:2612.06295) [src: abstracts].
+- The de Sitter conjecture said to exclude KKLT: its asymptotic version "does not constrain KKLT-like constructions [108] since those vacua are not at parametric control" (arXiv:2102.01111) [src: Sect. 9.1]. The TCC said to forbid de Sitter space: it "forbids long-lived meta-stable dS spaces, but allows sufficiently short-lived ones" (arXiv:1909.11063) [src: abstract].
+- A swampland conjecture used as a theorem or out of its regime: Ooguri et al. "provide evidence for the refined conjecture only in parametrically controlled regimes of string theory", though they find it "natural to conjecture that it holds more generally" (arXiv:1810.05506) [src: text after Eq. 3]; the constant $c=\sqrt{2}$ of the strong version holds, in 4d, for field-space asymptotics (arXiv:2603.25797) [src: Eq. 2.77 and text before it]. <!-- eq: notation -->
+- A no-go theorem quoted without its assumptions: the bound of Hertzberg et al. against inflation is for type IIA Calabi–Yau compactifications "with only standard NS-NS 3-form flux, R-R fluxes, D6-branes and O6-planes at large volume and small string coupling", and extra ingredients such as NS5-branes or geometric or non-geometric NS-NS fluxes evade the assumptions (arXiv:0711.2512) [src: abstract].
+- A no-boundary weight quoted without its lapse contour: in minisuperspace with a positive cosmological constant, one Lorentzian integral gives "precisely the inverse of the famous Hartle-Hawking result" (arXiv:1703.02076) [src: abstract], another recovers the standard no-boundary wave function "with its contour defined by Picard-Lefschetz theory" (arXiv:1705.05340) [src: abstract].
+- The LQC effective equation treated as an effective field theory: it "tracks the trajectory followed by the peak" of sharply peaked states, and "in LQC one does not integrate out ultraviolet modes beyond a cutoff" (arXiv:2612.10143) [src: Sect. 2.2].
+- The red tilt called unique to inflation: it "is naturally obtained in several bouncing models, in particular in string gas cosmology and in the matter bounce" (arXiv:1603.05834) [src: Sect. VI].
+- A bounce declared stable from its NEC-violating phase alone: in the examples based on the cubic Galileon action the singular behaviour comes "either shortly before or shortly after the NEC-violating phase" (arXiv:1609.01253) [src: Sect. 1].
+- The comoving curvature perturbation of the original, single-field ekpyrotic collapse taken as flat: with the gravitational back-reaction included, Lyth finds its spectrum during collapse "strongly scale-dependent with negligible magnitude" (arXiv:hep-ph/0106153) [src: abstract].
+- $\ell_s$ and $M_s$ moved between papers without checking the factors of 2π, or Baumann & McAllister cited with the equation numbers of the arXiv HTML instead of the printed ones (arXiv:1404.2601) [src: Notation and Conventions]. <!-- num: not a value -->
+
+### Cosmic dawn and the intergalactic medium
+<!-- key: cosmic-dawn-and-the-intergalactic-medium -->
+
+Detail: `thcosmo-cosmic-dawn-igm/skill#errors-that-recur`, `thcosmo-cosmic-dawn-igm/approximations#convention-traps`.
+
+- The slope of the temperature–density relation explained by adiabatic processes, or by photoheating balanced against adiabatic cooling, which McQuinn & Upton Sanderbeck say "gives the correct result from an incorrect insight" (arXiv:1505.07875) [src: Sect. 6].
+- The approximate damping-wing formula used far from resonance: for a source at $z=9$ the correction to the optical depth is about 20 % at $\Delta\lambda/\lambda=0.02$ and a factor of 2 at 0.06 (arXiv:astro-ph/9708253) [src: Sect. 2, text after Eq. 2].
+- A Gunn–Peterson trough taken as proof of a neutral medium: alone it "does not prove that a source is being observed behind neutral IGM" (arXiv:astro-ph/9708253) [src: Sect. 2, text after Eq. 2].
+- The −165 mK floor of the global signal quoted without its ingredients: standard astrophysical models with Lyα and CMB heating (arXiv:2101.01777) [src: abstract; Sect. 6], the CMB term being disputed (arXiv:2105.14516) [src: Sect. 2, text after Eq. 4].
+- Lyα recoil heating computed in the diffusion approximation without a caveat: for point continuum sources at $z=10$ in gas at 10 K it is "a factor 3.8 too large" (arXiv:2607.03400) [src: Sect. 3 (PDF v1)]. For the exponent of $S_\alpha$ see `stale-claims.md#errata-in-sources`.
+- The EDGES profile treated as an established signal: SARAS 3 rejects its best fit with 95.3 % confidence (arXiv:2112.06778) [src: abstract].
+- Clumping factors with different definitions compared, or combined with an escape fraction defined at another boundary: the two "are not independent" (arXiv:2208.02260) [src: Sect. 5.1, text after Eq. 36]; in the LUMINA simulation the density-only prescription overpredicts the instantaneous recombination rate by factors of 1.34 at $z\simeq8$ and 2.02 at $z\simeq5$ (arXiv:2606.18382) [src: abstract].
+- A small photon error taken to mean a small error on the large-scale 21 cm power: in conservative excursion-set implementations with cells of 5–10 $h^{-1}$cMpc the H I bias can be non-converged by as much as about 20–25 % with a photon non-conservation of only about 3–4 % (arXiv:1807.00836) [src: abstract].
+- A forest bias quoted without its field and its sign convention: the bias of $F/\bar{F}-1$ is that of $F$ divided by the mean flux (arXiv:1201.0594) [src: Sect. 2.4, text after Eq. 2.17 (PDF v1)], and the velocity-gradient variable η carries a minus sign in arXiv:1506.04519 (Eq. 2.2) and none in arXiv:2309.10133 (Eq. 3.5). <!-- eq: notation -->
+- A fitted minimum halo mass for Population III stars used outside the fluxes and streaming velocities it was calibrated on, where it can fall with increasing Lyman–Werner flux, "physically strange" (arXiv:2501.17540) [src: Sect. 3.2]; peculiar velocities left out of a 21 cm forest power spectrum used for dark matter (arXiv:2412.06879) [src: Appendix B].

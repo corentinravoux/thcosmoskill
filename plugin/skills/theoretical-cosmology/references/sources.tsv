@@ -30,3 +30,92 @@ Chan2012	1201.3614	v2	Chan	2012	Gravity and Large-Scale Non-local Bias	method
 Eggemeier2018	1812.03208	v2	Eggemeier	2018	Bias Loop Corrections to the Galaxy Bispectrum	method
 Blas2016	1605.02149	v2	Blas	2016	Time-Sliced Perturbation Theory II: Baryon Acoustic Oscillations and Infrared Resummation	method
 Simonovic2017	1708.08130	v1	Simonović	2017	Cosmological Perturbation Theory Using the FFTLog: Formalism and Connection to QFT Loop Integrals	method
+Hui1996	astro-ph/9612232	v1	Hui	1996	Equation of State of the Photoionized Intergalactic Medium	foundation
+Croft1997	astro-ph/9708018	v1	Croft	1997	Recovery of the Power Spectrum of Mass Fluctuations from Observations of the Lyman-alpha Forest	foundation
+Gnedin1997	astro-ph/9706219	v1	Gnedin	1997	Probing the Universe with the Lyman-alpha Forest: I. Hydrodynamics of the Low Density IGM	foundation
+MiraldaEscude1997	astro-ph/9708253	v1	Miralda-Escude	1997	Reionization of the Intergalactic Medium and the Damping Wing of the Gunn-Peterson Trough	foundation
+Madau1998	astro-ph/9809058	v1	Madau	1998	Radiative Transfer in a Clumpy Universe: III. The Nature of Cosmological Ionizing Sources	foundation
+MiraldaEscude1998	astro-ph/9812306	v2	Miralda-Escude	1998	Reionization of the Inhomogeneous Universe	foundation
+Lyth2001	hep-ph/0106153	v3	Lyth	2001	The primordial curvature perturbation in the ekpyrotic Universe	critique
+Furlanetto2002	astro-ph/0206308	v2	Furlanetto	2002	The 21 cm Forest: Radio Absorption Spectra as Probes of Minihalos Before Reionization	foundation
+Chen2003	astro-ph/0303395	v3	Chen	2003	The Spin-Kinetic Temperature Coupling and the Heating Rate due to Lyman Alpha Scattering before Reionization: Predictions for 21cm Emission and Absorption	results
+Kachru2003	hep-th/0301240	v2	Kachru	2003	de Sitter Vacua in String Theory	foundation
+Barkana2004	astro-ph/0409572	v3	Barkana	2004	A Method for Separating the Physics from the Astrophysics of High-Redshift 21cm Fluctuations	foundation
+Furlanetto2004	astro-ph/0403697	v1	Furlanetto	2004	The Growth of HII Regions During Reionization	foundation
+Chuzhoy2005	astro-ph/0512206	v3	Chuzhoy	2005	UV pumping of hyperfine transitions in the light elements, with application to 21-cm hydrogen and 92-cm deuterium lines from the early universe	foundation
+Furlanetto2005	astro-ph/0505065	v2	Furlanetto	2005	Taxing the Rich: Recombinations and Bubble Growth During Reionization	model
+Hirata2005	astro-ph/0507102	v2	Hirata	2005	Wouthuysen-Field coupling strength and application to high-redshift 21 cm radiation	foundation
+Furlanetto2006b	astro-ph/0608032	v2	Furlanetto	2006	Cosmology at Low Frequencies: The 21 cm Transition and the High-Redshift Universe	review
+Furlanetto2006d	astro-ph/0605680	v1	Furlanetto	2006	The Scattering of Lyman-series Photons in the Intergalactic Medium	method
+Rybicki2006	astro-ph/0603047	v1	Rybicki	2006	Improved Fokker-Planck Equation for Resonance Line Scattering	method
+Zahn2006	astro-ph/0604177	v2	Zahn	2006	Simulations and Analytic Calculations of Bubble Growth During Hydrogen Reionization	method
+Hertzberg2007	0711.2512	v3	Hertzberg	2007	Inflationary Constraints on Type IIA String Theory	foundation
+McQuinn2008	0807.2799	v3	McQuinn	2008	HeII Reionization and its Effect on the IGM	results
+McFadden2009	0907.5542	v2	McFadden	2009	Holography for Cosmology	model
+Pritchard2011	1109.6012	v2	Pritchard	2011	21-cm cosmology	review
+Seljak2012	1201.0594	v1	Seljak	2012	Bias, redshift space distortions and primordial nongaussianity of nonlinear transformations: application to Lyman alpha forest	foundation
+Baumann2014	1404.2601	v1	Baumann	2014	Inflation and String Theory	review
+GontchoAGontcho2014	1404.7425	v1	Gontcho A Gontcho	2014	On the effect of the ionising background on the Lyα forest autocorrelation function	method
+Shimabukuro2014	1403.1605	v2	Shimabukuro	2014	Probing small-scale cosmological fluctuations with the 21 cm forest: effects of neutrino mass, running spectral index and warm dark matter	method
+ArinyoiPrats2015	1506.04519	v2	Arinyo-i-Prats	2015	The Non-Linear Power Spectrum of the Lyman Alpha Forest	results
+Cieplak2015	1509.07875	v2	Cieplak	2015	Towards physics responsible for large-scale Lyman-$α$ forest bias parameters	method
+McQuinn2015b	1505.07875	v3	McQuinn	2015	On the intergalactic temperature-density relation	method
+Paranjape2015	1512.01345	v2	Paranjape	2015	Photon Number Conserving Models of H II Bubbles during Reionization	method
+Brandenberger2016	1603.05834	v2	Brandenberger	2016	Bouncing Cosmologies: Progress and Problems	review
+Ijjas2016b	1609.01253	v5	Ijjas	2016	Fully stable cosmological solutions with a non-singular classical bounce	model
+Kobayashi2016	1606.05831	v2	Kobayashi	2016	Generic instabilities of non-singular cosmologies in Horndeski theory: a no-go theorem	critique
+DiazDorronsoro2017	1705.05340	v2	Diaz Dorronsoro	2017	The Real No-Boundary Wave Function in Lorentzian Quantum Cosmology	results
+Feldbrugge2017	1703.02076	v1	Feldbrugge	2017	Lorentzian Quantum Cosmology	critique
+Bena2018	1809.06861	v4	Bena	2018	Uplifting Runaways	critique
+Choudhury2018	1807.00836	v2	Choudhury	2018	Photon number conservation and the large-scale 21 cm power spectrum in semi-numerical models of reionization	method
+DAloisio2018	1807.09282	v2	D'Aloisio	2018	Heating of the Intergalactic Medium by Hydrogen Reionization	results
+Garg2018	1807.05193	v2	Garg	2018	Bounds on Slow Roll and the de Sitter Swampland	foundation
+McQuinn2018	1806.08372	v3	McQuinn	2018	The observable 21cm signal from reionization may be perturbative	method
+Moritz2018	1707.08678	v2	Moritz	2018	Towards de Sitter from 10D	critique
+Ooguri2018	1810.05506	v2	Ooguri	2018	Distance and de Sitter Conjectures on the Swampland	foundation
+Venumadhav2018	1804.02406	v1	Venumadhav	2018	Heating of the intergalactic medium by the cosmic microwave background during cosmic dawn	results
+Bedroya2019	1909.11063	v5	Bedroya	2019	Trans-Planckian Censorship and the Swampland	foundation
+Bedroya2019b	1909.11106	v3	Bedroya	2019	Trans-Planckian Censorship and Inflationary Cosmology	results
+Furlanetto2019	1909.13740	v1	Furlanetto	2019	The Fundamentals of the 21-cm Line	review
+Kachru2019	1908.04788	v3	Kachru	2019	de Sitter Vacua from Ten Dimensions	results
+Chen2020	2004.07854	v2	Chen	2020	SCORCH. III. Analytical Models of Reionization with Varying Clumping Factors	method
+DAloisio2020	2002.02467	v2	D'Aloisio	2020	Hydrodynamic Response of the Intergalactic Medium to Reionization	results
+Kulkarni2020	2010.04169	v2	Kulkarni	2020	The critical dark matter halo mass for Population III star formation: dependence on Lyman-Werner radiation, baryon-dark matter streaming velocity, and redshift	method
+Mittal2020	2009.10746	v3	Mittal	2020	Lyman-$α$ coupling and heating at Cosmic Dawn	results
+Schauer2020	2008.05663	v3	Schauer	2020	The influence of streaming velocities and Lyman-Werner radiation on the formation of the first stars	method
+Meiksin2021	2105.14516	v1	Meiksin	2021	Intergalactic heating by Lyman-alpha photons including hyperfine structure corrections	critique
+Munoz2021	2110.13919	v2	Muñoz	2021	The Impact of the First Galaxies on Cosmic Dawn and Reionization	model
+Park2021	2112.05184	v2	Park	2021	Calibrating excursion set reionization models to approximately conserve ionizing photons	method
+Reis2021	2101.01777	v2	Reis	2021	The subtlety of Ly-a photons: changing the expected range of the 21-cm signal	results
+Singh2021	2112.06778	v1	Singh	2021	On the detection of a cosmic dawn signal in the radio background	data
+vanBeest2021	2102.01111	v2	van Beest	2021	Lectures on the Swampland Program in String Compactifications	lectures
+Flauger2022	2203.07629	v1	Flauger	2022	Snowmass White Paper: Cosmology at the Theory Frontier	review
+Gnedin2022	2208.02260	v2	Gnedin	2022	Modeling Cosmic Reionization	review
+Shimabukuro2022	2212.08409	v2	Shimabukuro	2022	Impact of dark matter-baryon relative velocity on the 21cm forest	results
+Ivanov2023	2309.10133	v3	Ivanov	2023	Don't miss the forest for the trees: the Lyman alpha forest power spectrum in effective field theory	method
+Lehners2023	2303.08802	v3	Lehners	2023	Review of the No-Boundary Wave Function	review
+Shao2023	2307.04130	v1	Shao	2023	The 21-cm forest as a simultaneous probe of dark matter and cosmic heating history	forecast
+Cruz2024	2407.18294	v2	Cruz	2024	The First Billion Years in Seconds: An Effective Model for the 21-cm Signal with Population III Stars	model
+Davies2024	2406.18186	v2	Davies	2024	The Predicament of Absorption-dominated Reionization II: Observational Estimate of the Clumping Factor at the End of Reionization	constraint
+Ivanov2024	2405.13208	v2	Ivanov	2024	Fundamental physics with the Lyman-alpha forest: constraints on the growth of structure and neutrino masses from SDSS with effective field theory	constraint
+McAllister2024	2406.13751	v2	McAllister	2024	Candidate de Sitter Vacua	results
+Munoz2024	2404.07250	v2	Muñoz	2024	Reionization after JWST: a photon budget crisis?	critique
+Soltinsky2024	2412.06879	v2	Šoltinský	2024	Prospects of a statistical detection of the 21-cm forest and its potential to constrain the thermal state of the neutral IGM during reionization	critique
+Austin2025	2512.10839	v1	Austin	2025	Resolving the ionizing photon budget crisis with JWST/NIRCam HII clumping constraints at z=6	constraint
+Bedroya2025	2511.15784	v2	Bedroya	2025	Holographic Constraints on the String Landscape	critique
+Bojowald2025	2507.08116	v1	Bojowald	2025	Singularities in loop quantum cosmology	critique
+Ishiyama2025	2501.17540	v2	Ishiyama	2025	A Semi-analytic Framework of Population III and Subsequent Galaxy Formation on Cosmological N-body Simulations	critique
+Abdalla2026	2602.02682	v1	Abdalla	2026	Consistent Evaluation of the No-Boundary Proposal	critique
+Andriot2026	2603.25797	v2	Andriot	2026	Dark energy from string theory: an introductory review	review
+Ashtekar2026	2612.10143	v1	Ashtekar	2026	Loop Quantum Cosmology: A Review of the Current Status	review
+Compagnin2026	2612.06295	v1	Compagnin	2026	A Landscape from a Polytope: One Million Candidate de Sitter Vacua	results
+Flitter2026	2601.14360	v2	Flitter	2026	Semi-analytical approach to Ly$α$ multiple-scattering in 21-cm signal simulations	method
+Freivogel2026	2612.00161	v1	Freivogel	2026	A Pretty Good Measurement in Quantum Cosmology	results
+Gaikwad2026	2612.02601	v1	Gaikwad	2026	Reconciling mean free path measurements from Ly-continuum profile and Ly$α$ forest at the end of reionization	constraint
+Lust2026	2612.25294	v1	Lüst	2026	How Many Anti-Branes Fit in a Klebanov-Strassler Throat?	critique
+Meiksin2026	2607.03400	v1	Meiksin	2026	The heating rate of the Intergalactic Medium by Lyman-$α$ photon scattering	critique
+Murray2026	2605.16643	v2	Murray	2026	The EDGES Analysis Pipeline: Description and Validation	data
+Sadain2026	2606.18382	v2	Sadain	2026	The Lumina Project: Intergalactic Clumping and Recombination Sinks	results
+Soltinsky2026	2607.15341	v1	Šoltinský	2026	Forest without Trees is still Fruitful: Constraints on the thermal state of the neutral IGM at $z\approx5.6$ with the 21-cm forest power spectrum	constraint
+Vafa2026	2610.04909	v3	Vafa	2026	The Phenomenology of the Dark Dimension and Non-Supersymmetric Strings	review
+Zhu2026	2608.10066	v1	Zhu	2026	The Last Crossing in Excursion-Set Theory of Cosmic Reionization	method

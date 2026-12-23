@@ -1,7 +1,8 @@
 # Field state — theoretical cosmology, end of 2026
 
-Cross-domain digest, written **2026-12-17** after W4 from the `results.md`,
-`open-questions.md` and `SKILL.md` of the fifteen built domain skills: per
+Cross-domain digest, written **2026-12-17** after W4 and extended
+**2026-12-23** after W5, from the `results.md`, `open-questions.md` and
+`SKILL.md` of the seventeen built domain skills: per
 domain, the few results and open problems an expert holds in mind, each with
 its citation and the place it was read, re-read in the printed text of the
 cited version. **The `thcosmo-*` skills supersede this file for their
@@ -11,11 +12,10 @@ differ, the domain file is right. **Verify before citing**: re-read the
 paper at the place named before a number or a quotation enters a
 manuscript. Measured values belong to the observational suite (cosmoskill);
 they appear here only where a model's status depends on them.
-`thcosmo-fundamental-theory`, `thcosmo-cosmic-dawn-igm` and
-`thcosmo-tensions-model-building` are not built: the suite has no digest
-for them.
+`thcosmo-tensions-model-building` and `thcosmo-theory-codes` are not built:
+the suite has no digest for them.
 
-Snapshot: 2026-12-17
+Snapshot: 2026-12-17; last two domains 2026-12-23
 
 ## Threads that cross domains
 <!-- key: threads-that-cross-domains -->
@@ -146,3 +146,23 @@ Snapshot: 2026-12-17
 - ΛCDM spectral distortions: Chluba states that "a non-detection of this signal would be a direct disproof of ΛCDM, and possibly slow-roll inflation, no matter what!" (arXiv:2502.05188) [src: Sect. 6.2, paragraph after the Fig. 10 caption].
 - τ from small-scale anisotropies is "sensitive to the choice of cosmological model" (arXiv:2508.21069) [src: abstract].
 - Open: the optical depth and the CMB–BAO discrepancy (arXiv:2504.16932; arXiv:2508.21069) [src: abstracts]; isotropic birefringence, whose Planck hint "exceeds 3σ" but "is not yet sufficient to claim a convincing detection" (arXiv:2202.13919) [src: section "Results from the Planck polarisation data"].
+
+## Fundamental theory
+<!-- key: fundamental-theory -->
+
+- De Sitter space in string theory: "there is up to now no example of a fully well-controlled 4d de Sitter solution from string theory" (arXiv:2603.25797) [src: Sect. 3.3]; the explicit KKLT-type vacua of McAllister et al. and the 1,159,086 candidates of Compagnin et al. are built "at leading order in the α′ and $g_s$ expansions" (arXiv:2406.13751; arXiv:2612.06295) [src: abstracts].
+- Trans-Planckian censorship: "if we want inflationary cosmology to provide a successful scenario for cosmological structure formation, the energy scale of inflation has to be lower than" $10^9$ GeV; demanding the correct amplitude of the perturbations then leads to a negligible amplitude of primordial gravitational waves (arXiv:1909.11106) [src: abstract]. It is a conjecture, not a theorem.
+- Late acceleration: Andriot finds that the latest observations discard single-field exponential quintessence as realised in string-theory asymptotics, since flatter potentials are favoured, while a coupling to matter can give an effective phantom regime (arXiv:2603.25797) [src: Sect. 3.3]; Vafa's dark dimension fits DESI DR2 with CMB and supernovae "while avoiding the phantom crossing", through an evolving dark-matter mass (arXiv:2610.04909) [src: abstract].
+- Bounces: with flat spatial sections, non-singular models in the full Horndeski theory "in general suffer from either gradient instabilities or some kind of pathology in the tensor sector" (arXiv:1606.05831) [src: abstract]; Ijjas & Steinhardt construct classical bounces with the $\mathcal{L}_4$ Galileon that they call "non-pathological for all times" (arXiv:1609.01253) [src: abstract]. How the two fit together is in `thcosmo-fundamental-theory/deep/bounces-and-the-null-energy-condition`.
+- Open: whether anti-brane uplifts survive Lüst's bound, $g_sM^2/93$ antibranes for solutions smeared over the tip of the throat, which "severely constrains KKLT-like de Sitter vacua" (arXiv:2612.25294) [src: abstract]; the no-boundary weight, where the Lorentzian path integral gives "precisely the inverse of the famous Hartle-Hawking result" (arXiv:1703.02076) [src: abstract] against arXiv:1705.05340 [src: abstract], and its normalisation (arXiv:2602.02682 against arXiv:2612.00161) [src: abstracts]; the consistency of loop quantum cosmology, whose current models Bojowald, Diaz & Duque find either incompatible with a consistent space-time structure or physically singular (arXiv:2507.08116) [src: abstract], with no reply found among the citing papers on 2026-12-23. Detail: `thcosmo-fundamental-theory/open-questions`.
+
+## Cosmic dawn and the intergalactic medium
+<!-- key: cosmic-dawn-and-the-intergalactic-medium -->
+
+- Lyα heating: whether the CMB heats neutral gas through Lyα photons is disputed, a correction of about 10 % to the gas temperature at $z=17$ in the absence of X-ray heating (arXiv:1804.02406) [src: abstract] against a rate that omits a cancelling hyperfine term, for hyperfine levels in a steady state (arXiv:2105.14516) [src: Sect. 2, text after Eq. 4]; the diffusion approximation gives a recoil-heating efficiency "a factor 3.8 too large" for a point continuum source at $z=10$ in gas at 10 K (arXiv:2607.03400) [src: Sect. 3 (PDF v1)].
+- Global signal: SARAS 3 rejects the best-fitting EDGES profile "with 95.3% confidence" (arXiv:2112.06778) [src: abstract]; the EDGES raw data and analysis methods are now public (arXiv:2605.16643) [src: abstract].
+- Lyα forest: a one-loop effective field theory fits the Sherwood simulation with sub-percent accuracy up to k = 3 h Mpc⁻¹ at $z=2.8$, in 3D and 1D (arXiv:2309.10133) [src: abstract]; on SDSS one-dimensional power the $\sigma_8$ limit "degrades by a factor of 3" when the assumption that the non-linear parameters are cosmology-independent functions of the linear bias is loosened (arXiv:2405.13208) [src: abstract].
+- Excursion-set ionisation maps: the large-scale H I bias "can be non-converged by as much as" 20–25 % in conservative implementations with cells of 5–10 $h^{-1}$ cMpc, even when the photon non-conservation is only 3–4 % (arXiv:1807.00836) [src: abstract].
+- Population III stars: with H₂ self-shielding, a Lyman–Werner background raised from zero to $J_{21}$ doubles the critical halo mass, an increase nearly an order of magnitude smaller than in earlier results without it (arXiv:2010.04169) [src: Sect. 5, item 3]; that mass grows towards low redshift there [src: Sect. 5, item 1], and is "largely independent of redshift" in arXiv:2008.05663 [src: Sect. 4.3].
+- 21 cm forest: the one-dimensional power spectrum is proposed as a probe of both the dark-matter mass and the heating history (arXiv:2307.04130) [src: abstract]; towards one quasar at $z=5.82$ a null detection disfavours, at the 68 % credible level, a mean temperature of the neutral gas ≲ 27 K if the mean neutral fraction is 0.1 at z ≈ 5.6 (arXiv:2607.15341) [src: abstract].
+- Open: the ionising photon budget. With the high ionising efficiencies inferred in some JWST observations, galaxies observed down to $M_{\rm UV}<-15$ "would end it too early", at face value (arXiv:2404.07250) [src: abstract]; a clumping factor of about 12, inferred from the mean free path and photoionisation rate at $z=5$–6 (arXiv:2406.18186) [src: abstract], may help to ease this, while radiation-hydrodynamics relaxes to about 3 by 300 Myr after an ionisation front (arXiv:2002.02467) [src: abstract] and a mean free path revised upwards avoids "excessive IGM clumping" (arXiv:2612.02601) [src: abstract]. The clumping factors have different definitions. Detail: `thcosmo-cosmic-dawn-igm/open-questions#photon-budget-and-clumping`.
