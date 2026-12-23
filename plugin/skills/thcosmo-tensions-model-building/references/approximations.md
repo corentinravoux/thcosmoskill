@@ -42,9 +42,9 @@ Snapshot: 2026-12-23
 ## What "reduces the tension" can mean
 <!-- key: what-reduces-the-tension-can-mean -->
 
-- A larger error, not a larger mean: three surviving models of Khalife et al. (2023) pass "only thanks to a larger error bar on $H_0$" (arXiv:2312.09814) [src: Sect. 2 (PDF v3)].
+- A larger error, not a larger mean: three surviving models of Khalife et al. (2023) pass "only thanks to a larger error bar on $H_0$" (arXiv:2312.09814) [src: Sect. 2 (PDF v3)]; the exception they name is in `results.md`.
 - A different metric: for cold NEDE the World Cup prints Δ_DMAP = 3.06σ and a parameter shift in $M_B$ of 2.7σ (arXiv:2607.13282) [src: Table I (PDF v1)].
-- A different CMB likelihood: removal of ACT DR6 lowers the residual tension of most models of the World Cup groups R, M and E to about 3–3.5σ (`results.md`); for a varying electron mass, with curvature and $A_{\rm lens}$ also free, NPIPE and HiLLiPoP turn the positive central shift found with the PR3 and ACT spectra into a negative one, $-0.0063^{+0.0095}_{-0.0099}$ and $-0.0095^{+0.0078}_{-0.0079}$ (Wang et al. 2025, arXiv:2508.19081) [src: abstract].
+- A different CMB likelihood: removal of ACT DR6 lowers the residual tension of most models of the World Cup groups R, M and E to about 3–3.5σ (`results.md`); for a varying electron mass, with curvature and $A_{\rm lens}$ also free, NPIPE and HiLLiPoP turn the positive central shift found with the PR3 and ACT spectra into a negative one, $-0.0063^{+0.0095}_{-0.0099}$ and $-0.0095^{+0.0078}_{-0.0079}$ (Wang et al. 2025, arXiv:2508.19081) [src: abstract]; for NPIPE the body prints −0.0036 as the central value [src: conclusions (PDF v2)].
 - A different primordial spectrum: ACT bounds on $\Delta N_{\rm eff}$ are "surprisingly sensitive to the assumptions made about the initial power spectrum" (Garny et al. 2026, arXiv:2604.26541) [src: abstract].
 - A shift of the discrepancy: raising $H_0$ by early energy also raises $S_8$ (Gao et al. 2026, arXiv:2611.11835) [src: abstract] and the baryon density inferred for BBN (Poulin et al. 2026, arXiv:2607.20635) [src: abstract].
 
