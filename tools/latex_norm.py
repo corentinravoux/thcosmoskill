@@ -10,7 +10,7 @@ differences between how a paper's LaTeX is printed by arXiv's HTML rendering
 (LaTeXML) and how it is copied into a skill file:
 
 - spacing commands and their dimensions (`\\,`, `\\;`, `\\!`, `\\quad`,
-  `\\hskip 18.49988pt`, `\\kern`, `\\mskip`, `\\hspace{...}`, `\\mspace{...}`);
+  `\\hskip 18.49988pt`, `\\kern`, `\\mskip`, `\\hspace{...}`, `\\mspace{...}`) and `\\penalty`;
 - one macro and its alias: `\\rightarrow` = `\\to`;
 - style commands (`\\displaystyle`, `\\textstyle`), sizing (`\\left`, `\\right`,
   `\\big`, `\\Big`, `\\bigl`, ...);
@@ -29,7 +29,7 @@ import re
 # Display math first, then inline: `$$...$$`, `\[...\]`, `$...$` (not an escaped dollar).
 MATH = re.compile(r"\$\$(.+?)\$\$|\\\[(.+?)\\\]|(?<![\\$])\$(?!\$)([^$]+?)(?<!\\)\$", re.S)
 SPACING = re.compile(r"\\(?:hskip|kern|mskip|mkern|vskip)\s*-?[\d.]+\s*(?:pt|em|ex|mu|mm|cm|in)?"
-                     r"|\\(?:h|m)?space\*?\{[^}]*\}|\\(?:quad|qquad|,|;|:|!|\s)|(?<!\\)~")
+                     r"|\\penalty(?![A-Za-z])\s*-?\d*|\\(?:h|m)?space\*?\{[^}]*\}|\\(?:quad|qquad|,|;|:|!|\s)|(?<!\\)~")
 # Wrappers and alignment that do not change what an equation says (P0 probe, B9).
 ENVIRONMENT = re.compile(r"\\(?:begin|end)\{(?:aligned|split|gathered|align\*?|equation\*?|eqnarray\*?)\}(?:\[[a-z]\])?")
 ALIGNMENT = re.compile(r"(?<!\\)&|\\\\(?:\[[^\]]*\])?")

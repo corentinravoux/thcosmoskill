@@ -154,7 +154,7 @@ HyRec (Ali-Haïmoud & Hirata, arXiv:1011.3758), $f_{\rm He}$ the He:H number rat
 ## Dark ages: thermal and chemical state of the gas
 <!-- key: dark-ages-thermal-and-chemical-state-of-the-gas -->
 
-The 21 cm brightness and spin temperature from the dark ages are in `thcosmo-cosmic-dawn-igm` (not built); here only the thermal and chemical state of the gas that sets them.
+The 21 cm brightness and spin temperature from the dark ages are in `thcosmo-cosmic-dawn-igm`; here only the thermal and chemical state of the gas that sets them.
 
 - Gas temperature in Galli & Palla 2013: $\frac{dT_{\rm g}}{dt}=-2T_{\rm g}\frac{\dot{R}}{R}+\frac{2}{3kn_{\rm b}}[(\Gamma-\Lambda)_{\rm Compton}+(\Gamma-\Lambda)_{\rm mol}+\Gamma_{\rm chem}].$ (arXiv:1211.3319) [src: Sect. 4, Eq. 19], R the scale factor; the molecular term "is very small and can raise the gas temperature by only a few degrees", the chemical term "is also negligible", the authors citing earlier work [src: text after Eq. 19]. HyRec's form of the Compton term is under "Hydrogen recombination" above.
 - Decoupling of gas and radiation, as written in the same review (arXiv:1211.3319): "The ionization fraction is sufficient to maintain $T_{\rm g}\approx T_{\rm r}$ up to $z\approx 300$ via Compton heating of the gas", and "at redshift $z\lesssim 100$, the gas cools almost adiabatically, with $T_{\rm g}\approx 0.02(1+z)^{2}$ K" [src: Sect. 4, text after Eq. 19]. Sect. 6.5 of the same review states that "at redshift below $z\approx 500$ matter and radiation are no longer efficiently coupled by Compton scattering", and writes that the temperatures decrease "approximately according to the adiabatic laws" $T_{\rm r}\propto(1+z)^{-1}$ and $T_{\rm g}\propto(1+z)^{-2}$ [src: Sect. 6.5, first sentence], as printed.

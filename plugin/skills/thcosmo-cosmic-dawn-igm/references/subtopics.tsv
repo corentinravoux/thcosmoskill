@@ -1,0 +1,14 @@
+key	title	from	files	status
+ionisation-equilibrium	Photoionisation equilibrium and thermal evolution of a gas element	Gnedin & Madau arXiv:2208.02260, Sects. 2.1-2.2; Choudhury arXiv:2209.08558, Sect. 3.3; Hui & Gnedin arXiv:astro-ph/9612232	formalism.md	covered
+temperature-density	Temperature-density relation and heating by H I and He II reionisation	McQuinn arXiv:1512.00086, Sects. 2.3 and 2.5; McQuinn & Upton Sanderbeck arXiv:1505.07875	formalism.md; models.md; results.md; approximations.md	covered
+pressure-smoothing	Pressure smoothing: Jeans and filtering scales	Gnedin & Hui arXiv:astro-ph/9706219; Meiksin arXiv:0711.3358, Sect. VI	formalism.md; results.md; approximations.md	covered
+gunn-peterson-damping-wing	Gunn-Peterson opacity and the damping wing	Choudhury arXiv:2209.08558, Sect. 4.2; McQuinn arXiv:1512.00086, Sect. 2.1	formalism.md; approximations.md	covered
+forest-fgpa-bias	Fluctuating Gunn-Peterson approximation and large-scale bias of the forest	McQuinn arXiv:1512.00086, Sect. 2.1; Choudhury arXiv:2209.08558, Sect. 4.2	formalism.md; models.md; results.md; approximations.md	covered
+forest-eft	Perturbative and effective-field-theory descriptions of the forest	Ivanov arXiv:2309.10133; search of this run	formalism.md; models.md; results.md; open-questions.md	covered
+uv-background	Ultraviolet background synthesis and fluctuations	McQuinn arXiv:1512.00086, Sect. 2.4; Gnedin & Madau arXiv:2208.02260, Sect. 2.6	formalism.md; models.md; results.md; approximations.md	covered
+spin-temperature	21 cm brightness temperature, spin temperature, collisional and Wouthuysen-Field coupling	Furlanetto, Oh & Briggs arXiv:astro-ph/0608032, Sects. 2-2.3; Pritchard & Loeb arXiv:1109.6012, Sects. 2.1-2.3	formalism.md; approximations.md	covered
+global-signal-heating	Lyman-alpha and X-ray backgrounds, heating, global signal	Furlanetto, Oh & Briggs arXiv:astro-ph/0608032, Sects. 3.1-3.5; Pritchard & Loeb arXiv:1109.6012, Sect. 3	formalism.md; models.md; results.md; open-questions.md	covered
+21cm-power-spectrum	21 cm power spectrum, redshift-space distortions, bias expansions	Furlanetto, Oh & Briggs arXiv:astro-ph/0608032, Sect. 4; Pritchard & Loeb arXiv:1109.6012, Sects. 4.1-4.7	formalism.md; results.md; approximations.md	covered
+reionisation-equation-clumping	Ionised-fraction evolution, clumping and sinks	Gnedin & Madau arXiv:2208.02260, Sects. 5.1-5.2; Choudhury arXiv:2209.08558, Sect. 5.2	formalism.md; models.md; results.md; open-questions.md	covered
+bubbles-seminumerical	Bubble models, excursion sets and semi-numerical codes	Gnedin & Madau arXiv:2208.02260, Sects. 5.3 and 6.1; Furlanetto, Oh & Briggs arXiv:astro-ph/0608032, Sect. 8.2	formalism.md; models.md; results.md; approximations.md	covered
+21cm-forest-minihaloes	21 cm forest and minihalo absorption	Furlanetto, Oh & Briggs arXiv:astro-ph/0608032, Sect. 10; Pritchard & Loeb arXiv:1109.6012, Sect. 6	formalism.md	thin

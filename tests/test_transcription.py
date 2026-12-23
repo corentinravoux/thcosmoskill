@@ -100,6 +100,7 @@ class TranscriptionTest(unittest.TestCase):
                          ["wrong-section"])
 
     def test_normalise(self):
+        self.assertEqual(latex_norm.normalise(r"1\penalty\ {\rm K}"), latex_norm.normalise(r"1\ {\rm K}"))
         self.assertEqual(latex_norm.normalise(r"{\bf q}_{1}\hskip 18.49988pt\,"), latex_norm.normalise(r"\mathbf{q}_1"))
         self.assertEqual(latex_norm.normalise(r"\displaystyle\dfrac{a}{b}."), latex_norm.normalise(r"\frac{a}{b}"))
         self.assertNotEqual(latex_norm.normalise(r"\frac{5}{7}"), latex_norm.normalise(r"\frac{3}{7}"))
