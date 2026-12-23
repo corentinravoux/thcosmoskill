@@ -5,7 +5,7 @@ description: Use when deriving, checking or reviewing string cosmology and quant
 
 # Fundamental theory and cosmology — expert reference
 
-Snapshot 2026-12-21. Every equation and number names its paper and
+Snapshot 2026-12-23. Every equation and number names its paper and
 the place it was read; no equation or number is derived by an agent.
 Conventions: reduced Planck mass and mostly-plus signature in Baumann & McAllister (arXiv:1404.2601), whose equations are cited with their printed book-format numbers (3.113), not the arXiv HTML ones; swampland and TCC bounds in Planck units, TCC results in d dimensions; ħ mostly explicit in quantum cosmology (arXiv:2303.08802). <!-- num: not a value --> Re-read the cited paper before
 an equation or a number enters a manuscript.
@@ -15,11 +15,11 @@ an equation or a number enters a manuscript.
 
 | Question | Load |
 |---|---|
-| Conventions; flux compactification, KKLT and LVS potentials, uplift terms; swampland conjectures (WGC, distance, de Sitter, refined, strong, asymptotic) and TCC; eta problem and string-inflation potentials; Wheeler–DeWitt equation and no-boundary wave function; LQC effective equation; dS/CFT and holographic cosmology; matter bounce, ekpyrosis, string gas | `references/formalism.md` |
+| Conventions; flux compactification, KKLT and LVS potentials, uplift terms; swampland conjectures (WGC, distance, de Sitter, refined, strong, asymptotic) and TCC; eta problem, brane–antibrane potential, DBI action and sound speed; string quintessence (critical slope, open curvature, several fields, event horizon); Wheeler–DeWitt equation and no-boundary wave function; LQC effective equation; dS/CFT and holographic cosmology; matter bounce, ekpyrosis, string gas | `references/formalism.md` |
 | One card per construction: KKLT, LVS, KKLMMT, axion monodromy, fibre and DBI inflation, exponential quintessence, dark dimension, no-boundary and tunnelling states, LQC, holographic cosmology, holographic landscape constraints, matter bounce, ekpyrosis, string gas | `references/models.md` |
 | No-go results and the state of de Sitter in string theory; consequences of swampland and TCC for inflation and dark energy; quantum-cosmology theorems; bounce theorems; history of key results | `references/results.md` |
 | Validity of α′ and $g_s$ expansions, two-step stabilisation, KKLT and LVS control, uplift additivity, swampland regimes, minisuperspace and saddle points, LQC effective equations, bounce matching; convention traps; referee checklist | `references/approximations.md` |
-| Debates (de Sitter in string theory, string theory and DESI, inflation and quantum gravity, no-boundary contour and normalisation, LQC consistency, bounces versus inflation), unresolved calculations, misconceptions | `references/open-questions.md` |
+| Debates (de Sitter in string theory, string theory and DESI, inflation and quantum gravity, no-boundary contour and normalisation, LQC consistency, a holographic dual of de Sitter space, bounces versus inflation), unresolved calculations, misconceptions | `references/open-questions.md` |
 | How a KKLT or LVS de Sitter vacuum is built step by step; singular bulk, anti-brane metastability and conifold runaway, nilpotent goldstino, 10D versus 4D gaugino condensation; what the classical no-go theorems assume and how the refined de Sitter and TCC slope bounds follow <!-- num: not a value --> | `deep/kklt-de-sitter-control.md` |
 | How the no-boundary and tunnelling wave functions are defined; what Picard–Lefschetz finds for each lapse contour; the perturbative-stability objections and replies | `deep/no-boundary-and-tunnelling.md` |
 | How a bounce violates or avoids the NEC; the Horndeski no-go theorem and its loopholes; why single-field ekpyrosis fails and how the entropic mechanism works; anisotropy and mixmaster suppression | `deep/bounces-and-the-null-energy-condition.md` |
@@ -36,6 +36,8 @@ an equation or a number enters a manuscript.
 - Distance conjecture: a tower $M(Q)\sim M(P)\,e^{-\lambda\Delta\phi}$ at infinite distance, λ "expected to be an O(1) constant" but not fixed (arXiv:2102.01111) [src: Eq. 6.2 (PDF v2); Sect. 6.2].
 - TCC: $\displaystyle\frac{a_{f}}{a_{i}}\cdot l_{pl}<\frac{1}{H_{f}}\Rightarrow\int_{t_{i}}^{t_{f}}Hdt<{\rm\ln}{M_{pl}\over H_{f}}.$ (arXiv:1909.11063) [src: Eq. 2.1 (PDF v5)]; it "forbids long-lived meta-stable dS spaces, but allows sufficiently short-lived ones" [src: abstract]; if inflation is to provide a successful scenario of structure formation, its energy scale must be below $10^9$ GeV, and demanding the correct amplitude of the perturbations then leads to negligible tensors (arXiv:1909.11106) [src: abstract].
 - Andriot's 2026 reading: "there is up to now no example of a fully well-controlled 4d de Sitter solution from string theory"; exponential quintessence from string asymptotics is discarded by the latest observations, a matter coupling can give an effective phantom regime (arXiv:2603.25797) [src: Sect. 3.3].
+- Critical slope of an exponential potential in flat 4d space: $\text{Acceleration with }P_{\varphi}\quad\Leftrightarrow\quad\lambda<\sqrt{2}\ .$ (arXiv:2603.25797) [src: Eq. 3.15]; for an open universe and steeper potentials some string solutions accelerate forever while approaching $\ddot{a}=0$, but solutions with a radiation and a matter era "have only transient acceleration today" [src: Sects. 3.2.2, 3.2.3].
+- String inflation after ACT DR6: the original fibre inflation has a "model prediction satisfying the Planck data [4] but not the more recent ACT data", according to Chakraborty et al. (arXiv:2511.19610) [src: Sect. 5]; brane–antibrane inflation with perturbative stabilisation gives $n_s\simeq0.970$, $r\simeq2\times10^{-8}$ (arXiv:2410.00097) [src: Eq. 60, inline].
 - Eta problem: $m_{\phi}^{2}=\frac{V(0)}{M_{\rm pl}^{2}}+\cdots=3H^{2}+\cdots\qquad\Rightarrow\qquad\eta=1+\cdots\ .$ for a generic F-term inflaton in ${\cal N}=1$ supergravity (arXiv:1404.2601) [src: Eq. 4.19 (PDF v1)]; "no model is completely successful on all points of the above checklist" [src: Sect. 4.6].
 - Wheeler–DeWitt in minisuperspace: $\left[\frac{\hbar^{2}}{48\pi^{4}}\left(\frac{1}{a}\frac{\partial^{2}}{\partial a^{2}}-\frac{6}{a^{3}}\frac{\partial^{2}}{\partial\phi^{2}}\right)-3a+a^{3}V(\phi)\right]\Psi(a,\phi)=0\,.$ (arXiv:2303.08802) [src: Eq. 63]; the no-boundary weight $\displaystyle\Psi^{\star}\Psi\approx e^{\frac{8\pi^{2}}{\hbar H^{2}}}$ [src: Eq. 113], with which "smaller potential values come out as preferred" [src: Sect. 3.2, text after Eq. 113].
 - In a minisuperspace calculation with a positive cosmological constant, the Lorentzian path integral with no-boundary conditions has a dominant saddle that "contributes a semiclassical exponential factor which is precisely the inverse of the famous Hartle-Hawking result" (arXiv:1703.02076) [src: abstract]; "the standard no-boundary wave function has a natural expression in terms of a Lorentzian path integral with its contour defined by Picard-Lefschetz theory" (arXiv:1705.05340) [src: abstract].
@@ -88,7 +90,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 10k; models 10k; open 4k; results 3k; deep/bounces-and-the-null-energy-condition 9k; deep/kklt-de-sitter-control 14k; deep/no-boundary-and-tunnelling 8k.
+Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 15k; models 15k; open 4k; results 3k; deep/bounces-and-the-null-energy-condition 9k; deep/kklt-de-sitter-control 14k; deep/no-boundary-and-tunnelling 8k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 

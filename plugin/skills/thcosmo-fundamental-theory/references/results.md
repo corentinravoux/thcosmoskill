@@ -2,7 +2,7 @@
 
 Scope: results that hold independently of one construction: no-go theorems, consequences of the swampland conjectures and of trans-Planckian censorship for cosmology, theorems of quantum cosmology, model-independent statements on bounces; then the history of the key results.
 
-Snapshot: 2026-12-21
+Snapshot: 2026-12-23
 
 ## No-go results and the state of de Sitter in string theory
 <!-- key: no-go-results-and-the-state-of-de-sitter-in -->
@@ -55,6 +55,8 @@ Snapshot: 2026-12-21
 | 2018 | De Sitter conjecture, then its refinement | arXiv:1806.08362; arXiv:1807.05193; arXiv:1810.05506 [src: abstracts] | refined form evades the counter-examples at maxima that had been raised (arXiv:1810.05506) [src: abstract] |
 | 2019 | Trans-Planckian censorship conjecture; its bound on the scale of inflation | arXiv:1909.11063; arXiv:1909.11106 [src: abstracts] | conjecture |
 | 2001 | dS/CFT correspondence proposed | arXiv:hep-th/0106113 [src: abstract] | proposal; the dual CFT may be non-unitary |
+| 2009 | Holographic formulae for the primordial spectra from a three-dimensional QFT; weakly coupled (non-geometric) models | McFadden & Skenderis, arXiv:0907.5542 [src: abstract; Eq. 16] | conjectural (arXiv:1607.04878) [src: fourth paragraph] |
+| 2016–2017 | Planck 2015 test of the weakly coupled class: within 1σ of ΛCDM with running for $l\geq30$, 2.2σ worse than ΛCDM on the full data, where the lowest multipoles are outside the perturbative regime | arXiv:1607.04878 [src: abstract]; arXiv:1703.05385 [src: Sects. III.A, IV.A] | the two-loop spectrum also gives "an excellent fit" to a binned spectrum from Planck, ACT and SPT (arXiv:2609.35964) [src: Sect. V.B, item 3 (PDF v1)] |
 | 2001 | Ekpyrotic scenario; fine-tuning critique | arXiv:hep-th/0103239; arXiv:hep-th/0104073 [src: abstracts] | slow-contraction variants still developed (arXiv:2607.07815) [src: abstract] |
 | 2006 | LQC big bounce from the quantum Hamiltonian constraint | arXiv:gr-qc/0602086 [src: abstract] | consistency questioned (arXiv:2507.08116) [src: abstract] |
 | 2017 | Lorentzian path integral: inverse Hartle–Hawking weight; reply with a real no-boundary wave function | arXiv:1703.02076; arXiv:1705.05340 [src: abstracts] | open; 2026 normalisation debate (arXiv:2602.02682; arXiv:2612.00161) [src: abstracts] |
@@ -62,6 +64,6 @@ Snapshot: 2026-12-21
 ## Not verified
 <!-- key: not-verified -->
 
-- The Maldacena–Nuñez no-go theorem and the 4d slope bounds of Andriot's Sect. 2.2 were not read in their primary sources.
+- The Maldacena–Nuñez no-go theorem and the 4d slope bounds of Andriot's Sect. 2.2 are in `deep/kklt-de-sitter-control.md` (Steps 12–14), from their primary sources for Maldacena–Nuñez and Hertzberg et al.; the primary sources of the other 10d theorems were not read. <!-- num: not a value -->
 - Quantitative TCC bounds on r and on the inflationary scale beyond the abstract of arXiv:1909.11106 were not read.
 - The general relation between large-scale power suppression and shifts of $A_s$, τ and $A_L$ was read only as reported in arXiv:2612.10143, Sect. 5.3.
