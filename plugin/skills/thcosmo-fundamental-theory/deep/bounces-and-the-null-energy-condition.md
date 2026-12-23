@@ -100,7 +100,7 @@ Cai, Brandenberger & Peter, responding to "recent claims relative to the questio
 | entropic-mechanism tilt | $0.97 < n_s < 1.02$ | "the simplest models"; sudden conversion | arXiv:hep-th/0702153 | abstract, inline |
 | tilt for nearly exponential potentials | $n_{s}\approx 1+1/{{\cal}N}\approx 1.02$; red if α > 0.14; $n_s=0.97$ for α ≈ 2 | $\epsilon\approx{\cal N}^{\alpha}$ estimate; the value 1.02 "For nearly exponential potentials" (α ≈ 1) | arXiv:hep-th/0702153 | Sect. 5, inline, text after Eq. 5.2 |
 | entropic non-Gaussianity | $-60 \lesssim f_{NL} \lesssim +80$ | natural ekpyrotic parameters, gradual conversion; "a wider range is possible" | arXiv:0712.3779 | abstract, inline |
-| averaged null energy of the isotropic effective-LQC bounce | $J_p=1.478\,ω_B H_{\max}$ | Einstein gravity description of the effective LQC background | arXiv:2608.29556 | abstract, inline |
+| $J_p$ of the isotropic effective-LQC bounce: "the squared expansion and shear accumulated by a thin bundle of light rays"; the averaged null energy along a complete ray is "at most $-J_p/(8πG)$" | $J_p=1.478\,ω_B H_{\max}$ | Einstein gravity description of the effective LQC background | arXiv:2608.29556 | abstract, inline |
 
 ## What goes wrong
 <!-- key: what-goes-wrong -->
