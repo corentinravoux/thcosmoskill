@@ -3,12 +3,12 @@
 Scope: what to look for when reviewing a theory chapter, paper or proposal
 section, and how to report it. The red flags and the calibration rule are the
 skeleton of the base release; the recurrent slips, each with the paper that
-corrects it, were added after W4 and W5 from the "Errors that recur" of the
-seventeen domain skills and the convention traps of their `approximations.md`.
+corrects it, were added after W4, W5 and W6 from the "Errors that recur" of the
+eighteen domain skills and the convention traps of their `approximations.md`.
 Each domain skill supersedes this list for its domain: follow the pointer before
 reporting a slip.
 
-Snapshot: 2026-10-30; recurrent slips 2026-12-17, last two domains 2026-12-23
+Snapshot: 2026-10-30; recurrent slips 2026-12-17, last three domains 2026-12-23
 
 ## Red flags
 <!-- key: red-flags -->
@@ -284,3 +284,21 @@ Detail: `thcosmo-cosmic-dawn-igm/skill#errors-that-recur`, `thcosmo-cosmic-dawn-
 - A small photon error taken to mean a small error on the large-scale 21 cm power: in conservative excursion-set implementations with cells of 5–10 $h^{-1}$cMpc the H I bias can be non-converged by as much as about 20–25 % with a photon non-conservation of only about 3–4 % (arXiv:1807.00836) [src: abstract].
 - A forest bias quoted without its field and its sign convention: the bias of $F/\bar{F}-1$ is that of $F$ divided by the mean flux (arXiv:1201.0594) [src: Sect. 2.4, text after Eq. 2.17 (PDF v1)], and the velocity-gradient variable η carries a minus sign in arXiv:1506.04519 (Eq. 2.2) and none in arXiv:2309.10133 (Eq. 3.5). <!-- eq: notation -->
 - A fitted minimum halo mass for Population III stars used outside the fluxes and streaming velocities it was calibrated on, where it can fall with increasing Lyman–Werner flux, "physically strange" (arXiv:2501.17540) [src: Sect. 3.2]; peculiar velocities left out of a 21 cm forest power spectrum used for dark matter (arXiv:2412.06879) [src: Appendix B].
+
+### Tensions and model building
+<!-- key: tensions-and-model-building -->
+
+Detail: `thcosmo-tensions-model-building/skill#errors-that-recur`, `thcosmo-tensions-model-building/approximations#convention-traps`, `#what-a-referee-checks-in-a-tension-paper`.
+
+- "The tension falls to N σ" without the dataset, the local value and the metric: one model, dark matter decaying near equality with a free constant $w_0$, is ∼ 2.2σ from SH0ES and ∼ 2.9σ from H0DN (arXiv:2605.26050) [src: abstract; Sect. IV (PDF v1)].
+- An $H_0$ prior used for a model with a feature at very low redshift: a hockey-stick dark energy fitted that way is 0.5σ from the local $H_0$ and 4.9σ from the local $M_B$ (arXiv:2101.08641) [src: Table 3 (PDF v3)]. The $M_B$ prior must be the one of the supernova sample in the fit [src: Sect. 6].
+- A shorter sound horizon presented as the solution: a model "which only reduces $r_\star$ can never fully resolve the Hubble tension while remaining consistent with other cosmological datasets" (arXiv:2010.04158) [src: abstract].
+- A model called a solution because its error on $H_0$ grew: three models of Khalife et al. pass "only thanks to a larger error bar on $H_0$ rather than predicting a larger mean value for it" (arXiv:2312.09814) [src: Sect. 2 (PDF v3)].
+- The 2020 full-shape limits on axion-like early dark energy quoted without the later correction of the BOSS window-function normalisation, which moves the bound with Planck from $f_{\rm EDE}<0.054$ to < 0.083 (95 % C.L.) (arXiv:2208.05930) [src: abstract].
+- A verdict on one early dark energy carried over to another: the model "very strongly rejected" by the evidence in arXiv:2609.05410 is a unified fluid of the Doran–Robbers class, not the axion-like field [src: abstract; Sect. II.1 (PDF v2)].
+- A posterior limit on a fraction such as $f_{\rm EDE}$ read as an exclusion by the data, without a profile likelihood: it can be driven "by the large fraction of prior volume where the model is indistinguishable from ΛCDM" (arXiv:2505.08051) [src: discussion of the profile likelihood, before the conclusions (PDF v2)]. An evidence ratio quoted without its prior ranges is the same slip on the other side: the evidence "depends strongly on the choice of prior density" [sec: arXiv:2504.01669, Sect. 3.1.7 (PDF v3)].
+- Medals of the $H_0$ Olympics (arXiv:2107.10291) compared with the results of the World Cup (arXiv:2607.13282): the data, the local value, the metrics and the thresholds differ, and the first prints the ΔAIC of the model minus ΛCDM [src: Eq. 5], the second −ΔAIC [src: Table I (PDF v1)].
+- A preference for modified recombination in fits with DESI read as evidence about recombination: it "reflects the discrepancy between the CMB and BAO, rather than independent evidence for departures from standard recombination physics" (arXiv:2611.32857) [src: abstract]. Evidence for evolving dark energy quoted without its early-universe assumption: it is "conditioned on whatever early universe physics is assumed" (arXiv:2608.07654) [src: conclusions (PDF v1)].
+- A negative neutrino mass quoted without its definition: some rescale the CMB lensing spectrum with no neutrino contribution to $\Omega_m$ (arXiv:2405.00836) [src: Sect. 2.2], others separate geometry from growth (arXiv:2610.20977) [src: abstract].
+- An $S_8$ value applied to a model in place of the lensing likelihood: for decaying dark matter without external priors on $A_s$ and $n_s$, the scales KiDS-1000 measures best do "not exactly match the $S_8$ kernel" (arXiv:2505.20193) [src: abstract].
+- The ≲ 2 % limit on the gain in $H_0$ from late-time physics called nonparametric: only the part of the integral below $z=2.33$ is, the rest is estimated within ΛCDM, and in the "maximally permissive" case within wCDM the limit is 3.67 % at 95 % (arXiv:2607.21244) [src: Sect. V; Table II (PDF v3)].

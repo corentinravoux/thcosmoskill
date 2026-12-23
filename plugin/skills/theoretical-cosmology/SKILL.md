@@ -50,7 +50,7 @@ map; its content supersedes this hub.
 | String cosmology, moduli, de Sitter constructions, swampland conjectures, trans-Planckian questions, quantum cosmology, holography, alternatives to inflation (bounces, ekpyrosis, emergent) | `thcosmo-fundamental-theory` | built (W5) |
 | IGM thermal state, Lyα forest theory, 21 cm brightness temperature, 21 cm forest, Population III stars and their feedback, reionisation modelling | `thcosmo-cosmic-dawn-igm` | built (W5) |
 | Theory codes: Boltzmann solvers and their forks, perturbation-theory codes, inflation solvers, phase-transition and BBN codes, relativistic and modified-gravity N-body (built only if the evaluation asks for it) | `thcosmo-theory-codes` | conditional |
-| Theory responses to tensions and anomalies (H0, S8, DESI dark energy, neutrino mass, lensing amplitude): which models survive which data, by whom, and on what grounds | `thcosmo-tensions-model-building` | built (W6) |
+| Theory responses to tensions and anomalies (H0, S8, DESI dark energy, neutrino mass, lensing amplitude, optical depth; sterile neutrinos and Majorons as responses; birefringence, large-angle and ISW anomalies, lithium and dipoles in brief): which models survive which data, by whom, and on what grounds; tension metrics and local priors | `thcosmo-tensions-model-building` | built (W6) |
 
 Topics shared by several skills have one home; the others point to it. The
 boundaries, and five rules for topics that fit two skills, are in
@@ -174,7 +174,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; adapters 3k; conventions 13k; field-state-2026 10k; methods-index 9k; review-checklists 6k; review-rubric 11k; stale-claims 23k; suite-conventions 4k.
+Sizes, in thousands of tokens: L1 5k; adapters 3k; conventions 13k; field-state-2026 11k; methods-index 10k; review-checklists 6k; review-rubric 13k; stale-claims 26k; suite-conventions 4k.
 
 Not swept for newer papers since the snapshot of the suite.
 

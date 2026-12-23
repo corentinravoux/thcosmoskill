@@ -6,10 +6,9 @@ domains, condensed from the "Checks a referee makes" of each domain
 Each list is a pointer, not the check itself: the conditions, the sizes and
 the papers are in the domain file named in bold. A list matches on topic; a
 finding needs the sentence that fails the check (`review-rubric.md`).
-`thcosmo-tensions-model-building` keeps its checklist in its own
-`approximations.md`; `thcosmo-theory-codes` is not built.
+`thcosmo-theory-codes` is not built.
 
-Snapshot: 2026-10-30; lists written 2026-12-17, those of the last two of the seventeen built domains 2026-12-23
+Snapshot: 2026-10-30; lists written 2026-12-17, those of the last three of the eighteen built domains 2026-12-23
 
 ## Early universe
 <!-- key: early-universe -->
@@ -185,3 +184,17 @@ Snapshot: 2026-10-30; lists written 2026-12-17, those of the last two of the sev
 - relativistic SZ where electron temperatures require it; which y is meant
 - distortions: zeroth-order energetics or full thermalisation (arXiv:2502.05188); visibility function; gauge and frame for anisotropic distortions (arXiv:2611.38173)
 - reionisation: history parameterisation and the route to τ (arXiv:2508.21069)
+
+## Tensions
+<!-- key: tensions -->
+
+**Tensions and model building** (`thcosmo-tensions-model-building/approximations#what-a-referee-checks-in-a-tension-paper`)
+- each "N σ" with its dataset, its local value ($H_0$ or $M_B$) and its metric; the fit without the local prior shown, with Δχ², the number of parameters and the penalty used
+- late or local model: $M_B$ prior, not $H_0$ prior (arXiv:2101.08641); BAO and uncalibrated supernovae included; which assumption of the late-time limit on $H_0$ is given up (arXiv:2607.21244)
+- early-time model: $\Omega_m$, $\omega_m$, $S_8$, $n_s$, the baryon density and the age next to $H_0$ (arXiv:2407.18292; arXiv:2010.04158)
+- a profile likelihood or a grid for any parameter that can hide the model; sign convention of ΔAIC and direction of the Bayes factor
+- ACT DR6 and SPT-3G D1 included or a reason given; result by CMB likelihood
+- preference for evolving dark energy: which supernova sample, which τ, which early-time model
+- neutrino mass: allowed below zero or cut at zero, and by which definition; dark-energy perturbations on or off
+- perturbations and stability, not only the background; local bounds for screened or varying-constant models
+- theoretical cost stated (timing, tuning, new fields, fifth forces); forecasts labelled with the assumed experiment

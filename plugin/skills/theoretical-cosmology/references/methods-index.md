@@ -6,13 +6,11 @@ others point to it. Home: `skill/file#key`, with the dossier of `deep/`
 when one derives the method step by step. Anchor: the review or foundation
 paper on which the home section is built, as its domain cites it; the
 equations and places are in the home section, not here. First version at
-the first milestone (plan v2, stage 4); completed for the seventeen built
-domains after W4 and W5. The tension and
-model-comparison metrics of `thcosmo-tensions-model-building` are not listed
-yet. `thcosmo-theory-codes` is not built: a method whose only home would be
-there is marked "not built".
+the first milestone (plan v2, stage 4); completed for the eighteen built
+domains after W4, W5 and W6. `thcosmo-theory-codes` is not built: a method
+whose only home would be there is marked "not built".
 
-Snapshot: 2026-11-02; completed 2026-12-17, last two domains 2026-12-23
+Snapshot: 2026-11-02; completed 2026-12-17, last three domains 2026-12-23
 
 ## Field theory in cosmological backgrounds
 <!-- key: field-theory-in-cosmological-backgrounds -->
@@ -174,6 +172,24 @@ Snapshot: 2026-11-02; completed 2026-12-17, last two domains 2026-12-23
 | 21 cm forest and minihalos | `thcosmo-cosmic-dawn-igm/formalism#cm-forest-and-minihalos`; validity: `approximations#real-space-21-cm-forest`, `#static-isothermal-minihalos-above-a-jeans-mass` | Furlanetto & Loeb 2002, arXiv:astro-ph/0206308 |
 | Filling-factor equation, clumping and sinks | `thcosmo-cosmic-dawn-igm/formalism#reionisation-equation-clumping-and-sinks` | Madau, Haardt & Rees 1998, arXiv:astro-ph/9809058; Gnedin & Madau 2022, arXiv:2208.02260 |
 | Excursion-set bubbles, semi-numerical codes and photon conservation | `thcosmo-cosmic-dawn-igm/formalism#bubble-models-excursion-sets-and-semi-numerical`; dossier `deep/excursion-set-reionisation-and-photon-conservation` | Furlanetto, Zaldarriaga & Hernquist 2004, arXiv:astro-ph/0403697; Choudhury & Paranjape 2018, arXiv:1807.00836 |
+
+## Tension and model-comparison methods
+<!-- key: tension-and-model-comparison-methods -->
+
+| Method | Home | Anchor |
+|---|---|---|
+| Gaussian, Q_DMAP and parameter-shift tension metrics | `thcosmo-tensions-model-building/formalism#tension-metrics`; where they part on the same data: `thcosmo-tensions-model-building/approximations#when-tension-and-comparison-metrics-disagree` | Raveri & Hu 2018, arXiv:1806.04649; Raveri & Doux 2021, arXiv:2105.03324; Lemos et al. 2020, arXiv:2012.09554 |
+| Evidence ratio and suspiciousness between data sets | `thcosmo-tensions-model-building/formalism#tension-metrics`; prior dependence: `thcosmo-tensions-model-building/approximations#prior-volume-profiles-and-evidence` | Marshall, Rajguru & Slosar 2004, arXiv:astro-ph/0412535; Handley & Lemos 2019, arXiv:1902.04029 |
+| Model comparison by ΔAIC and Bayes factor; uniform comparison of models on one data set | `thcosmo-tensions-model-building/formalism#model-comparison-metrics`; the three scoreboards: `thcosmo-tensions-model-building/results#uniform-comparisons-of-responses-to-the-hubble` | Schöneberg et al. 2021, arXiv:2107.10291; Schöneberg et al. 2026, arXiv:2607.13283 |
+| Profile likelihood against posterior (prior volume) | `thcosmo-tensions-model-building/approximations#prior-volume-profiles-and-evidence`; dossier `deep/early-dark-energy-limits-compared`, part B | Herold et al. 2021, arXiv:2112.12140 |
+| Local prior on $H_0$ or on the supernova magnitude $M_B$ | `thcosmo-tensions-model-building/formalism#distance-ladders-and-the-calibration-tension`, `thcosmo-tensions-model-building/approximations#a-prior-on-h0-in-place-of-the-supernova`; dossier `deep/necessary-conditions-for-the-hubble-tension`, part D | Camarena & Marra 2021, arXiv:2101.08641; Efstathiou 2021, arXiv:2103.08723 |
+| Inverse distance ladder and calibration tension | `thcosmo-tensions-model-building/formalism#distance-ladders-and-the-calibration-tension`; dossier `deep/necessary-conditions-for-the-hubble-tension`, part B | Bernal et al. 2016, arXiv:1607.05617; Poulin et al. 2024, arXiv:2407.18292 |
+| Lines of sound horizon against $h$ from CMB and BAO | `thcosmo-tensions-model-building/formalism#acoustic-scales`, `#degeneracy-directions`; dossier `deep/necessary-conditions-for-the-hubble-tension`, part A | Jedamzik et al. 2020, arXiv:2010.04158 |
+| Limit on late-time gains in $H_0$ from the shape of the expansion history ("shape wall") | `thcosmo-tensions-model-building/results#no-go-arguments-and-necessary-conditions`; dossier `deep/necessary-conditions-for-the-hubble-tension`, part C | Sabogal et al. 2026, arXiv:2607.21244 |
+| Response functions of $H_0$, $\sigma_8$ and $S_8$ to late-time changes of the expansion | `thcosmo-tensions-model-building/formalism#degeneracy-directions`, `#s8-growth-and-scale`; dossier `deep/necessary-conditions-for-the-hubble-tension`, part C | Heisenberg et al. 2022, arXiv:2202.01202 |
+| Signed ("negative") effective neutrino masses | definitions: `thcosmo-tensions-model-building/formalism#neutrino-mass-lensing-amplitude-and-optical`; dossier `deep/cmb-bao-mismatch-and-its-readings`, table of signed masses; construction in a Boltzmann code: `thcosmo-neutrinos-light-relics/deep/neutrino-mass-below-the-floor` | Craig et al. 2024, arXiv:2405.00836; Elbers et al. 2024, arXiv:2407.10965; Ge et al. 2026, arXiv:2610.20977 |
+| Matter-era distance interval between decoupling and the highest BAO redshift | `thcosmo-tensions-model-building/deep/cmb-bao-mismatch-and-its-readings#the-derivation` | Weiner 2026, arXiv:2603.18131 |
+| Predictive-consistency tests between CMB and BAO; mocks that tell two responses apart | `thcosmo-tensions-model-building/approximations#optical-depth-and-lensing-amplitude-as-hidden`, `#combining-datasets-that-disagree`; dossier `deep/cmb-bao-mismatch-and-its-readings`, part G | Bonici et al. 2026, arXiv:2612.18978; Reeves et al. 2026, arXiv:2611.32857 |
 
 ## Numerical methods
 <!-- key: numerical-methods -->
