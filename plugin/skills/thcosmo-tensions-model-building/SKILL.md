@@ -21,6 +21,9 @@ an equation or a number enters a manuscript.
 | No-go arguments and necessary conditions; Olympics, Khalife et al. and World Cup numbers side by side; bounds by response with dataset and metric; S8, DESI and neutrino status; history | `references/results.md` |
 | $H_0$ prior against $M_B$ prior; background-only and compressed fits; prior volume, profiles, evidence; combining discordant datasets; hidden parameters τ and $A_{\rm lens}$; sign conventions; referee checklist | `references/approximations.md` |
 | Debates with both sides; missing calculations; forecasts; birefringence, early galaxies, lithium, dipoles in brief; stale claims | `references/open-questions.md` |
+| How each necessary condition on a Hubble-tension solution is derived, on which inputs it rests, and which assumption each claimed way out gives up; $M_B$ prior, supernova sample and distance duality in practice | `deep/necessary-conditions-for-the-hubble-tension.md` |
+| Why published limits on axion-like early dark energy differ: every fit with its Planck cut, ACT and SPT data, BAO, supernovae, full shape, prior and method, and the same-paper comparisons that isolate one effect | `deep/early-dark-energy-limits-compared.md` |
+| How the CMB–BAO mismatch arises and how it is read as evolving dark energy, a negative neutrino mass, a higher optical depth, more lensing, curvature or early-time physics; cost of each reading, the data that separate them, and the degeneracies | `deep/cmb-bao-mismatch-and-its-readings.md` |
 | Bibliography with versions read; subtopics and where they come from | `references/sources.tsv`, `references/subtopics.tsv` |
 
 ## What an expert holds in mind
@@ -84,10 +87,10 @@ Answer at the lowest level that answers the question, then stop.
 |---|---|---|
 | L1 | this file only | the headline equations and values, the state of the domain, the checks a referee makes, the errors that recur |
 | L2 | one file of `references/` | what this file does not hold: the formalism and its conventions, the model landscape, other results and their history, the validity of each approximation, open questions |
-| L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
+| L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 4k; approximations 4k; formalism 6k; models 13k; open 5k; results 8k.
+Sizes, in thousands of tokens: L1 5k; approximations 4k; formalism 6k; models 13k; open 5k; results 8k; deep/cmb-bao-mismatch-and-its-readings 11k; deep/early-dark-energy-limits-compared 12k; deep/necessary-conditions-for-the-hubble-tension 11k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 

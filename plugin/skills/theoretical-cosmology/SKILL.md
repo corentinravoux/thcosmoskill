@@ -15,9 +15,9 @@ Version 0.7.0 <!-- num: not a value -->: the hub and eighteen domain skills are 
 `thcosmo-neutrinos-light-relics`, `thcosmo-cosmological-gravitational-waves`,
 `thcosmo-baryogenesis-phase-transitions`, `thcosmo-pbh-defects`,
 `thcosmo-cosmological-perturbations`, `thcosmo-nonlinear-structure`,
-`thcosmo-relativistic-cosmology`, `thcosmo-fundamental-theory` and
-`thcosmo-cosmic-dawn-igm` (all with dossiers), `thcosmo-thermal-history`,
-`thcosmo-cmb-physics` and `thcosmo-tensions-model-building` (no dossiers yet);
+`thcosmo-relativistic-cosmology`, `thcosmo-fundamental-theory`,
+`thcosmo-cosmic-dawn-igm` and `thcosmo-tensions-model-building` (all with
+dossiers), `thcosmo-thermal-history` and `thcosmo-cmb-physics` (no dossiers yet);
 `thcosmo-theory-codes` is not built. Until a domain is built, say that the suite holds no material on
 it, answer from general knowledge only if the asker accepts that, label such
 an answer as unsourced, and never present it as coming from the suite.
