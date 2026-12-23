@@ -102,7 +102,7 @@ Shaw & Lewis (arXiv:0911.2714) give a worked case: a primordial magnetic field w
 ## Reading list
 <!-- key: reading-list -->
 
-- Foundation (linear, geometric): Wands, Malik, Lyth & Liddle, arXiv:astro-ph/0003278, Sects. II–III.1 — the derivation from energy conservation alone.
+- Foundation (linear, geometric): Wands, Malik, Lyth & Liddle, arXiv:astro-ph/0003278, Sects. II–III.A — the derivation from energy conservation alone.
 - Foundation (non-linear): Lyth, Malik & Sasaki, arXiv:astro-ph/0411220, Sects. II–IV — gradient expansion, ΔN.
 - Foundation (covariant): Langlois & Vernizzi, arXiv:astro-ph/0503416 — exact Eq. 6 and the second-order relation to the ζ of their Ref. 6 (Malik and Wands).
 - Review: Malik & Wands, arXiv:0809.4944, Sects. 8.2.2 and 11 — conformal-time linear form, role of the Einstein constraint.

@@ -145,7 +145,7 @@ HMcode-2020 (arXiv:2009.01858) starts from $P^{2\mathrm{H}}_{\mathrm{mm}}(k,z)=P
 ## Not verified
 <!-- key: not-verified -->
 
-- Schmidt's construction itself (Sects. II–VII of arXiv:1511.02231), including his Eq. II.3 and the halo stochasticity covariance, was not read; his Appendix A is given by its statements.
+- Schmidt's construction itself (Sects. II–VII of arXiv:1511.02231), including his Eq. 3 (PDF v3) and the halo stochasticity covariance, was not read; his Appendix A is given by its statements.
 - Mead & Verde's results sections (Sects. 4.2–4.4), their comparison with perturbation theory and the reference list entry for Smith, Scoccimarro & Sheth (2007) were not read; Chen & Afshordi's fits and comparison (Sects. IV–VII) were not read.
 - Smith et al. 2003 (arXiv:astro-ph/0207664), the source of the $k^4$ argument as HMcode-2020 cites it, was not re-read here; the statement is in `models.md#standard-halo-model`.
 - Philcox et al. (arXiv:2004.09515), Brieden et al. (arXiv:2508.10902), Baldauf et al. (arXiv:1305.2917), Mohammed & Seljak (arXiv:1407.0060) and Smith, Scoccimarro & Sheth (arXiv:astro-ph/0609547) are given from their abstracts.

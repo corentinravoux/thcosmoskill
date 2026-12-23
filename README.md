@@ -10,7 +10,7 @@ each model, the range of validity of each approximation, and the statements
 still in circulation that are out of date. When it matters, Claude reads the
 paper again rather than trusting the skill.
 
-**Status: release 0.7.0.** The hub and eighteen domain skills are built.
+**Status: release 0.8.0.** The hub and eighteen domain skills are built.
 Sixteen have dossiers: LSS perturbation theory, inflation, primordial
 correlators, modified gravity, dark energy, dark-matter models, neutrinos
 and light relics, cosmological gravitational waves, baryogenesis and phase
@@ -18,8 +18,8 @@ transitions, primordial black holes and defects, cosmological
 perturbations, nonlinear structure, relativistic cosmology, fundamental
 theory, cosmic dawn and the intergalactic medium, responses to the
 cosmological tensions. Thermal history and CMB physics have no dossiers
-yet. 1557 distinct sources checked against arXiv at that release. `thcosmo-theory-codes` is not built.
-Until a domain exists, the hub says that the suite holds no material on it.
+yet. 1738 distinct sources checked against arXiv. `thcosmo-theory-codes`
+is not built. Until a domain exists, the hub says that the suite holds no material on it.
 
 The package is the theory companion of
 [cosmoskill](https://github.com/corentinravoux/cosmoskill), the

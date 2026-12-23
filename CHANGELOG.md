@@ -5,6 +5,38 @@ and the record of every gate (the gate log) are kept by the maintainers
 outside the repository since 2026-11-20; paths under `docs/` in the entries
 below refer to the repository before that move.
 
+## 0.8.0 — 2026-12-23
+
+Wave 6: the last planned domain, and the hub completed for it. Manifest
+`releases/0.8.0.tsv` (113 sections added, 49 changed, none moved or
+retired, against `v0.7.0`).
+
+- **`thcosmo-tensions-model-building`** (new; 12 subtopics, 214 sources,
+  three dossiers): what a solution of the Hubble tension must satisfy, one
+  card per class of response with its support, critique and theoretical
+  cost, the three published uniform comparisons of models, tension and
+  model-comparison metrics and where they disagree, the neutrino-mass,
+  optical-depth and S8 debates, other anomalies in brief. The dossiers
+  cover the necessary conditions, why published limits on axion-like early
+  dark energy differ, and the CMB–BAO mismatch and its readings.
+- **Hub.** Recurrent slips, referee checklists, methods index, stale claims
+  and the field-state digest now cover the eighteen domains. 18 more printed
+  slips or internal inconsistencies of papers in `stale-claims.md`.
+- **Other domains.** Recent papers added on magnetic fields and the Hubble
+  tension, the optical depth, modified recombination, Majorons and sterile
+  neutrinos.
+- **Places.** Section labels taken from arXiv's web version replaced by the
+  printed ones ("Sect. V.A", not "V.1") in ten files. Labels "(planned)"
+  that 0.7.0 still showed for built domains removed.
+- **Check.** Every line of the last additions to the domain and every line
+  added to the hub was re-read in the cited paper by an independent
+  reviewer: 4 errors in 124 rows and 5 in 97, fixed. The domain's first draw
+  failed (15 of 196 statements, mostly written from abstracts); all its
+  statements were then checked again. The last draws found 4 wording errors
+  in 228 statements, and 6 in 307 for the dossiers, fixed, so a few of that
+  kind are likely to remain.
+- **Thin.** The part on other anomalies gives one or two responses each.
+
 ## 0.7.0 — 2026-12-23
 
 Wave 5: two new domains, and the hub completed for them. Manifest
