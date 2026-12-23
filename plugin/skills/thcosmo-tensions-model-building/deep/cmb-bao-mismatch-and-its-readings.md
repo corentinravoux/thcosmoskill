@@ -88,7 +88,7 @@ The grouping in three routes is made here `[der]`; Reeves et al. name the first 
 <!-- key: part-d-spatial-curvature -->
 
 - *Mapping.* Curvature this small changes only the distance to last scattering, not the BAO distances or $r_{\rm d}$. For their choice of data the best-constrained CMB combination becomes $\Omega_{m}h^{3}(1-7\Omega_{k})=0.09603\pm 0.00026.$ (Chen & Zaldarriaga 2025, arXiv:2505.00659) [src: Eq. 2.3 (PDF v2)]. The higher $H_0$ from BAO is thus translated into $\Omega_k$ of about 0.002 [src: Sect. 2]. <!-- eq: notation -->
-- *Result.* DESI DR2 with CMB: $10^3\Omega_k$ = 2.3 ± 1.1 (arXiv:2503.14738) [src: Table V]. Weiner recovers 2.4 ± 1.1 from the interval alone (arXiv:2603.18131) [src: Sect. III.B.3].
+- *Result.* DESI DR2 with CMB: $10^3\Omega_k$ = 2.3 ± 1.1 (arXiv:2503.14738) [src: Table V]. Weiner converts his full acoustic-scale result (DESI DR2 and the CMB, with a CMB prior on the baryon and CDM densities) to 2.4 ± 1.1, taking a matter density of 0.295; his estimate from the interval alone gives nearly the same ratio of curvature to matter density (arXiv:2603.18131) [src: Sect. III.B.3; Fig. 7].
 - *Degeneracy with the mass.* Keeping the acoustic angle fixed requires $1.4\Omega_{k}=0.4f_{\nu}$, a slope $\Delta f_{\nu}/\Delta\Omega_{k}=3.5$. It is "not exact", since BAO also constrain the shape of the expansion and CMB lensing probes growth (arXiv:2505.00659) [src: Sect. 3, inline].
 - *Cost.* The preferred value lowers CMB lensing by just over a percent, so it slightly worsens the lensing excess, a penalty that grows for heavier neutrinos (arXiv:2603.18131) [src: Sect. III.B.3]. <!-- num: not a value -->
 - *With dark energy.* If w0wa is free and supernovae are added, DESI finds curvature within 1σ of flat, and freeing curvature "does not shift the posterior in w0 and wa towards ΛCDM" (arXiv:2503.14738) [src: Table V; Sect. VII.C].
@@ -213,7 +213,7 @@ Relative to ΛCDM, with CMB, DESI DR2 and the 5×2pt data of ACT DR6 lensing, DE
 - Data: DESI Collaboration 2025, arXiv:2503.14738, Sects. VI, VII.C and VIII.
 - Foundation of the geometric reading: Loverde & Weiner 2024, arXiv:2410.00090, Sects. II.B and IV.
 - The clearest separation of the two discrepancies: Lynch & Knox 2025, arXiv:2503.14470, Sects. II.D and V.
-- Newest general framing, with analytic sensitivities for every high-redshift reading: Weiner 2026, arXiv:2603.18131.
+- A recent general framing, with analytic sensitivities to recombination, dark-matter dynamics, curvature, neutrino masses and dark energy: Weiner 2026, arXiv:2603.18131.
 - Signed masses: Elbers et al. 2024, arXiv:2407.10965; Green & Meyers 2024, arXiv:2407.07878; Ge et al. 2026, arXiv:2610.20977.
 - Optical depth: Sailer et al. 2025, arXiv:2504.16932; Jhaveri et al. 2025, arXiv:2504.21813; against it, Thornton et al. 2026, arXiv:2612.07860.
 - Curvature: Chen & Zaldarriaga 2025, arXiv:2505.00659.
