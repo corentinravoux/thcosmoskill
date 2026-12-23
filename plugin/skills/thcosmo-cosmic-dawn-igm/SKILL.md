@@ -20,6 +20,9 @@ an equation or a number enters a manuscript.
 | Post-front temperatures, smoothing scale, forest and background effects, heating floors, accuracy of perturbative 21 cm models, clumping values, history of key results | `references/results.md` |
 | When each approximation holds and how it fails; convention traps; referee checklist | `references/approximations.md` |
 | CMB and Lyα heating disputes, multiple scattering, EDGES, photon budget, end of reionisation, helium timing, forest modelling, forecasts, stale claims | `references/open-questions.md` |
+| How $x_\alpha$, $S_\alpha$ and the colour temperature follow from the resonant line profile (recoil, spin exchange, Fokker–Planck expansion); ranges of the fits; how the Lyα heating rate is obtained and why published rates differ; the two arguments on CMB heating step by step | `deep/lyman-alpha-coupling-and-heating.md` |
+| How the bias expansion of a line-of-sight dependent tracer, the velocity-gradient bias, the one-loop 3D flux power and its integral to the 1D power are obtained; the counterterms of the 1D power; priors on the coefficients from simulations | `deep/forest-bias-and-one-loop-eft.md` |
+| How an excursion-set ionisation field is built (barrier, filter, flagging, partial cells, sinks, mean free path); where photons are lost and how much; the conserving and calibrated schemes and their effect on history, H I bias and 21 cm power; what radiative transfer tests | `deep/excursion-set-reionisation-and-photon-conservation.md` |
 | Bibliography with versions read; subtopics and where they come from | `references/sources.tsv`, `references/subtopics.tsv` |
 
 ## What an expert holds in mind
@@ -80,10 +83,10 @@ Answer at the lowest level that answers the question, then stop.
 |---|---|---|
 | L1 | this file only | the headline equations and values, the state of the domain, the checks a referee makes, the errors that recur |
 | L2 | one file of `references/` | what this file does not hold: the formalism and its conventions, the model landscape, other results and their history, the validity of each approximation, open questions |
-| L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
+| L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 4k; approximations 5k; formalism 18k; models 6k; open 4k; results 4k.
+Sizes, in thousands of tokens: L1 5k; approximations 5k; formalism 18k; models 6k; open 4k; results 4k; deep/excursion-set-reionisation-and-photon-conservation 13k; deep/forest-bias-and-one-loop-eft 14k; deep/lyman-alpha-coupling-and-heating 14k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 

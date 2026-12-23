@@ -1,4 +1,5 @@
 key	id	version	first_author	year	title	role
+Rybicki1993	astro-ph/9312006	v1	Rybicki	1993	The Time Development of a Resonance Line in the Expanding Universe	foundation
 Hui1996	astro-ph/9612232	v1	Hui	1996	Equation of State of the Photoionized Intergalactic Medium	foundation
 Madau1996	astro-ph/9608010	v1	Madau	1996	21-cm Tomography of the Intergalactic Medium at High Redshift	foundation
 Croft1997	astro-ph/9708018	v1	Croft	1997	Recovery of the Power Spectrum of Mass Fluctuations from Observations of the Lyman-alpha Forest	foundation
@@ -10,12 +11,18 @@ Abel1999	astro-ph/9903102	v1	Abel	1999	Radiative Transfer Effects during Photohe
 Chen2003	astro-ph/0303395	v3	Chen	2003	The Spin-Kinetic Temperature Coupling and the Heating Rate due to Lyman Alpha Scattering before Reionization: Predictions for 21cm Emission and Absorption	results
 Barkana2004	astro-ph/0409572	v3	Barkana	2004	A Method for Separating the Physics from the Astrophysics of High-Redshift 21cm Fluctuations	foundation
 Furlanetto2004	astro-ph/0403697	v1	Furlanetto	2004	The Growth of HII Regions During Reionization	foundation
+Chuzhoy2005	astro-ph/0512206	v3	Chuzhoy	2005	UV pumping of hyperfine transitions in the light elements, with application to 21-cm hydrogen and 92-cm deuterium lines from the early universe	foundation
 Furlanetto2005	astro-ph/0505065	v2	Furlanetto	2005	Taxing the Rich: Recombinations and Bubble Growth During Reionization	model
 Hirata2005	astro-ph/0507102	v2	Hirata	2005	Wouthuysen-Field coupling strength and application to high-redshift 21 cm radiation	foundation
+Chuzhoy2006	astro-ph/0604483	v4	Chuzhoy	2006	Heating and cooling of the intergalactic medium by resonance photons	results
 Furlanetto2006	astro-ph/0608067	v1	Furlanetto	2006	Spin Exchange Rates in Electron-Hydrogen Collisions	results
 Furlanetto2006b	astro-ph/0608032	v2	Furlanetto	2006	Cosmology at Low Frequencies: The 21 cm Transition and the High-Redshift Universe	review
 Furlanetto2006c	astro-ph/0604080	v1	Furlanetto	2006	Redshifted 21 Centimeter Emission from Minihalos Before Reionization	results
+Furlanetto2006d	astro-ph/0605680	v1	Furlanetto	2006	The Scattering of Lyman-series Photons in the Intergalactic Medium	method
+Meiksin2006	astro-ph/0603855	v2	Meiksin	2006	Energy transfer by the scattering of resonant photons	method
 Pritchard2006	astro-ph/0607234	v2	Pritchard	2006	21 cm fluctuations from inhomogeneous X-ray heating before reionization	results
+Rybicki2006	astro-ph/0603047	v1	Rybicki	2006	Improved Fokker-Planck Equation for Resonance Line Scattering	method
+Zahn2006	astro-ph/0604177	v2	Zahn	2006	Simulations and Analytic Calculations of Bubble Growth During Hydrogen Reionization	method
 Meiksin2007	0711.3358	v3	Meiksin	2007	The Physics of the Intergalactic Medium	review
 McQuinn2008	0807.2799	v3	McQuinn	2008	HeII Reionization and its Effect on the IGM	results
 Mesinger2010	1003.3878	v1	Mesinger	2010	21cmFAST: A Fast, Semi-Numerical Simulation of the High-Redshift 21-cm Signal	code
@@ -24,11 +31,13 @@ Zahn2010	1003.3455	v1	Zahn	2010	Comparison Of Reionization Models: Radiative Tra
 Haardt2011	1105.2039	v3	Haardt	2011	Radiative transfer in a clumpy universe: IV. New synthesis models of the cosmic UV/X-ray background	model
 Mao2011	1104.2094	v4	Mao	2011	Redshift Space Distortion of the 21cm Background from the Epoch of Reionization I: Methodology Re-examined	method
 Pritchard2011	1109.6012	v2	Pritchard	2011	21-cm cosmology	review
+Higgins2012	1206.6759	v1	Higgins	2012	The scattering of LyA radiation in the intergalactic medium: numerical methods and solutions	method
 Seljak2012	1201.0594	v1	Seljak	2012	Bias, redshift space distortions and primordial nongaussianity of nonlinear transformations: application to Lyman alpha forest	foundation
 So2013	1311.2152	v1	So	2013	Direct Numerical Simulation of Reionization II: Recombinations, Clumping Factors, and the Photon Budget for Reionization	results
 Fialkov2014	1402.0940	v1	Fialkov	2014	The observable signature of late heating of the Universe during cosmic reionization	results
 GontchoAGontcho2014	1404.7425	v1	Gontcho A Gontcho	2014	On the effect of the ionising background on the Lyα forest autocorrelation function	method
 Kaurov2014	1412.5607	v2	Kaurov	2014	Cosmic Reionization On Computers III. The Clumping Factor	results
+Majumdar2014	1403.0941	v2	Majumdar	2014	On the use of semi-numerical simulations in predicting the 21-cm signal from the epoch of reionization	critique
 Pontzen2014	1402.0506	v2	Pontzen	2014	Scale-dependent bias in the BAO-scale intergalactic neutral hydrogen	method
 Sobacchi2014	1402.2298	v1	Sobacchi	2014	Inhomogeneous recombinations during cosmic reionization	results
 ArinyoiPrats2015	1506.04519	v2	Arinyo-i-Prats	2015	The Non-Linear Power Spectrum of the Lyman Alpha Forest	results
@@ -39,9 +48,13 @@ McQuinn2015	1512.00086	v3	McQuinn	2015	The Evolution of the Intergalactic Medium
 McQuinn2015b	1505.07875	v3	McQuinn	2015	On the intergalactic temperature-density relation	method
 Paranjape2015	1512.01345	v2	Paranjape	2015	Photon Number Conserving Models of H II Bubbles during Reionization	method
 UptonSanderbeck2015	1511.05992	v2	Upton Sanderbeck	2015	Models of the Thermal Evolution of the Intergalactic Medium After Reionization	model
+Ghara2017	1710.09397	v1	Ghara	2017	Prediction of the 21-cm signal from reionization: comparison between 3D and 1D radiative transfer schemes	critique
 Choudhury2018	1807.00836	v2	Choudhury	2018	Photon number conservation and the large-scale 21 cm power spectrum in semi-numerical models of reionization	method
 DAloisio2018	1807.09282	v2	D'Aloisio	2018	Heating of the Intergalactic Medium by Hydrogen Reionization	results
+Desjacques2018	1806.04015	v2	Desjacques	2018	The Galaxy Power Spectrum and Bispectrum in Redshift Space	method
 Feng2018	1802.07432	v1	Feng	2018	Enhanced global signal of neutral hydrogen due to excess radiation at cosmic dawn	model
+Garny2018	1805.12203	v1	Garny	2018	Lyman-$α$ forest constraints on interacting dark sectors	method
+Hutter2018	1803.00088	v1	Hutter	2018	The accuracy of semi-numerical reionization models in comparison with radiative transfer simulations	critique
 Irsic2018	1801.02671	v2	Iršič	2018	Absorber Model: the Halo-like model for the Lyman-alpha forest	model
 Kulkarni2018	1809.06374	v2	Kulkarni	2018	Large Lyman-alpha opacity fluctuations and low CMB tau in models of late reionization with large islands of neutral hydrogen extending to z<5.5	model
 McQuinn2018	1806.08372	v3	McQuinn	2018	The observable 21cm signal from reionization may be perturbative	method
@@ -60,6 +73,7 @@ Mittal2020	2009.10746	v3	Mittal	2020	Lyman-$α$ coupling and heating at Cosmic D
 Bosman2021	2108.03699	v2	Bosman	2021	Hydrogen reionisation ends by $z=5.3$: Lyman-$α$ optical depth measured by the XQR-30 sample	constraint
 Chen2021	2103.13498	v2	Chen	2021	The Ly$α$ forest flux correlation function: a perturbation theory perspective	method
 Davies2021	2105.10518	v1	Davies	2021	The Predicament of Absorption-Dominated Reionization: Increased Demands on Ionizing Sources	critique
+Davies2021b	2103.09821	v2	Davies	2021	Improved treatments of the ionizing photon mean free path in semi-numerical simulations of reionization	method
 Meiksin2021	2105.14516	v1	Meiksin	2021	Intergalactic heating by Lyman-alpha photons including hyperfine structure corrections	critique
 Park2021	2112.05184	v2	Park	2021	Calibrating excursion set reionization models to approximately conserve ionizing photons	method
 Reis2021	2101.01777	v2	Reis	2021	The subtlety of Ly-a photons: changing the expected range of the 21-cm signal	results
@@ -74,21 +88,35 @@ Qin2022	2205.06270	v2	Qin	2022	An Effective Bias Expansion for 21 cm Cosmology i
 Ivanov2023	2309.10133	v3	Ivanov	2023	Don't miss the forest for the trees: the Lyman alpha forest power spectrum in effective field theory	method
 Keating2023	2308.05800	v1	Keating	2023	JWST observations of galaxy damping wings during reionization interpreted with cosmological simulations	critique
 Munoz2023	2302.08506	v2	Muñoz	2023	An Effective Model for the Cosmic-Dawn 21-cm Signal	model
+Schaeffer2023	2305.15466	v2	Schaeffer	2023	BEoRN: A fast and flexible framework to simulate the epoch of reionisation and cosmic dawn	code
 Sinigaglia2023	2305.10428	v3	Sinigaglia	2023	Field-level Lyman-alpha forest modelling in redshift space via augmented non-local Fluctuating Gunn-Peterson Approximation	model
 Wells2023	2310.15226	v2	Wells	2023	Emergence of the Temperature-Density Relation in the Low-Density Intergalactic Medium	results
 Baradaran2024	2406.13079	v1	Baradaran	2024	Predicting the 21 cm field with a Hybrid Effective Field Theory approach	method
 Davies2024	2406.18186	v2	Davies	2024	The Predicament of Absorption-dominated Reionization II: Observational Estimate of the Clumping Factor at the End of Reionization	constraint
+DeBelsunce2024	2412.06892	v1	de Belsunce	2024	The ACCEL2 Project: Precision Measurements of EFT Parameters and BAO Peak Shifts for the Lyman-$α$ Forest	results
 Ivanov2024	2405.13208	v2	Ivanov	2024	Fundamental physics with the Lyman-alpha forest: constraints on the growth of structure and neutrino masses from SDSS with effective field theory	constraint
 Munoz2024	2404.07250	v2	Muñoz	2024	Reionization after JWST: a photon budget crisis?	critique
+Qin2024	2412.00799	v1	Qin	2024	Percent-level timing of reionization: self-consistent, implicit-likelihood inference from XQR-30+ Ly$α$ forest data	constraint
+Raste2024	2406.16542	v2	Raste	2024	Thermal Evolution of the IGM due to Lyman-α photons during the Cosmic Dawn	results
 Austin2025	2512.10839	v1	Austin	2025	Resolving the ionizing photon budget crisis with JWST/NIRCam HII clumping constraints at z=6	constraint
+Choudhury2025	2504.03384	v2	Choudhury	2025	Capturing Small-Scale Reionization Physics: A Sub-Grid Model for Photon Sinks with SCRIPT	method
 Chudaykin2025	2501.04770	v2	Chudaykin	2025	Lyman Alpha Forest - Halo Cross-Correlations in Effective Field Theory	method
 Gnedin2025	2504.10571	v2	Gnedin	2025	Do We Know How to Model Reionization?	critique
+Gnedin2025b	2512.02094	v3	Gnedin	2025	Photon (Non)Conservation in the Reduced Speed of Light Approximation and How to (Almost) Fix It	critique
 Kist2025	2504.14746	v1	Kist	2025	A local, topology-independent parameterization of quasar IGM damping wings	method
 Oku2025	2511.09364	v2	Oku	2025	Recombination Clumping Factor of Physically Defined Intergalactic Medium at the Epoch of Reionization	results
+Park2025	2509.11055	v1	Park	2025	The Signature of Sub-galactic Dark Matter Clumping in the Global 21-cm Signal of Hydrogen	results
+Pundir2025	2509.13690	v2	Pundir	2025	Conditioning halos on the tidal environment for fast and accurate HI power spectra during reionization	method
+Raste2025	2506.12827	v2	Raste	2025	21 cm Signal from the Thermal Evolution of Lyman-$α$ during Cosmic Dawn	results
+Wyatt2025	2510.09750	v1	Wyatt	2025	The effect of a short mean free path on HII regions and 21-cm tomography during reionization	model
+Autieri2026	2608.21226	v1	Autieri	2026	Physical Calibration of a Minimal Effective Field Theory of the Three-Dimensional Lyman-$α$ Forest	critique
+Barkana2026	2606.29903	v1	Barkana	2026	High-Redshift Signatures from the Cosmic Dawn and the Epoch of Reionization	review
 Cain2026	2608.28745	v1	Cain	2026	Super-Eddington Little Blue Dots May Reionize Helium Too Early	constraint
 Cain2026b	2606.19449	v2	Cain	2026	A self-consistent analytical model for both the photoionization rate and reionization history	method
 DAloisio2026	2611.38158	v2	D'Aloisio	2026	Models of the declining ionizing emissivity near the end of reionization	model
 DeBelsunce2026	2606.26234	v1	de Belsunce	2026	Lyman-Alpha Forest and its Cross-Correlation with High-Redshift Galaxies in Effective Field Theory at the Field Level	method
+DeBelsunce2026b	2611.17405	v1	de Belsunce	2026	Full-shape analysis of the Lyman-alpha forest power spectrum and bispectrum: validation on simulations	results
+Dhandha2026	2612.03957	v1	Dhandha	2026	Soft-photon heating in a bubbly Universe: impact of phenomenological radio excess on 21-cm observables	results
 Flitter2026	2601.14360	v2	Flitter	2026	Semi-analytical approach to Ly$α$ multiple-scattering in 21-cm signal simulations	method
 Fronenberg2026	2610.40300	v1	Fronenberg	2026	Toward a Complete Interpretation of Global 21 cm Absorption Signals Using the Radio CMB	forecast
 Gaikwad2026	2612.02601	v1	Gaikwad	2026	Reconciling mean free path measurements from Ly-continuum profile and Ly$α$ forest at the end of reionization	constraint
@@ -97,6 +125,8 @@ Holder2026	2605.22934	v1	Holder	2026	The $τ$ of Neutral Hydrogen: Increased CMB
 Horowitz2026	2612.16179	v1	Horowitz	2026	platypus: Cosmological Field Level Inference and Rapid Mock Generation for the Ly$α$ Forest	code
 Irsic2026	2609.16992	v1	Iršič	2026	Lyman-$α$ forest 1D flux power spectrum constraints on QSO-assisted reionization models	constraint
 Karacayl2026	2604.09407	v2	Karaçaylı	2026	Analytic compression of the effective field theory of the Lyman-alpha forest	forecast
+Katz2026	2603.04542	v2	Katz	2026	Beyond21: A Global Framework for Cosmic Dawn and Reionization Within and Beyond the Standard Model	code
+Klocke2026	2612.02564	v1	Klocke	2026	What would it take to robustly identify deviations from cold dark matter in the Lyman-$α$ forest?	method
 Madden2026	2612.25803	v1	Madden	2026	Morphology of Helium Reionization via the kSZ Effect	forecast
 Meiksin2026	2607.03400	v1	Meiksin	2026	The heating rate of the Intergalactic Medium by Lyman-$α$ photon scattering	critique
 Murray2026	2605.16643	v2	Murray	2026	The EDGES Analysis Pipeline: Description and Validation	data
