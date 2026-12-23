@@ -61,7 +61,7 @@ Snapshot: 2026-12-23
 ## Photon budget and clumping
 <!-- key: photon-budget-and-clumping -->
 
-- **Too many photons?** Muñoz et al. 2024: galaxies observed down to $M_{\rm UV}<-15$, with JWST-inferred efficiencies, "would end" reionisation "too early" (arXiv:2404.07250) [src: abstract].
+- **Too many photons?** Muñoz et al. 2024: galaxies observed down to $M_{\rm UV}<-15$, with JWST-inferred efficiencies and the significant escape fractions that low-redshift studies predict for faint galaxies, at face value "would end" reionisation "too early" (arXiv:2404.07250) [src: abstract].
 - **More sinks.** Davies et al. 2021 derive $6.1^{+11}_{-2.4}$ photons per baryon from a short mean free path at $z=6$ combined with the dark-pixel fraction (arXiv:2105.10518) [src: abstract]; Davies et al. 2024 find C ≈ 12 (arXiv:2406.18186) [src: abstract]. Austin et al. 2025 need a recombination-weighted $C=6.2^{+4.1}_{-2.1}$ at z ≃ 6, with the luminosity function extrapolated to $M_{\rm UV}=-13.5$, and say that this "resolves the ionizing photon budget crisis" (arXiv:2512.10839) [src: abstract].
 - **Against strong clumping.** Radiation-hydrodynamics gives a relaxed value near 3 (arXiv:2002.02467) [src: abstract] and Oku & Cen find C ~ 3 at $z=6$ (arXiv:2511.09364) [src: abstract]. Gaikwad et al. 2026 revise the mean free path upward by modelling patchy reionisation and the quasar proximity effect, which supports early onset "without invoking excessive IGM clumping" (arXiv:2612.02601) [src: abstract].
 - `[der]` The factors compared here have different definitions (fixed Case B coefficient, recombination-weighted, density only), so part of the spread is definitional; see `formalism.md`.

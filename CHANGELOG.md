@@ -5,6 +5,37 @@ and the record of every gate (the gate log) are kept by the maintainers
 outside the repository since 2026-11-20; paths under `docs/` in the entries
 below refer to the repository before that move.
 
+## 0.7.0 — 2026-12-23
+
+Wave 5: two new domains, and the hub completed for them. Manifest
+`releases/0.7.0.tsv` (227 sections added,
+20 changed, none moved or retired, against `v0.6.0`).
+
+- **`thcosmo-fundamental-theory`** (new; 10 subtopics, 122 sources, three
+  dossiers): moduli stabilisation, de Sitter constructions and their
+  critiques, swampland conjectures, trans-Planckian censorship, string
+  inflation and quintessence, the no-boundary and tunnelling states, loop
+  quantum cosmology, cosmological holography, bounces and ekpyrosis.
+- **`thcosmo-cosmic-dawn-igm`** (new; 14 subtopics, 174 sources, three
+  dossiers): thermal and ionisation state of the intergalactic medium, Lyα
+  forest theory and its effective field theory, ultraviolet background,
+  21 cm spin temperature, global signal, power spectrum and forest,
+  Population III feedback, clumping, bubble models and photon conservation.
+- **Hub.** Recurrent slips, referee checklists, methods index, stale claims
+  and the field-state digest now cover the seventeen domains.
+- **Printed slips in the literature.** 28 more rows in `stale-claims.md`. The
+  one to know: the coefficient 1.12 in the common fit of the Lyα coupling
+  suppression, $S_\alpha$ (0.803 in its other form), is not the first-order
+  term it is said to keep; 1.79 is.
+- **Author credits.** "et al." on one- and two-author papers corrected in all
+  skills, against the arXiv author lists.
+- **Check.** Every line added to the hub was re-read in the cited paper by an
+  independent reviewer: 3 wording errors in 121 rows, fixed. The two domains
+  and their dossiers went through independent draws until the last found no
+  equation or number error; those last draws found up to 3 wording slips in
+  59 items (a dropped hedge, condition or place), fixed, so a few more of
+  that kind are likely to remain.
+
 ## 0.6.0 — 2026-12-21
 
 Hub completed after wave 4. Manifest `releases/0.6.0.tsv` (36 sections added,

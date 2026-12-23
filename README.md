@@ -10,13 +10,14 @@ each model, the range of validity of each approximation, and the statements
 still in circulation that are out of date. When it matters, Claude reads the
 paper again rather than trusting the skill.
 
-**Status: release 0.6.0.** The hub and seventeen domain skills are built.
-Thirteen have dossiers: LSS perturbation theory, inflation, primordial
+**Status: release 0.7.0.** The hub and seventeen domain skills are built.
+Fifteen have dossiers: LSS perturbation theory, inflation, primordial
 correlators, modified gravity, dark energy, dark-matter models, neutrinos
 and light relics, cosmological gravitational waves, baryogenesis and phase
 transitions, primordial black holes and defects, cosmological
-perturbations, nonlinear structure, relativistic cosmology. Thermal history
-and CMB physics have no dossiers yet. 1273 distinct sources checked
+perturbations, nonlinear structure, relativistic cosmology, fundamental
+theory, cosmic dawn and the intergalactic medium. Thermal history and CMB
+physics have no dossiers yet. 1557 distinct sources checked
 against arXiv. The other domains are planned, in the order of the build
 plan kept with the maintainers.
 Until a domain exists, the hub says that the suite holds no material on it.
@@ -151,8 +152,7 @@ Each answer ends with a line such as
 
 ## Domains
 
-In build order (plan v2): the pilot, the three domains of milestone 0.2
-(built), then the rest (planned).
+In build order; the last two are not built.
 
 | Skill | Covers |
 |---|---|
@@ -177,7 +177,7 @@ In build order (plan v2): the pilot, the three domains of milestone 0.2
 | `thcosmo-theory-codes` | Boltzmann codes and forks, PT codes, solvers (built only if the evaluation asks for it) |
 | `thcosmo-tensions-model-building` | theory responses to H0, S8, DESI dark energy and other anomalies (last) |
 
-Each domain skill will have the same shape: a `SKILL.md`, five reference
+Each domain skill has the same shape: a `SKILL.md`, five reference
 files (`formalism`, `models` with one card per model, `results`,
 `approximations`, `open-questions`), a bibliography `sources.tsv` with the
 arXiv version read, a subtopic list `subtopics.tsv`, and up to six dossiers

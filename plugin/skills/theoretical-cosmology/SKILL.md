@@ -8,7 +8,7 @@ description: Use when reviewing, deriving, planning or fact-checking theoretical
 ## State of the suite
 <!-- key: state-of-the-suite -->
 
-Version 0.6.0 <!-- num: not a value -->: the hub and seventeen domain skills are built,
+Version 0.7.0 <!-- num: not a value -->: the hub and seventeen domain skills are built,
 `thcosmo-lss-perturbation-theory`, `thcosmo-inflation`,
 `thcosmo-primordial-correlators`, `thcosmo-modified-gravity`,
 `thcosmo-dark-energy`, `thcosmo-dark-matter-models`,
@@ -174,7 +174,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; adapters 3k; conventions 13k; field-state-2026 9k; methods-index 9k; review-checklists 6k; review-rubric 11k; stale-claims 23k; suite-conventions 4k.
+Sizes, in thousands of tokens: L1 5k; adapters 3k; conventions 13k; field-state-2026 10k; methods-index 9k; review-checklists 6k; review-rubric 11k; stale-claims 23k; suite-conventions 4k.
 
 Not swept for newer papers since the snapshot of the suite.
 

@@ -45,7 +45,7 @@ an equation or a number enters a manuscript.
 - With H₂ self-shielding, raising the Lyman–Werner background from zero to $J_{21}$ doubles the critical halo mass for Population III stars, an increase nearly an order of magnitude smaller than in earlier results without self-shielding (arXiv:2010.04169) [src: Sect. 5, item 3]; whether that mass depends on redshift differs between simulations (arXiv:2008.05663) [src: Sect. 4.3; arXiv:2010.04169, Sect. 4.3].
 - ${dQ_{\rm HII}\over dt}={\dot{n}_{\rm ion}\over\bar{n}_{\rm H}}-{Q_{\rm HII}\over\bar{t}_{\rm rec}}$ (arXiv:astro-ph/9809058) [src: Sect. 3.1, Eq. 20] assumes that all escaping photons are absorbed by the diffuse gas and can return values above one; its escape fraction and clumping factor "are not independent" (arXiv:2208.02260) [src: Sect. 5.1, text after Eq. 36].
 - Simulated clumping factors peak at 5–20 after an ionisation front and relax to about 3 within 300 Myr (arXiv:2002.02467) [src: abstract]; the mean free path and photoionisation rate measured at $z=5$–6 give about 12 under ionisation equilibrium (arXiv:2406.18186) [src: abstract].
-- Excursion-set ionisation maps do not conserve photon number, and their large-scale H I bias can be non-converged by as much as 20–25 % in conservative implementations with cells of 5–10 $h^{-1}$cMpc, even when the photon non-conservation is only 3–4 % (arXiv:1807.00836) [src: abstract].
+- Excursion-set ionisation maps do not conserve photon number, and their large-scale H I bias can be non-converged by as much as about 20–25 % in conservative implementations with cells of 5–10 $h^{-1}$cMpc, even when the photon non-conservation is only about 3–4 % (arXiv:1807.00836) [src: abstract].
 
 ## Checks a referee makes
 <!-- key: checks-a-referee-makes -->

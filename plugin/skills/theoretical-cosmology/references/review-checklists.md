@@ -68,8 +68,8 @@ Snapshot: 2026-10-30; lists written 2026-12-17, those of the last two of the sev
 - swampland argument: which conjecture (original, refined, strong, asymptotic, TCC), which constant, which regime; not cited as a theorem (arXiv:1810.05506; arXiv:2603.25797, Sect. 2.4)
 - string inflation: the checklist of arXiv:1404.2601, Sect. 4.6, with the corrections to the inflaton potential from every moduli-stabilising effect
 - quantum cosmology: contour, lapse range and normalisation stated (arXiv:1703.02076; arXiv:1705.05340; arXiv:2602.02682)
-- LQC: assumptions on the state behind the effective equation; quantisation scheme of the perturbations named (arXiv:2612.10143, Sects. 2.2, 5.3)
-- bounce: how the NEC is violated, stability of the violating sector, anisotropy and curvature through contraction (arXiv:1603.05834, Sects. V.G, VI)
+- LQC: assumptions on the state behind the effective equation; quantisation scheme of the perturbations named (arXiv:2612.10143, Sects. 2.2, 5.3; Appendix A)
+- bounce: how the NEC is violated, stability of the violating sector, anisotropy and curvature through contraction (arXiv:1603.05834, Sects. V.D, V.G, VI)
 - observational verdicts with dataset and pivot; measured values from cosmoskill, not from theory papers
 
 ## Dark sector
