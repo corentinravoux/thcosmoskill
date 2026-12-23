@@ -8,7 +8,7 @@ Snapshot: 2026-12-23
 <!-- key: power-law-temperature-density-relation -->
 
 - **Assumes:** unshocked gas, photoheated long after reionisation; Hui & Gnedin derive it for overdensity ≲ 5 and uniform reionisation (arXiv:astro-ph/9612232) [src: abstract].
-- **Validated:** McQuinn & Upton Sanderbeck 2016 state that it should apply within Δz ~ 1–2 after a reionisation event (arXiv:1505.07875) [src: abstract]; in the CROC simulations the tight relation appears once the volume-weighted neutral fraction is in the range $10^{-4}$–$10^{-3}$ (arXiv:2310.15226) [src: abstract].
+- **Validated:** McQuinn & Upton Sanderbeck 2016 state that it should roughly apply Δz ~ 1–2 after a reionisation event (arXiv:1505.07875) [src: abstract]; in the CROC simulations the tight relation appears once the volume-weighted neutral fraction is in the range $10^{-4}$–$10^{-3}$ (arXiv:2310.15226) [src: abstract].
 - **Fails:** during reionisation: recently reionised regions "should exhibit a mildly inverted" relation (arXiv:1807.09282) [src: Sect. 5 (PDF v2)], and He II reionisation produces a wide dispersion (arXiv:0807.2799) [src: abstract].
 - **Cite:** Hui & Gnedin 1997; McQuinn & Upton Sanderbeck 2016 (arXiv:1505.07875).
 
@@ -32,14 +32,14 @@ Snapshot: 2026-12-23
 <!-- key: approximate-damping-wing-profile -->
 
 - **Assumes:** Miralda-Escudé's Eq. 2, an inverse-wavelength fall-off, for a uniform neutral medium (arXiv:astro-ph/9708253) [src: Sect. 2, Eq. 2].
-- **Validated:** near the resonance; the exact integral differs from it by "about 20%" at $\Delta\lambda/\lambda=0.02$ and "a factor of 2" at 0.06 (arXiv:astro-ph/9708253) [src: Sect. 2, text after Eq. 2].
+- **Validated:** near the resonance; in the example of a source at $z=9$ the exact integral differs from it by "about 20%" at $\Delta\lambda/\lambda=0.02$ and "a factor of 2" at 0.06 (arXiv:astro-ph/9708253) [src: Sect. 2, text after Eq. 2].
 - **Fails:** in a patchy medium: against simulations the analytic wing agrees well redward of Lyα, but not blueward, where residual neutral hydrogen saturates the absorption (Keating et al. 2023, arXiv:2308.05800) [src: abstract].
 - **Cite:** Miralda-Escudé 1998, Appendix Eqs. 4–5 (PDF v1), for the exact form; Kist et al. 2025 for summary statistics of the local neutral gas, which reduce the scatter of the transmission to ≲ 1 % when combined with the quasar lifetime (arXiv:2504.14746) [src: abstract].
 
 ## Fluctuating Gunn–Peterson approximation
 <!-- key: fluctuating-gunn-peterson-approximation -->
 
-- **Assumes:** photoionisation equilibrium and a power-law temperature–density relation (arXiv:astro-ph/9708018) [src: Sect. 2.1, text around Eqs. 1–2]; the velocity gradient of the Hubble flow, "ignoring peculiar velocities" (arXiv:1512.00086) [src: Sect. 2.1, text after Eq. 1].
+- **Assumes:** photoionisation equilibrium and a power-law temperature–density relation (arXiv:astro-ph/9708018) [src: Sect. 2.1, text around Eqs. 1–2]; the velocity gradient of the Hubble flow, "ignoring peculiar velocities" (arXiv:1512.00086) [src: Sect. 2.1, footnote 1 (PDF v3)].
 - **Validated:** "an excellent description of the IGM in lower-density regions" in four hydrodynamical simulations at Cosmic Noon (arXiv:2201.10169) [src: abstract].
 - **Fails:** at higher density, by feedback and by hydrodynamical effects of non-linear growth (same place); platypus, which integrates velocities and thermal broadening, reduces the mean-squared error of the flux field 3.3 times at $z=3$ and about 5 times at $z=2$ relative to it, against Nyx simulations (arXiv:2612.16179) [src: abstract].
 - **Cite:** Croft et al. 1998 (arXiv:astro-ph/9708018); Kooistra et al. 2022 (arXiv:2201.10169).
@@ -79,9 +79,9 @@ Snapshot: 2026-12-23
 ## Diffusion approximation for Lyα scattering
 <!-- key: diffusion-approximation-for-lyalpha-scattering -->
 
-- **Assumes:** many small frequency shifts, so that the line profile obeys a Fokker–Planck equation (arXiv:astro-ph/0303395) [src: abstract].
+- **Assumes:** a spectral feature wide compared with the frequency change in a typical scattering; Chen & Miralda-Escudé call this the Fokker–Planck approximation (arXiv:astro-ph/0303395) [src: Sect. 2, text before Eq. 12]. Meiksin separates the diffusion approximation from the Fokker–Planck one, which conserves both photon number and energy (arXiv:2607.03400) [src: Sect. 2 (PDF v1)].
 - **Validated:** the approximate spectrum agrees with more detailed numerical calculations for $T_K<1000$ K, as Reis et al. report from Furlanetto & Pritchard 2006 (arXiv:2101.01777) [src: Sect. 3.2.1, text after Eq. 16]; the suppression factor $S_\alpha\approx\exp(-1.79\alpha)$, α a combination of line parameters and temperature, is accurate at the 5 % level for $T_K\gtrsim1$ K and large Gunn–Peterson depth (arXiv:1109.6012) [src: Sect. 2.3, text after Eq. 14, citing its Ref. 30].
-- **Fails:** for the recoil heating by point continuum sources at $z=10$ in 10 K gas, "a factor 3.8 too large" (arXiv:2607.03400) [src: Sect. 3 (PDF v1)].
+- **Fails:** the diffusion approximation, for the recoil heating by point continuum sources at $z=10$ in 10 K gas, "a factor 3.8 too large" (arXiv:2607.03400) [src: Sect. 3 (PDF v1)].
 - `[der]` An accurate coupling factor therefore does not guarantee an accurate heating rate.
 - **Cite:** Chen & Miralda-Escudé 2004 (arXiv:astro-ph/0303395); Hirata 2006 (arXiv:astro-ph/0507102); Meiksin 2026 (arXiv:2607.03400).
 
@@ -113,7 +113,7 @@ Snapshot: 2026-12-23
 
 - **Assumes:** one volume-averaged number for all sinks, and regions large compared with the clumps (arXiv:astro-ph/9809058) [src: Sect. 3.1, text after Eq. 19].
 - **Validated:** revised versions agree with simulations: "to high accuracy" (So et al. 2014, arXiv:1311.2152) [src: abstract]; below 7 % for the mass-weighted models of Chen et al. against their own simulations (arXiv:2004.07854) [src: abstract].
-- **Fails:** the clumping factor evolves after each front passes, from 5–20 to about 3 (arXiv:2002.02467) [src: abstract]; its value depends on the density threshold, the temperature weighting and the ionised fraction (arXiv:2004.07854; arXiv:2606.18382) [src: abstracts].
+- **Fails:** the clumping factor evolves after each front passes, from 5–20 to about 3 (arXiv:2002.02467) [src: abstract]; its value depends on the density threshold (arXiv:2004.07854) [src: Sects. 3.1–3.3], on the ionised fraction (same paper) [src: abstract] and on the temperature weighting (arXiv:2606.18382) [src: abstract].
 - **Cite:** Madau, Haardt & Rees 1999 (arXiv:astro-ph/9809058); Gnedin & Madau 2022 (arXiv:2208.02260).
 
 ## Excursion-set ionisation maps
@@ -127,10 +127,10 @@ Snapshot: 2026-12-23
 ## Convention traps
 <!-- key: convention-traps -->
 
-- `[der]` **γ or γ−1; β in four roles; η with either sign:** see the conventions table of `formalism.md`.
+- `[der]` **γ or γ−1; β in five roles; η with either sign:** see the conventions table of `formalism.md`.
 - **Bias of $F$ or of $F/\bar F-1$:** the two differ by the mean flux (arXiv:1201.0594) [src: Sect. 2.4, text after Eq. 2.17 (PDF v1)].
 - **Case A or Case B:** the choice changes with the paper; the Case B coefficient at 10,000 K is close to the Case A one at 20,000 K (arXiv:2406.18186) [src: Sect. 2, footnote 1 (PDF v2)].
-- **Colour temperature:** some papers define it from $J_\nu$ in a way that "does not obey detailed balance" (arXiv:astro-ph/0608032) [src: Sect. 2.3.2, text after Eq. 42].
+- **Colour temperature:** much of the literature defines it from $J_\nu$ in a way that "does not obey detailed balance" (arXiv:astro-ph/0608032) [src: Sect. 2.3.2, text after Eq. 42].
 - **Photon energy or number intensity:** 21 cm papers use the number intensity (arXiv:1109.6012) [src: Sect. 2.3, text after Eq. 12].
 - **Inside-out and outside-in:** the second refers to low- and high-density gas inside ionised regions, "with 'out' and 'in' referring to low and high density gas, respectively" (arXiv:2208.02260) [src: Sect. 5.2, text after Eq. 41]; the two pictures describe different scales `[der]`.
 

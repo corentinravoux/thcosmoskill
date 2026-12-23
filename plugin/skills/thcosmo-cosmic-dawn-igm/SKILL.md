@@ -7,7 +7,7 @@ description: Use when deriving, checking or reviewing the theory of the intergal
 
 Snapshot 2026-12-23. Every equation and number names its paper and
 the place it was read; no equation or number is derived by an agent.
-Conventions: overdensity $\Delta$ and contrast $\delta$; the temperature–density slope is $\gamma-1$; $\Gamma_{\rm HI}$ is the photoionisation rate per neutral atom; intensities are per unit energy in the reionisation papers and per photon in the 21 cm papers; the sign of the forest velocity-gradient variable, the recombination case and the clumping factor change from paper to paper; see `references/formalism.md`, Conventions. <!-- num: not a value --> Re-read the cited paper before
+Conventions: overdensity $\Delta$ and contrast $\delta$; the temperature–density slope is $\gamma-1$; $\Gamma_{\rm HI}$ is the photoionisation rate per neutral atom; intensities are energy intensities in the reionisation papers and photon-number intensities in the 21 cm papers; the sign of the forest velocity-gradient variable, the recombination case and the clumping factor change from paper to paper; see `references/formalism.md`, Conventions. <!-- num: not a value --> Re-read the cited paper before
 an equation or a number enters a manuscript.
 
 ## File map
@@ -29,8 +29,8 @@ an equation or a number enters a manuscript.
 - The temperature left by a hydrogen ionisation front depends mainly on the front speed over most of the parameter space: typically 17,000–22,000 K in the first half of reionisation, possibly 25,000–30,000 K near its end if fronts reach about $10^4$ km/s (arXiv:1807.09282) [src: abstract].
 - Pressure smoothing follows the thermal history: the filtering scale "at a given time is equal to the Jeans scale at some earlier time" (arXiv:astro-ph/9706219) [src: Sect. 3, text after Eq. 9].
 - The fluctuating Gunn–Peterson approximation gives $\tau\propto\rho_{b}^{2}T^{-0.7}$ in photoionisation equilibrium for temperatures near $10^4$ K (arXiv:astro-ph/9708018) [src: Sect. 2.1, Eq. 2, first proportionality]; against four hydrodynamical simulations at Cosmic Noon it is excellent at lower density and breaks down at higher density because of feedback (arXiv:2201.10169) [src: abstract].
-- The forest has a velocity bias because $F=e^{-\tau}$ is non-linear in a conserved quantity; $b_{\eta}=\left\langle F\mathrm{ln}F\right\rangle$ is exact only without thermal broadening (arXiv:1509.07875) [src: Sect. 2.2, Eq. 17; abstract].
-- One-loop effective field theory with free coefficients fits simulated 3D and 1D forest power below one percent up to k = 3 h Mpc⁻¹ at $z=2.8$ (arXiv:2309.10133) [src: abstract]; when the non-linear coefficients are no longer assumed to be cosmology-independent functions of the linear bias, the $\sigma_8$ limit from the SDSS one-dimensional power degrades by a factor of 3 (arXiv:2405.13208) [src: abstract].
+- The forest has a velocity bias because $F=e^{-\tau}$ is non-linear in a conserved quantity; $b_{\eta}=\left\langle F\mathrm{ln}F\right\rangle$ is exact only without thermal broadening (arXiv:1509.07875) [src: Sect. 2.2, Eq. 2.15 (PDF v2); abstract].
+- One-loop effective field theory with free coefficients fits simulated 3D and 1D forest power below one percent up to k = 3 h Mpc⁻¹ at $z=2.8$ (arXiv:2309.10133) [src: abstract]; when the assumption that the non-linear coefficients are cosmology-independent functions of the linear bias is loosened, the $\sigma_8$ limit from the SDSS one-dimensional power degrades by a factor of 3 (arXiv:2405.13208) [src: abstract].
 - When the Lyα colour temperature tends to the gas temperature, $1-\frac{T_{\gamma}}{T_{S}}=\frac{x_{c}+x_{\alpha}}{1+x_{c}+x_{\alpha}}\,\left(1-\frac{T_{\gamma}}{T_{K}}\right)$ (arXiv:1909.13740) [src: Sect. 1.2, Eq. 1.13].
 - Whether the CMB heats neutral gas through Lyα photons is disputed: a correction of about 10 % to the gas temperature at $z=17$ without X-ray heating (arXiv:1804.02406) [src: abstract], or negligible once a cancelling hyperfine term is kept, for hyperfine levels in a steady state (arXiv:2105.14516) [src: Sect. 2, text after Eq. 4].
 - The diffusion approximation overestimates the Lyα recoil heating efficiency 3.8 times in the case computed from the full transfer equation, point continuum sources at $z=10$ in gas at 10 K (arXiv:2607.03400) [src: Sect. 3 (PDF v1)].
@@ -38,7 +38,7 @@ an equation or a number enters a manuscript.
 - During reionisation the 21 cm field can be expanded in bias operators: a few percent for $k\lesssim0.8\,h$/Mpc and neutral fraction ≳ 0.4 against the THESAN simulations (arXiv:2205.06270) [src: abstract].
 - ${dQ_{\rm HII}\over dt}={\dot{n}_{\rm ion}\over\bar{n}_{\rm H}}-{Q_{\rm HII}\over\bar{t}_{\rm rec}}$ (arXiv:astro-ph/9809058) [src: Sect. 3.1, Eq. 20] assumes that all escaping photons are absorbed by the diffuse gas and can return values above one; its escape fraction and clumping factor "are not independent" (arXiv:2208.02260) [src: Sect. 5.1, text after Eq. 36].
 - Simulated clumping factors peak at 5–20 after an ionisation front and relax to about 3 within 300 Myr (arXiv:2002.02467) [src: abstract]; the mean free path and photoionisation rate measured at $z=5$–6 give about 12 under ionisation equilibrium (arXiv:2406.18186) [src: abstract].
-- Excursion-set ionisation maps lose photons, and their large-scale H I bias can be non-converged by as much as 20–25 % in conservative implementations with cells of 5–10 $h^{-1}$cMpc, even when the photon loss is only 3–4 % (arXiv:1807.00836) [src: abstract].
+- Excursion-set ionisation maps do not conserve photon number, and their large-scale H I bias can be non-converged by as much as 20–25 % in conservative implementations with cells of 5–10 $h^{-1}$cMpc, even when the photon non-conservation is only 3–4 % (arXiv:1807.00836) [src: abstract].
 
 ## Checks a referee makes
 <!-- key: checks-a-referee-makes -->
@@ -54,7 +54,7 @@ an equation or a number enters a manuscript.
 <!-- key: errors-that-recur -->
 
 - Explaining the slope of the temperature–density relation by adiabatic cooling (arXiv:1505.07875, Sect. 6).
-- Using the approximate damping-wing formula far from resonance: the error is about 20 % at $\Delta\lambda/\lambda=0.02$ and a factor of 2 at 0.06 (arXiv:astro-ph/9708253) [src: Sect. 2, text after Eq. 2].
+- Using the approximate damping-wing formula far from resonance: in the example of a source at $z=9$ the error is about 20 % at $\Delta\lambda/\lambda=0.02$ and a factor of 2 at 0.06 (arXiv:astro-ph/9708253) [src: Sect. 2, text after Eq. 2].
 - Taking a Gunn–Peterson trough as proof of a neutral medium (arXiv:astro-ph/9812306, abstract).
 - Quoting the −165 mK floor of the global signal without saying that it includes Lyα heating from an approximate line profile and CMB heating (arXiv:2101.01777, abstract and Sect. 3.2.1).
 - Copying the velocity factor of Pritchard & Loeb 2012, Eq. 7 (arXiv:1109.6012), which is printed inverted with respect to the optical depth of arXiv:astro-ph/0608032, Eq. 16.
@@ -83,7 +83,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 4k; approximations 5k; formalism 17k; models 6k; open 4k; results 4k.
+Sizes, in thousands of tokens: L1 4k; approximations 5k; formalism 18k; models 6k; open 4k; results 4k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 

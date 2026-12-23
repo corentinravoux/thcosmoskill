@@ -25,13 +25,13 @@ Snapshot: 2026-12-23
 <!-- key: how-much-does-multiple-scattering-of-lyalpha -->
 
 - Reis, Fialkov & Barkana 2021 find that it amplifies the power spectrum at cosmic dawn by a factor of about 2–5 (arXiv:2101.01777) [src: abstract]. Flitter et al. 2026, with distance distributions fitted to Monte Carlo runs in 21cmFAST, find a difference of about 50 %, "only at high redshifts before the spin temperature is fully coupled to the kinetic temperature", and that multiple scattering "does not enhance" Lyα heating (arXiv:2601.14360) [src: abstract].
-- `[der]` The two numbers use different codes, source models and reference scales, so they are not a direct contradiction; no paper read here compares them.
+- **Disagreement.** Flitter et al. state that, "contrary to" Reis et al., the combined effect of multiple scattering and Lyα heating on the signal is negligible [src: arXiv:2601.14360, Sect. I]; their result at low redshift is "in tension with" the gas temperature of 100 K at $z=6$ that Reis et al. reach with Lyα heating alone, and "a clear resolution to this discrepancy will become available only after a thorough comparison between the two codes" [src: arXiv:2601.14360, last paragraph before Sect. VI].
 
 ## The EDGES absorption feature
 <!-- key: the-edges-absorption-feature -->
 
 - **For new physics.** The reported amplitude requires "either colder than expected gas, or an excess radio background" if confirmed (Fialkov & Barkana 2019, arXiv:1902.02438) [src: abstract]. Dark-matter cooling is in `thcosmo-dark-matter-models`.
-- **Against.** SARAS 3 rejects the best-fitting profile with 95.3 % confidence and concludes that it "is not evidence for new astrophysics or non-standard cosmology" (Singh et al. 2022, arXiv:2112.06778) [src: abstract].
+- **Against.** SARAS 3 rejects the best-fitting profile with 95.3 % confidence and suggests that it "is not evidence for new astrophysics or non-standard cosmology" (Singh et al. 2022, arXiv:2112.06778) [src: abstract].
 - **2026.** The EDGES analysis pipeline and raw data are now public for scrutiny (Murray et al., arXiv:2605.16643) [src: abstract]. Cosmic-ray heating cannot produce the flattened trough without efficiencies "over two orders of magnitude above the local ones" (Pagano et al., arXiv:2611.15858) [src: abstract].
 - **What decides it.** Independent spectra; and, as a **forecast**, the 21 cm optical depth imprinted on CMB anisotropies, which depends on the spin temperature alone: a compact array of 55 × 55 dishes of 6 m observing for 4000 hours would establish an EDGES-like optical depth at 4.2σ (Fronenberg et al. 2026, arXiv:2610.40300) [src: abstract]. The effect itself is proposed by Holder et al. 2026, "a few percent around 100 MHz" (arXiv:2605.22934) [src: abstract].
 
@@ -55,15 +55,15 @@ Snapshot: 2026-12-23
 ## Did helium reionise early?
 <!-- key: did-helium-reionise-early -->
 
-- JWST finds many faint active nuclei at $z\gtrsim4$. Cain et al. 2026 exclude a highly super-Eddington majority of "Little Blue Dots" for their fiducial model, provided that helium reionisation ends no earlier than z ≈ 3 (arXiv:2608.28745) [src: abstract]. Iršič et al. 2026 exclude at 2σ a contribution of faint quasars with $M_{\rm UV}>-21.6$ if their spectra are hard enough to raise the He III regions by $2\times10^4$ K or more (arXiv:2609.16992) [src: abstract].
+- JWST finds many faint active nuclei at $z\gtrsim4$. Cain et al. 2026 find a highly super-Eddington majority of "Little Blue Dots" disfavoured, provided that helium reionisation ends no earlier than z ≈ 3 (arXiv:2608.28745) [src: abstract]. Iršič et al. 2026 exclude at 2σ a contribution of faint quasars with $M_{\rm UV}>-21.6$ if their spectra are hard enough to raise the He III regions by $2\times10^4$ K or more (arXiv:2609.16992) [src: abstract].
 - **What decides it.** The extreme-ultraviolet spectra and escape fractions of these objects; and, as a **forecast**, kinetic Sunyaev–Zel'dovich cross-correlations, signal-to-noise ratio about 2.5 for VRO with SO and 10 for MegaMapper with CMB-HD in an optimistic model with negligible foreground residuals (Madden et al. 2026, arXiv:2612.25803) [src: abstract].
 
 ## Modelling the forest for cosmology
 <!-- key: modelling-the-forest-for-cosmology -->
 
 - **Phenomenological or perturbative.** De Belsunce et al. 2026 find that phenomenological models based on "modulations of the linear-theory power spectrum, fail at the field level even on quasi-linear scales" (arXiv:2606.26234) [src: abstract]. The same shape, with fitted $D(k,\mu)$, describes simulated power spectra (arXiv:1506.04519) [src: Sect. 3.4]. `[der]` The criticism concerns fields, not power-spectrum fits.
-- **Priors.** The one-dimensional analysis loses a factor of 3 on $\sigma_8$ when the coefficients are not tied to the linear bias (arXiv:2405.13208) [src: abstract].
-- **Missing fields.** Ivanov builds the theory for "an idealized scenario where the photoionization and temperature fluctuations are absent", which he calls "still realistic at low redshifts" (z ~ 3) and $k\gtrsim0.1\,h{\rm Mpc}^{-1}$; because their scales are longer than the non-linear one, their description in a gradient expansion "may present a theoretical challenge" (arXiv:2309.10133) [src: Sect. 2.2]. Montero-Camacho et al. find 19–36 % effects of patchy reionisation at $z=4$ (arXiv:1902.02892) [src: abstract].
+- **Priors.** The one-dimensional analysis loses a factor of 3 on $\sigma_8$ when the assumption that the non-linear coefficients are cosmology-independent functions of the linear bias is loosened (arXiv:2405.13208) [src: abstract].
+- **Missing fields.** Ivanov builds the theory for "an idealized scenario where the photoionization and temperature fluctuations are absent", which he calls "still realistic at low redshifts" (z ~ 3) and $k\gtrsim0.1\,h{\rm Mpc}^{-1}$; because their scales are longer than the non-linear one, their description in a gradient expansion "may present a theoretical challenge" (arXiv:2309.10133) [src: Sect. 2.2]. Montero-Camacho et al. find 19–36 % effects of patchy reionisation on the 3D flux power at $z=4$ and $k=0.14$ Mpc⁻¹ (arXiv:1902.02892) [src: abstract].
 - **Primordial signal.** Anisotropic scale-dependent bias from primordial non-Gaussianity can appear in the forest (Yap et al. 2026, arXiv:2609.35713) [src: abstract].
 
 ## Forecasts
@@ -80,10 +80,10 @@ Snapshot: 2026-12-23
 - That the diffusion approximation is accurate enough for Lyα heating: not for the recoil term of the case computed by Meiksin 2026 (arXiv:2607.03400) [src: Sect. 3 (PDF v1)].
 - That the slope of the temperature–density relation is set by photoheating against adiabatic cooling, or that it is the adiabatic 2/3: both rejected by McQuinn & Upton Sanderbeck 2016 (arXiv:1505.07875) [src: Sect. 6].
 - That the Jeans length at the observed temperature sets the forest smoothing: the filtering scale remembers the past (arXiv:astro-ph/9706219) [src: Sect. 3].
-- That a Gunn–Peterson trough proves a neutral medium: Miralda-Escudé, Haehnelt & Rees 2000 expected troughs at z ~ 6 even with ionised voids, since these can have "a large enough neutral fraction in ionization equilibrium to be optically thick" (arXiv:astro-ph/9812306) [src: abstract].
+- That a Gunn–Peterson trough proves a neutral medium: Miralda-Escudé, Haehnelt & Rees 2000 expected a trough at z ~ 6 even with ionised voids, if sources of low luminosity reionised the IGM, since the most underdense voids then have "a large enough neutral fraction in ionization equilibrium to be optically thick" (arXiv:astro-ph/9812306) [src: abstract].
 - That the 21 cm signal of reionisation is too non-linear for perturbation theory: not over much of the range of planned arrays, early and midway through the process (arXiv:1806.08372) [src: abstract; Sect. 5.1].
 - That 21cmFAST conserves photons: only approximately, and with a correction since Park, Greig & Mesinger 2022 (arXiv:2112.05184) [src: abstract].
-- That a clumping factor of 3 is measured: it is a typical simulation value; inferences from data range from about 6 to 12 with different definitions (arXiv:2512.10839) [src: abstract]; (arXiv:2406.18186) [src: abstract].
+- That a clumping factor of 3 is measured: it is "the traditional assumption", as Davies et al. 2024 write, who infer about 12 (arXiv:2406.18186) [src: abstract]; Austin et al. 2025 infer about 6 with another definition (arXiv:2512.10839) [src: abstract].
 
 ## Not verified
 <!-- key: not-verified -->
