@@ -43,16 +43,16 @@ The mode basis is that of Bucher, Moodley & Turok (arXiv:astro-ph/9904231, abstr
 
 ### Adiabatic mode
 <!-- key: adiabatic-mode -->
-- **Defining equations:** a vanishing non-adiabatic pressure, $\delta P_{\rm nad}\equiv\delta P-\frac{P^{\prime}}{\rho^{\prime}}\delta\rho\,.$ (arXiv:0809.4944) [src: Sect. 9.1, Eq. 9.5] equal to zero, which Malik & Wands write as "adiabatic perturbations (δP_nad = 0)" [src: Sect. 8.2.2, text after Eq. 8.37]; Baumann's form is in the hub atlas (arXiv:0907.5424, Eq. 137).
+- **Defining equations:** a vanishing non-adiabatic pressure $\delta p_{\rm nad}\equiv\dot{p}\Gamma$, with $\Gamma\equiv{\delta p\over\dot{p}}-{\delta\rho\over\dot{\rho}}\,.$ (Wands et al. 2000, arXiv:astro-ph/0003278) [src: Sect. II, Eq. 11 and text before]; between components, equal $\zeta_i$, "just the adiabatic condition" (Lyth & Wands 2003, arXiv:astro-ph/0306498) [src: Sect. III.A, text after Eq. 19]; Baumann's form is in the hub atlas (arXiv:0907.5424, Eq. 137).
 - **Parameters:** the amplitude and tilt of ζ or ℛ (see `thcosmo-inflation`).
-- **Predictions:** ζ constant on super-Hubble scales (k/𝓗 ≪ 1) "so long as Ψ remains finite" (arXiv:0809.4944) [src: Sect. 8.2.2, text after Eq. 8.37]; for an inflaton thermalizing with a plasma, isocurvature vanishes when $\mathcal{R}_{\varphi}$ freezes out, under the assumptions stated in `formalism.md` (arXiv:2607.06983) [src: Sect. 8.3].
+- **Predictions:** ζ constant on sufficiently large scales (Wands et al. 2000, arXiv:astro-ph/0003278) [src: Sect. III.A, Eq. 19 and text after]; for an inflaton thermalizing with a plasma, isocurvature vanishes when $\mathcal{R}_{\varphi}$ freezes out, under the assumptions stated in `formalism.md` (arXiv:2607.06983) [src: Sect. 8.3].
 - **Consistency:** none disputed at the level of the formalism; the vanishing of isocurvature is "justified rather succinctly in the literature" according to Laine & Procacci (arXiv:2607.06983) [src: Sect. 8.3, first paragraph]; reply: none found.
 - **Observational status:** adiabatic ΛCDM is the reference against which Planck 2018 X compares its isocurvature extensions; the one-parameter CDI extensions of adiabatic ΛCDM have Bayes factors that "all … fall below −5" and none improves χ² (Planck 2018 X, arXiv:1807.06211) [src: Sect. 9.4].
 - **Status date:** 2026-11-20
 
 ### CDM density isocurvature, uncorrelated ("axion I")
 <!-- key: cdm-density-isocurvature-uncorrelated-axion-i -->
-- **Defining equations:** a CDM–radiation relative entropy perturbation $S_{IJ}$ (arXiv:0809.4944, Eq. 9.4), uncorrelated with ℛ; Planck 2018 X sets $\mathcal{P}_{\cal R\cal I}=0$ and $n_{\cal I\cal I}=1$ (arXiv:1807.06211) [src: Sect. 9.4.1]. <!-- num: not a value -->
+- **Defining equations:** a CDM–photon relative entropy perturbation, ${\cal S}_{\rm cdm}\equiv\frac{\delta\rho_{\rm cdm}}{\rho_{\rm cdm}}-\frac{3}{4}\frac{\delta\rho_{\gamma}}{\rho_{\gamma}}$ (Lyth et al. 2002, arXiv:astro-ph/0208055) [src: Sect. II.A, Eq. 3], uncorrelated with ℛ; Planck 2018 X sets $\mathcal{P}_{\cal R\cal I}=0$ and $n_{\cal I\cal I}=1$ (arXiv:1807.06211) [src: Sect. 9.4.1]. <!-- num: not a value -->
 - **Parameters:** the primordial isocurvature fraction $\beta_{\rm iso}$ at $k_{\rm mid}$ (arXiv:1807.06211) [src: Sect. 9.4.1].
 - **Predictions:** the uncorrelated case with $n_{\cal I\cal I}=1$ "is a good approximation for many multi-field inflationary models where the slow-roll parameter (in the isocurvature field perturbation direction) $\eta_{ss}$ is negligible and the background trajectory in field space is straight between Hubble radius exit and the end of inflation"; to first order in the slow-roll parameters, $n_{\mathcal{II}}=1-2\epsilon+2\eta_{ss}$, and "an exact match with our model would require" $\eta_{ss}=\epsilon$ (arXiv:1807.06211) [src: Sect. 9.4.1, inline].
 - **Consistency:** none disputed here.

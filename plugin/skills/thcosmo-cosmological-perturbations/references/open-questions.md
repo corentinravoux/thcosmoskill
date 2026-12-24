@@ -51,7 +51,7 @@ Snapshot: 2026-11-20
 <!-- key: misconceptions-and-stale-claims -->
 
 - "The longitudinal gauge is the physical gauge": Malik & Wands write that "it may therefore appear that this gauge is somehow preferred", but "any unambiguous choice of time-slicing and threading can be used to define explicitly gauge-invariant perturbations" (arXiv:0809.4944) [src: Sect. 7.1.1].
-- "ζ is always conserved outside the horizon": only for negligible non-adiabatic pressure and shear (arXiv:0809.4944, Eq. 8.35) or P(ρ) (arXiv:astro-ph/0411220) [src: abstract]; at "transitions to an ultra-slow-roll phase", "gradient interactions induce a significant non-conservation of the comoving curvature perturbation" (arXiv:2602.00902) [src: abstract].
+- "ζ is always conserved outside the horizon": only for negligible non-adiabatic pressure and shear (Wands et al., arXiv:astro-ph/0003278, Eq. 18) or P(ρ) (arXiv:astro-ph/0411220) [src: abstract]; at "transitions to an ultra-slow-roll phase", "gradient interactions induce a significant non-conservation of the comoving curvature perturbation" (arXiv:2602.00902) [src: abstract].
 - "δN equals the curvature perturbation in any sign convention": ζ = δN holds for Malik & Wands' sign of ζ (arXiv:0809.4944, Eq. 11.1); Lyth, Malik & Sasaki equate the e-fold difference from flat to uniform-density slicing with ψ on the final slice (arXiv:astro-ph/0411220, Sect. IV, Eq. 35), and denote ψ on uniform-density slices by −ζ (arXiv:astro-ph/0411220, Sect. III.A).
 - `[der]` In their sign convention the e-fold difference is therefore minus their ζ.
 - "Isocurvature modes are only CDM and baryon modes": two neutrino modes, density and velocity, complete the regular set (arXiv:astro-ph/9904231) [src: abstract].
