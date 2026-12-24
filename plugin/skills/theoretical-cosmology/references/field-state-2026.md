@@ -27,7 +27,7 @@ Snapshot: 2026-12-17; last three domains 2026-12-23
 ## Inflation
 <!-- key: inflation -->
 
-- Leading-order slow roll: $n_{\rm s}-1=2\eta_{\rm v}^{\star}-6\epsilon_{\rm v}^{\star}$, $r=16\epsilon_{\rm v}^{\star}$ (arXiv:0907.5424) [src: Eqs. 236, 238]; the $R^2$ predictions $n_s-1\simeq-2/N$, $r\simeq 12/N^2$ to lowest order (arXiv:1807.06211) [src: Eq. 48].
+- Leading-order slow roll: $n_{\rm s}-1=2\eta_{\rm v}^{\star}-6\epsilon_{\rm v}^{\star}$, $r=16\epsilon_{\rm v}^{\star}$ (arXiv:0907.5424) [src: Eqs. 236, 238]; the $R^2$ predictions $n_{\mathrm{s}}-1\simeq-\frac{2}{N}\thinspace,\quad r\simeq\frac{12}{N^{2}},$ to lowest order (arXiv:1807.06211) [src: Eq. 48].
 - Model status: $\phi^{2}$ at ln B = −11.5 and natural inflation at −6.6 relative to $R^{2}$, Planck 2018 + BK15 (arXiv:1807.06211) [src: Table 5]; $r_{0.05}<0.036$ at 95 % confidence (arXiv:2110.00483) [src: abstract]; Starobinsky for 50–60 e-folds on the 2σ boundary of P-ACT-LB (arXiv:2503.14454) [src: Sect. 4.4].
 - With a small negative curvature, Planck, ACT, SPT and DESI give $n_s=0.9692\pm0.0035$, and Chudaykin et al. find the tension with Starobinsky, Higgs and the simplest α-attractors "holds only for ΛCDM" (arXiv:2607.28445) [src: abstract].
 - Ultra-slow roll breaks the horizon-crossing formalism (arXiv:gr-qc/0503017) [src: Sect. VII]; stochastic inflation in e-folds is valid at leading order in slow roll (arXiv:1506.04732) [src: Sect. 1, text after Eq. 1.1 (PDF v4)].
@@ -62,7 +62,7 @@ Snapshot: 2026-12-17; last three domains 2026-12-23
 <!-- key: primordial-black-holes-and-defects -->
 
 - Thresholds are defined on the compaction function; profile dependence enters through $q$ (arXiv:2211.05767) [src: Eq. II.25a]; for a monochromatic spectrum in radiation, $\delta_{\mathrm{c}}\approx 0.588$ and $\mu_{\mathrm{c}}\approx 0.628$ for the same perturbation (arXiv:2211.05767) [src: Sect. II.G.2, inline, Example B.1].
-- Statistics are non-Gaussian even for Gaussian ζ: "the overdensity statistics is unavoidably non-Gaussian" (arXiv:1904.00970) [src: abstract]; Press–Schechter and peak theory "differ in the case of a broad primordial power spectrum" (arXiv:2603.23025) [src: abstract].
+- Statistics are non-Gaussian even for Gaussian ζ: "the overdensity statistics is unavoidably non-Gaussian" (arXiv:1904.00970) [src: abstract]; Press–Schechter and peak theory "differ for a broad primordial power spectrum" (arXiv:2603.23025) [src: abstract].
 - Spin at formation in radiation domination: "Assuming an ellipsoidal shape", "Typical values of $a_{\rm s}$ are at the percent level" (arXiv:1903.01179) [src: abstract]; PBHs from collapse of large density fluctuations show no small-scale clustering "beyond what is expected from a random, Poisson distribution" (arXiv:1805.05912) [src: abstract].
 - Strings: Abelian-Higgs network loops decay fast, "$f_\text{NG}<0.1$ at $95$% confidence level" (arXiv:2103.16248) [src: abstract]; global-string networks show "clear evidence of logarithmic violations of the scaling properties of the attractor solution" (arXiv:1806.04677) [src: abstract].
 - Open: universality of the threshold (arXiv:1907.13311 against arXiv:1809.02127) [src: abstracts]; evaporation after memory burden sets in, where "What happens beyond this time is currently not known" (arXiv:2402.14069) [src: abstract].

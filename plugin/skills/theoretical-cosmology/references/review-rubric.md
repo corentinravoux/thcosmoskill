@@ -150,7 +150,7 @@ Detail: `thcosmo-modified-gravity/skill#errors-that-recur`, `thcosmo-modified-gr
 Detail: `thcosmo-dark-matter-models/skill#errors-that-recur`, `thcosmo-dark-matter-models/approximations#convention-traps`.
 
 - ⟨σv⟩ ≈ 3 × 10⁻²⁶ cm³ s⁻¹ quoted as mass independent (arXiv:1204.3622) [src: abstract, inline]; 340 TeV quoted as the unitarity bound, a value that "assumes $\Omega_{DM}h^{2}=1$" (arXiv:1904.11503) [src: abstract, inline], the bound differing between self-conjugate and non-self-conjugate dark matter [src: abstract].
-- The fuzzy-dark-matter transfer function copied from Eberhardt & Ferreira (arXiv:2507.00705, Eq. 78) instead of Hu et al. (arXiv:astro-ph/0003365, Eq. 8).
+- The fuzzy-dark-matter transfer function copied from Eberhardt & Ferreira (arXiv:2507.00705, Eq. 34 of v2, Eq. 78 of v1) instead of Passaglia & Hu (arXiv:2201.10238, Eq. 44) or Hu et al. (arXiv:astro-ph/0003365, Eq. 8).
 - Thermal-relic and sterile-neutrino keV masses compared without the map of arXiv:astro-ph/0501562 (Eq. 5); a "keV bound" given without saying which mass.
 - Safdi's order-of-magnitude estimates (arXiv:2303.02169, Eqs. 19, 72) used as precise relic abundances.
 - Relic-density limits applied outside a standard radiation-dominated history (arXiv:2104.11488, Sect. 8.1).

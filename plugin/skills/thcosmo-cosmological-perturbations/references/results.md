@@ -42,7 +42,7 @@ Snapshot: 2026-11-20
 | SymBoltz agrees with modified CLASS at "0.1%–1% … at most scales" | single-interaction models of its interactions "between baryons, dark matter and dark energy"; background, matter and CMB power spectra | Figueruelo & Sletmoen, arXiv:2611.17384 [src: abstract] |
 | ABCMB "sub-percent-level agreement with CLASS" | linear-order ΛCDM CMB | Zhou et al., arXiv:2602.15104 [src: abstract] |
 | nanoCMB "sub-percent agreement with CAMB across the multipole range $2 \le \ell \le 2500$" | unlensed TT, EE, TE, flat ΛCDM | Moss, arXiv:2602.23466 [src: abstract] |
-| generalized Boltzmann hierarchy plus dispersive fluid approximation reproduce the matter power spectrum "to better than permille accuracy" and parameter constraints "to better than 0.05 sigma" | massive neutrinos in CLASS | Nasiri et al., arXiv:2610.40275 [src: abstract] |
+| generalized Boltzmann hierarchy plus dispersive fluid approximation reproduce the matter power spectrum "to better than permille accuracy" and parameter constraints to better than $0.05\sigma$ | massive neutrinos in CLASS | Nasiri et al., arXiv:2610.40275 [src: abstract] |
 | intrinsic CMB bispectrum biases local $f_{\rm nl}$ by $f_{\rm nl}\sim 0.5$ | second-order Einstein–Boltzmann, all effects "but lensing and time-delay" | Pettinari et al., arXiv:1302.0832 [src: abstract, inline] |
 
 ## History of key results

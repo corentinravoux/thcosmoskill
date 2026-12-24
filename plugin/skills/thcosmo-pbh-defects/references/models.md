@@ -93,10 +93,10 @@ Snapshot: 2026-11-13
 
 ### Cosmic superstrings (F-, D- and (p,q)-strings)
 <!-- key: cosmic-superstrings-f-d-and-p-q-strings -->
-- **Defining equations:** none transcribed; reconnection probability "of order $g^{2}_{s}$" for fundamental strings (Polchinski 1988, as quoted in arXiv:0911.1345) [src: Sect. 9.1, first paragraph].
+- **Defining equations:** none transcribed; reconnection probability "of order $g^{2}_{s}$" for fundamental strings (Polchinski 1988, as quoted in arXiv:0911.1345) [src: Sect. 9(a), first paragraph].
 - **Parameters:** $g_s$, compactification, tensions of the bound states.
-- **Predictions:** "$0.1\lesssim P\lesssim 1$" for D-strings and "$10^{-3}\lesssim P\lesssim 1$" for F-strings, from Jackson et al. (2005) (arXiv:0911.1345) [src: Sect. 9.1, second paragraph]; "in most cases these strings can be distinguished from cosmic strings that arise as gauge theory solitons" (Jackson et al., arXiv:hep-th/0405229) [src: abstract].
-- **Consistency:** how $\rho_{\rm str}$ scales with $P$ "is a matter of some debate" ($P^{-1}$ against $P^{-0.6}$ below $P=0.1$) (arXiv:0911.1345) [src: Sect. 9.1, third paragraph]. <!-- num: not a value -->
+- **Predictions:** "$0.1\lesssim P\lesssim 1$" for D-strings and "$10^{-3}\lesssim P\lesssim 1$" for F-strings, from Jackson et al. (2005) (arXiv:0911.1345) [src: Sect. 9(a), second paragraph]; "in most cases these strings can be distinguished from cosmic strings that arise as gauge theory solitons" (Jackson et al., arXiv:hep-th/0405229) [src: abstract].
+- **Consistency:** how $\rho_{\rm str}$ scales with $P$ "is a matter of some debate" ($P^{-1}$ against $P^{-0.6}$ below $P=0.1$) (arXiv:0911.1345) [src: Sect. 9(a), third paragraph]. <!-- num: not a value -->
 - **Observational status:** no dedicated verdict read; constraints through the same GW and CMB channels.
 - **Status date:** 2026-11-13
 

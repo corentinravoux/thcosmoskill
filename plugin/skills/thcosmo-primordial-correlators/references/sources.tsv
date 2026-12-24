@@ -15,14 +15,14 @@ BabichCreminelliZaldarriaga2004	astro-ph/0405356	v1	Babich	2004	The shape of non
 Creminelli2006	astro-ph/0509029	v1	Creminelli	2005	Limits on non-Gaussianities from WMAP data	method
 Senatore2010	0905.3746	v3	Senatore	2009	Non-Gaussianities in Single Field Inflation and their Optimal Limits from the WMAP 5-year Data	foundation
 YangPhilcox2026	2607.15337	v1	Yang	2026	Searching for Folded Primordial Non-Gaussianity with Galaxy Surveys	forecast
-Suman2025a	2511.17500	v1	Suman	2025	How Significant are Cosmological Collider Signals in the Planck Data?	constraint
-Suman2025b	2512.22085	v1	Suman	2025	Searching for Cosmological Collider in the Planck CMB Data II: collider templates and Modal analysis	constraint
+Suman2025a	2511.17500	v2	Suman	2025	How Significant are Cosmological Collider Signals in the Planck Data?	constraint
+Suman2025b	2512.22085	v2	Suman	2025	Searching for Cosmological Collider in the Planck CMB Data II: collider templates and Modal analysis	constraint
 CreminelliNorenaSimonovic2012	1203.4595	v2	Creminelli	2012	Conformal consistency relations for single-field inflation	foundation
 Hinterbichler2013	1304.5527	v3	Hinterbichler	2013	An Infinite Set of Ward Identities for Adiabatic Modes in Cosmology	foundation
 Namjoo2012	1210.3692	v2	Namjoo	2012	Violation of non-Gaussianity consistency relation in a single field inflationary model	critique
 KatsevichSun2026	2610.28516	v1	Katsevich	2026	Cosmological correlators from the Euclidean sphere	method
 Belrhali2026b	2607.05327	v1	Belrhali	2026	Cosmological Correlators in KLF and the Double-Exchange	method
-Basumatary2026	2603.26090	v2	Basumatary	2026	Cosmological Correlators Using Tensor Networks	method
+Basumatary2026	2603.26090	v3	Basumatary	2026	Cosmological Correlators Using Tensor Networks	method
 Chowdhury2026	2602.03841	v1	Chowdhury	2026	Cosmological Correlator Discontinuities from Scattering Amplitudes	method
 Achucarro2022	2203.08128	v2	Achúcarro	2022	Inflation: Theory and Observations	review
 ArkaniHamedMaldacena2015	1503.08043	v1	Arkani-Hamed	2015	Cosmological Collider Physics	foundation
@@ -78,7 +78,7 @@ Flauger2022	2203.07629	v1	Flauger	2022	Snowmass White Paper: Cosmology at the Th
 HolmanTolley2008	0710.1302	v2	Holman	2007	Enhanced Non-Gaussianity from Excited Initial States	model
 SuyamaYamaguchi2008	0709.2545	v2	Suyama	2007	Non-Gaussianity in the modulated reheating scenario	foundation
 Meerburg2016	1610.06559	v2	Meerburg	2016	Prospects for Cosmological Collider Physics	forecast
-Wang2013	1303.1523	v3	Wang	2013	Inflation, Cosmic Perturbations and Non-Gaussianities	lectures
+Wang2013	1303.1523	v4	Wang	2013	Inflation, Cosmic Perturbations and Non-Gaussianities	lectures
 ChenHuangKachruShiu2006	hep-th/0605045	v4	Chen	2006	Observational Signatures and Non-Gaussianities of General Single Field Inflation	foundation
 SeeryLidsey2005	astro-ph/0503692	v2	Seery	2005	Primordial non-gaussianities in single field inflation	foundation
 ArrojaTanaka2011	1103.1102	v2	Arroja	2011	A note on the role of the boundary terms for the non-Gaussianity in general k-inflation	critique
@@ -102,7 +102,7 @@ AssassiBaumannGreen2012	1204.4207	v2	Assassi	2012	On Soft Limits of Inflationary
 An2017	1706.09971	v2	An	2017	Quasi Single Field Inflation in the non-perturbative regime	method
 Bodas2020	2010.04727	v2	Bodas	2020	The Scalar Chemical Potential in Cosmological Collider Physics	model
 JazayeriRenauxPetel2022	2205.10340	v2	Jazayeri	2022	Cosmological Bootstrap in Slow Motion	method
-Huenupi2026	2607.14529	v2	Huenupi	2026	Pushing the Primordial Frontier: Cosmological Collider Signatures at Strong Mixing	method
+Huenupi2026	2607.14529	v3	Huenupi	2026	Pushing the Primordial Frontier: Cosmological Collider Signatures at Strong Mixing	method
 Philcox2026b	2607.12010	v1	Philcox	2026	The Limitations of Cosmological Collider Analyses	critique
 Pinol2026	2609.38167	v1	Pinol	2026	Exact bispectra in strongly mixed multifield inflation	results
 WangWangZhao2026	2607.14891	v2	Wang	2026	Cosmological Collider Signals at Strong Mixing	method

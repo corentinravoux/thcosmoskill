@@ -72,6 +72,7 @@ an equation or a number enters a manuscript.
 - `thcosmo-lss-perturbation-theory`: Newtonian SPT, LPT and EFTofLSS, and the Newtonian-motion-gauge method; here the relativistic linear theory it starts from.
 - `thcosmo-neutrinos-light-relics`: the massive-neutrino hierarchy and free streaming; `thcosmo-modified-gravity`: quasi-static perturbations beyond general relativity.
 - `thcosmo-cosmological-gravitational-waves`: the gauge question of scalar-induced waves and tensor transfer functions.
+- `thcosmo-cosmic-dawn-igm`: the relative velocity of baryons and dark matter after recombination and its effect on the first structures (`formalism.md`).
 - `thcosmo-cmb-physics` and `thcosmo-thermal-history`: CMB source physics, recombination and BBN; `thcosmo-relativistic-cosmology`: inhomogeneous exact solutions and backreaction.
 - cosmoskill `cosmo-theory-foundations` (conventions adopted by survey analyses), `cosmo-inflation-primordial` and `cosmo-cmb` (measured isocurvature and curvature), `cosmo-software-ecosystem` (Boltzmann-code versions).
 

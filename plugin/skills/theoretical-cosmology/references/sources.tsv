@@ -24,7 +24,7 @@ Kobayashi2019	1901.07183	v2	Kobayashi	2019	Horndeski theory and beyond: a review
 Linder2002	astro-ph/0208512	v1	Linder	2002	Exploring the Expansion History of the Universe	foundation
 Sanchez2020	2002.07829	v2	Sanchez	2020	Arguments against using $h^{-1}{\rm Mpc}$ units in observational cosmology	critique
 Wolney2026	2603.12431	v1	Wolney	2026	Standard Perturbation Theory for Interacting Dark Sector cosmologies I: Breakdown of Einstein de Sitter kernels	results
-Verhoeve2026	2607.26945	v1	Verhoeve	2026	An efficient one-loop EFTofLSS framework for Vainshtein-screened Horndeski gravity	method
+Verhoeve2026	2607.26945	v2	Verhoeve	2026	An efficient one-loop EFTofLSS framework for Vainshtein-screened Horndeski gravity	method
 Desjacques2016	1611.09787	v5	Desjacques	2016	Large-Scale Galaxy Bias	review
 Chan2012	1201.3614	v2	Chan	2012	Gravity and Large-Scale Non-local Bias	method
 Eggemeier2018	1812.03208	v2	Eggemeier	2018	Bias Loop Corrections to the Galaxy Bispectrum	method
@@ -273,6 +273,7 @@ Pattison2017	1707.00537	v3	Pattison	2017	Quantum diffusion during inflation and 
 Renk2017	1707.02263	v3	Renk	2017	Galileon Gravity in Light of ISW, CMB, BAO and $H_0$ data	constraint
 Figueroa2017	1707.04533	v2	Figueroa	2017	Gravitational wave production from preheating: parameter dependence	results
 BlancoPillado2017	1709.02693	v2	Blanco-Pillado	2017	Stochastic gravitational wave background from smoothed cosmic string loops	results
+BurrageSakstein2017	1709.09071	v2	Burrage	2017	Tests of Chameleon Gravity	review
 CastorinaWhite2017	1709.09730	v2	Castorina	2017	Beyond the plane-parallel approximation for redshift surveys	method
 CreminelliVernizzi2017	1710.05877	v3	Creminelli	2017	Dark Energy after GW170817 and GRB170817A	results
 EzquiagaZumalacarregui2017	1710.05901	v2	Ezquiaga	2017	Dark Energy after GW170817: dead ends and the road ahead	results
@@ -393,7 +394,7 @@ Calabrese2025	2503.14454	v2	Calabrese	2025	The Atacama Cosmology Telescope: DR6 
 Dinda2025	2504.15190	v3	Dinda	2025	Physical vs phantom dark energy after DESI: thawing quintessence in a curved background	results
 Annala2025	2506.04939	v2	Annala	2025	Non-perturbative determination of the sphaleron rate for first-order phase transitions	results
 Pan2025	2506.17411	v2	Pan	2025	Consistent Initial Conditions for Early Modified Gravity in Effective Field Theory	method
-Eberhardt2025	2507.00705	v1	Eberhardt	2025	Ultralight fuzzy dark matter review	review
+Eberhardt2025	2507.00705	v2	Eberhardt	2025	Ultralight fuzzy dark matter review	review
 Wang2025b	2507.06930	v3	Wang	2025	New constraints on cosmological gravitational waves from CMB and BAO in light of dynamical dark energy	constraint
 Kovac2025	2507.07991	v2	Kovač	2025	Baryonification II: Constraining feedback with X-ray and kinematic Sunyaev-Zel'dovich observations	constraint
 Vogel2025	2507.18752	v3	Vogel	2025	Return of the Lepton Number: Sterile Neutrino Dark Matter Production and the Revival of the Shi-Fuller Mechanism	results
@@ -420,7 +421,7 @@ Euclid2025MG	2512.09748	v1	Euclid Collaboration	2025	Euclid preparation. Review 
 Capozziello2025	2512.10585	v2	Capozziello	2025	Is Dark Energy Dynamical in the DESI Era? A Critical Review	review
 Domenech2025	2512.15704	v3	Domènech	2025	Observable Gravitational Wave Strain at Second Order	results
 Shlivko2025	2512.20832	v2	Shlivko	2025	Thawing Quintessence: Priors, evidence, and likely trajectories	results
-Suman2025	2512.22085	v1	Suman	2025	Searching for Cosmological Collider in the Planck CMB Data II: collider templates and Modal analysis	constraint
+Suman2025	2512.22085	v2	Suman	2025	Searching for Cosmological Collider in the Planck CMB Data II: collider templates and Modal analysis	constraint
 Figueruelo2026	2601.03122	v1	Figueruelo	2026	Late-time Background Constraints on Linear and Non-linear Interacting Dark Energy after DESI DR2	critique
 Taioli2026	2601.12438	v3	Taioli	2026	Revisiting $^7$Be Weak and Radiative Transition Rates in Big Bang Nucleosynthesis: Implications for the Primordial Lithium Problem	results
 Ahmadi2026	2602.00902	v3	Ahmadi	2026	$δN$ formalism with gradient interactions	method
@@ -429,17 +430,17 @@ Costa2026	2602.10215	v2	Costa	2026	Gravitational scalar production with a generi
 Gokcen2026	2602.21169	v2	Gökçen	2026	Revisiting CPL with sign-switching density: To cross or not to cross the NECB	results
 Wardana2026	2603.07175	v3	Wardana	2026	Fuzzy Dark Matter and the Impact of Core--Halo Diversity on Its Particle Mass Constraints	constraint
 Burns2026	2603.22414	v2	Burns	2026	Inside the Black Box of Big Bang Nucleosynthesis: A Comprehensive Sensitivity Atlas for the Precision Era	results
-Kushwaha2026	2603.23025	v2	Kushwaha	2026	Revisiting Constraints on Primordial Curvature Power Spectrum from PBH Abundances	critique
+Kushwaha2026	2603.23025	v3	Kushwaha	2026	Revisiting Constraints on Primordial Curvature Power Spectrum from PBH Abundances	critique
 Ullah2026	2604.09765	v1	Ullah	2026	Multi-soft theorems for cosmological correlators: Background wave method for scalars & gravitons	results
 Ganjoo2026	2604.15434	v1	Ganjoo	2026	PySCo-EFT and ECOSMOG-EFT: a tandem of N-body simulation codes for the Effective Field Theory of Dark Energy	code
 Iacconi2026	2605.04815	v1	Iacconi	2026	Primordial black holes from inflation: on the decoupling between large and small scales	review
-Ye2026	2605.12415	v1	Ye	2026	Late-time reconstruction of non-minimally coupled gravity with a smoothness prior	results
+Ye2026	2605.12415	v2	Ye	2026	Late-time reconstruction of non-minimally coupled gravity with a smoothness prior	results
 Ren2026	2606.01360	v2	Ren	2026	A short review on Quintom dark energy theory	review
 Kaya2026	2606.20778	v1	Kaya	2026	The Cosmological Constant Problem: An Accessible Introduction	lectures
 Feiteira2026	2606.20815	v1	Feiteira	2026	Warm fermionic dark matter from freeze-in at stronger coupling	results
 Ladeira2026	2606.21518	v2	Ladeira	2026	Are Cosmological Data Excluding Sterile Neutrinos or Only the Fully Thermalized Limit?	critique
 Barnert2026	2606.28005	v2	Barnert	2026	UV artefacts in ultra-slow-roll models of inflation	critique
-Shah2026	2606.31977	v2	Shah	2026	Constraining dark energy with complementary probes of large-scale structure	constraint
+Shah2026	2606.31977	v3	Shah	2026	Constraining dark energy with complementary probes of large-scale structure	constraint
 Bonici2026b	2607.02498	v2	Bonici	2026	Alleviating prior dependencies for DESI DR1 clustering fits through reparameterization	critique
 Sailer2026	2607.05513	v1	Sailer	2026	Optimal and exact wide-angle power spectrum estimation	method
 Wen2026	2607.06697	v1	Wen	2026	Impact and measurability of linear relativistic effects in galaxy surveys	forecast
@@ -459,11 +460,11 @@ Barenboim2026	2609.13821	v1	Barenboim	2026	Consistent treatment of flavour-speci
 Figueroa2026	2609.15970	v1	Figueroa	2026	Less isn't more: Cosmological bounds on the neutrino masses are robust to changes in the neutrino abundance	results
 Correia2026	2609.20801	v1	Correia	2026	The axion mass in the post-inflationary scenario in a minimal scaling model	results
 Hemmatian2026	2609.26517	v2	Hemmatian	2026	Gravitational-Susceptibility Dip Behind DESI's results: Addressing the Phantom Crossing by Local limit of Nonlocal Gravity	model
-Philcox2026c	2610.13867	v2	Philcox	2026	The Redshift-Space Galaxy Power Spectrum at Two-Loop Order	results
+Philcox2026c	2610.13867	v4	Philcox	2026	The Redshift-Space Galaxy Power Spectrum at Two-Loop Order	results
 Zou2026	2610.14806	v2	Zou	2026	Gravitational waves from strong first-order phase transitions in an expanding Universe	results
 Noriega2026	2610.26654	v1	Noriega	2026	Neutrino self-interactions in light of DESI and CMB-SPA	constraint
 CalderonLinder2026	2610.36063	v1	Calderon	2026	Fresh Look at Shift Symmetric Modified Gravity	results
-Nasiri2026	2610.40275	v1	Nasiri	2026	Going off the (momentum) grid: A simple implementation of noncold relics in linear Boltzmann solvers	method
+Nasiri2026	2610.40275	v2	Nasiri	2026	Going off the (momentum) grid: A simple implementation of noncold relics in linear Boltzmann solvers	method
 Arcadi2026	2611.28230	v1	Arcadi	2026	Higgs-portal dark matter beyond kinetic equilibrium	results
 Hu2026	2611.38173	v1	Hu	2026	Spectral-Distortion Anisotropies: Gauge-Covariant Formulation and Physical Interpretation	results
 Liu2026	2612.09545	v1	Liu	2026	Evidence for a relativistic dipole in galaxy clustering on linear scales	results
@@ -504,3 +505,10 @@ Dine1995	hep-ph/9507453	v1	Dine	1995	Baryogenesis from Flat Directions of the Su
 Kajantie1996	hep-ph/9605288	v1	Kajantie	1996	Is There a Hot Electroweak Phase Transition at $m_H\gsim m_W$?	foundation
 Weinberg2005	hep-th/0506236	v1	Weinberg	2005	Quantum Contributions to Cosmological Correlations	foundation
 Charmousis2006	hep-th/0604086	v2	Charmousis	2006	DGP Specteroscopy	critique
+Tseliakhovich2010	1005.2416	v2	Tseliakhovich	2010	Relative velocity of dark matter and baryonic fluids and the formation of the first structures	foundation
+PassagliaHu2022	2201.10238	v2	Passaglia	2022	Accurate effective fluid approximation for ultralight axions	results
+GarciaGarcia2026	2607.07777	v4	García-García	2026	The Status of Single Scalar Field Dark Energy	review
+Bechaz2026	2604.26690	v3	Béchaz	2026	Nonlinear Relativistic Effects on Cosmological Redshift Drift	results
+Fortin2026	2610.24063	v2	Fortin	2026	Testing Leptogenesis via CP asymmetries in Lepton-Number-Violating $W$ Decays at Colliders	forecast
+Baghbani2026	2610.14354	v2	Baghbani	2026	No-Go Theorem for Phantom Crossing in Scalar-Tensor Gravity with Non-Minimal Derivative Coupling and Soft Scale-Invariance Breaking	critique
+Wang2013	1303.1523	v4	Wang	2013	Inflation, Cosmic Perturbations and Non-Gaussianities	lectures

@@ -18,7 +18,7 @@ DeLuca2019	1904.00970	v2	De Luca	2019	The Ineludible non-Gaussianity of the Prim
 Young2019	1904.00984	v2	Young	2019	Primordial black hole formation and abundance: contribution from the non-linear relation between the density and curvature perturbation	results
 Ferrante2022	2211.01728	v2	Ferrante	2022	Primordial non-gaussianity up to all orders: theoretical aspects and implications for primordial black hole models	method
 Germani2018	1805.04087	v4	Germani	2018	The abundance of primordial black holes depends on the shape of the inflationary power spectrum	results
-Kushwaha2026	2603.23025	v2	Kushwaha	2026	Revisiting Constraints on Primordial Curvature Power Spectrum from PBH Abundances	critique
+Kushwaha2026	2603.23025	v3	Kushwaha	2026	Revisiting Constraints on Primordial Curvature Power Spectrum from PBH Abundances	critique
 Kushwaha2025	2509.25871	v3	Kushwaha	2025	Excursion Set Approach to Primordial Black Holes: Cloud-in-Cloud and Mass Function Revisited	critique
 Raatikainen2025	2510.09303	v2	Raatikainen	2025	Effect of stochastic kicks on primordial black hole abundance and mass via the compaction function	results
 Ye2025	2508.10070	v1	Ye	2025	Primordial Black Hole Formation and Spin in Matter Domination Revisited	results
@@ -37,7 +37,7 @@ Kierkla2025	2506.15496	v2	Kierkla	2025	Thermodynamical uncertainties for primord
 Ning2026b	2601.21878	v2	Ning	2026	Numerical simulations of primordial black hole formation via delayed first-order phase transitions	results
 Wang2026	2601.14412	v2	Wang	2026	How large are curvature perturbations from slow first-order phase transitions? A gauge-invariant analysis	critique
 Ai2026	2605.11332	v3	Ai	2026	Reviving primordial black hole formation in slow first-order phase transitions	results
-Banerjee2025	2512.22989	v1	Banerjee	2025	Mini-review on the production of Primordial Black Holes from First-Order Phase Transitions in the Early Universe	review
+Banerjee2025	2512.22989	v2	Banerjee	2025	Mini-review on the production of Primordial Black Holes from First-Order Phase Transitions in the Early Universe	review
 Copeland2009	0911.1345	v3	Copeland	2009	Cosmic Strings and Superstrings	review
 Hindmarsh2017	1703.06696	v3	Hindmarsh	2017	Scaling from gauge and scalar radiation in Abelian Higgs string networks	critique
 Hindmarsh2021	2103.16248	v1	Hindmarsh	2021	Loop decay in Abelian-Higgs string networks	critique
@@ -65,7 +65,7 @@ Yoo2020	2004.01042	v3	Yoo	2020	Threshold of Primordial Black Hole Formation in N
 Escriva2024	2410.03452	v3	Escrivà	2024	Simulations of Ellipsoidal Primordial Black Hole Formation	results
 Germani2025	2510.02006	v2	Germani	2025	The trichotomy of primordial black holes initial conditions	critique
 Bakhti2026	2606.29590	v2	Bakhti	2026	Saturation Equations of State in Critical Gravitational Collapse: The Primordial Black Hole Threshold	results
-Animali2026	2606.30087	v1	Animali	2026	Compaction function in stochastic inflation: a \texttt{FOREST} of type I and II primordial black holes	method
+Animali2026	2606.30087	v2	Animali	2026	Compaction function in stochastic inflation: a \texttt{FOREST} of type I and II primordial black holes	method
 Harada2015	1503.03934	v2	Harada	2015	Cosmological long-wavelength solutions and primordial black hole formation	method
 Kuhnel2016	1602.04815	v3	Kuhnel	2016	On Ellipsoidal Collapse and Primordial Black-Hole Formation	results
 Young2019b	1905.01230	v2	Young	2019	The primordial black hole formation criterion re-examined: parameterisation, timing, and the choice of window function	critique
@@ -89,7 +89,7 @@ Notari2025	2504.03636	v3	Notari	2025	The Spectrum of Gravitational Waves from An
 Correia2018	1804.10761	v2	Correia	2018	Effects of biases in domain wall network evolution. II. Quantitative analysis	results
 Ai2026b	2606.30094	v2	Ai	2026	Dynamical criterion for biased-domain-wall formation	critique
 Vilhena2026	2607.09432	v2	Vilhena	2026	Dynamics of Biased Domain Walls: The Rocket Effect	results
-Ramazanov2026	2611.05504	v1	Ramazanov	2026	Gravitational waves flooding the Universe after wall domination	results
+Ramazanov2026	2611.05504	v2	Ramazanov	2026	Gravitational waves flooding the Universe after wall domination	results
 Chisholm2006	astro-ph/0509141	v2	Chisholm	2005	Clustering of primordial black holes: Basic results	foundation
 Tada2015	1502.01124	v2	Tada	2015	Primordial black holes as biased tracers	foundation
 Young2015	1503.01505	v2	Young	2015	Signatures of non-gaussianity in the isocurvature modes of primordial black hole dark matter	results

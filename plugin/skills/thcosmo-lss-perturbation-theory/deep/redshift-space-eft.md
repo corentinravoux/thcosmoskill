@@ -98,7 +98,7 @@ In the one-loop LPT model of Chen et al. the counterterms and stochastic terms e
 | Separation scale used for the damping | $k_{S}$ = 0.2 h/Mpc | real and redshift space | arXiv:2004.10607 | Sect. 2.5, text after Eq. 2.25 |
 | Run time for one cosmology | ∼0.3 seconds | end-to-end | arXiv:2004.10607 | abstract |
 | Higher-order share of the two-loop monopole at k = 0.3 h/Mpc | 10% (ELG), 9% (LRG) | AbacusSummit mocks, z = 1.1 and 0.5 | Philcox 2026, arXiv:2610.13867 | Sect. IV.D.2 |
-| Preference for super-Poissonian shot noise | 2.1σ (LRG), 3.0σ (ELG) | combined-volume fits | arXiv:2610.13867 | Sect. IV.D.2, footnote 31 |
+| Preference for super-Poissonian shot noise | 2.1σ (LRG), 3.0σ (ELG) | combined-volume fits | arXiv:2610.13867 | Sect. IV.D.2, footnote 33 |
 
 ## What goes wrong
 <!-- key: what-goes-wrong -->

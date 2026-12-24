@@ -63,4 +63,4 @@ Snapshot: 2026-11-03
 ## Not verified
 <!-- key: not-verified -->
 
-- The replies, if any, to the 2026 no-go results for phantom crossing (arXiv:2610.14354) and to the axion-quintessence bound (arXiv:2604.09141): none found in this run.
+- The replies, if any, to the axion-quintessence bound (arXiv:2604.09141): none found in this run. The 2026 no-go result for phantom crossing with non-minimal derivative coupling (arXiv:2610.14354) was withdrawn by its author [src: arXiv listing, v2 comment].

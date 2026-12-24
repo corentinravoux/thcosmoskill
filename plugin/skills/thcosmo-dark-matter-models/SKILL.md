@@ -56,7 +56,7 @@ an equation or a number enters a manuscript.
 <!-- key: errors-that-recur -->
 
 - Quoting 3×10⁻²⁶ cm³ s⁻¹ as mass-independent (arXiv:1204.3622) [src: abstract, inline], or 340 TeV as the unitarity bound, which "assumes $Ω_{DM} h^2 = 1$" (arXiv:1904.11503) [src: abstract, inline].
-- Copying the fuzzy-dark-matter fit from Eberhardt & Ferreira (arXiv:2507.00705, Eq. 78), printed with $T^{2}$ and $m_{22}^{-1/18}$, instead of Hu et al. (arXiv:astro-ph/0003365, Eq. 8).
+- Copying the fuzzy-dark-matter fit from Eberhardt & Ferreira (arXiv:2507.00705, Eq. 34 of v2, Eq. 78 of v1), assigned to $T^{2}$, instead of Passaglia & Hu (arXiv:2201.10238, Eq. 44) or Hu et al. (arXiv:astro-ph/0003365, Eq. 8).
 - Comparing thermal-relic and sterile-neutrino keV masses without the map of arXiv:astro-ph/0501562, Eq. 5.
 - Using Safdi's order-of-magnitude Eqs. 19 or 72 (arXiv:2303.02169) as precise relic abundances.
 - Applying relic-density limits outside a standard radiation-dominated history (arXiv:2104.11488, Sect. 8.1).
@@ -85,7 +85,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 4k; approximations 3k; formalism 8k; models 7k; open 3k; results 3k; deep/axion-relic-abundance 10k; deep/noncold-dm-mass-mappings 10k; deep/relic-abundance-beyond-freeze-out 11k.
+Sizes, in thousands of tokens: L1 4k; approximations 3k; formalism 8k; models 7k; open 3k; results 3k; deep/axion-relic-abundance 10k; deep/noncold-dm-mass-mappings 11k; deep/relic-abundance-beyond-freeze-out 11k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 

@@ -7,7 +7,7 @@ Gleyzes2014GLPV	1404.6495	v3	Gleyzes	2014	Healthy theories beyond Horndeski	foun
 Creminelli2018decay	1809.03484	v2	Creminelli	2018	Gravitational Wave Decay into Dark Energy	results
 deRham2018rainbows	1806.09417	v2	de Rham	2018	Gravitational Rainbows: LIGO and Dark Energy at its Cutoff	critique
 Ye2024	2407.15832	v2	Ye	2024	Hints of Nonminimally Coupled Gravity in DESI 2024 Baryon Acoustic Oscillation Measurements	results
-Ye2026	2605.12415	v1	Ye	2026	Late-time reconstruction of non-minimally coupled gravity with a smoothness prior	results
+Ye2026	2605.12415	v2	Ye	2026	Late-time reconstruction of non-minimally coupled gravity with a smoothness prior	results
 Tsujikawa2025	2508.17231	v2	Tsujikawa	2025	Crossing the phantom divide in scalar-tensor and vector-tensor theories	results
 CalderonLinder2026	2610.36063	v1	Calderon	2026	Fresh Look at Shift Symmetric Modified Gravity	results
 Gubitosi2012	1210.0201	v2	Gubitosi	2012	The Effective Field Theory of Dark Energy	foundation
@@ -15,7 +15,7 @@ Gleyzes2014	1411.3712	v2	Gleyzes	2014	A unifying description of dark energy	revi
 BelliniSawicki2014	1404.3713	v3	Bellini	2014	Maximal freedom at minimum cost: linear large-scale structure in general modifications of gravity	foundation
 Planck2015XIV	1502.01590	v2	Planck Collaboration	2015	Planck 2015 results. XIV. Dark energy and modified gravity	constraint
 Zumalacarregui2016	1605.06102	v2	Zumalacarregui	2016	hi_class: Horndeski in the Cosmic Linear Anisotropy Solving System	code
-Shah2026	2606.31977	v2	Shah	2026	Constraining dark energy with complementary probes of large-scale structure	constraint
+Shah2026	2606.31977	v3	Shah	2026	Constraining dark energy with complementary probes of large-scale structure	constraint
 LuSimon2025	2511.10616	v3	Lu	2025	New multiprobe analysis of modified gravity and evolving dark energy	constraint
 Zheng2025	2509.13804	v1	Zheng	2025	An updated constraint on the Effective Field Theory of Dark Energy	constraint
 Euclid2025MG	2512.09748	v1	Euclid Collaboration	2025	Euclid preparation. Review of forecast constraints on dark energy and modified gravity	forecast
@@ -31,9 +31,9 @@ HinterbichlerKhoury2010	1001.4525	v3	Hinterbichler	2010	Symmetron Fields: Screen
 Babichev2009	0905.2943	v1	Babichev	2009	k-Mouflage gravity	foundation
 Kobayashi2015	1411.4130	v2	Kobayashi	2014	Breaking of Vainshtein screening in scalar-tensor theories beyond Horndeski	results
 KobayashiTakadera2026	2607.09098	v1	Kobayashi	2026	Unscreened multipole moments of the fifth force in the EFT of dark energy	results
-Sirera2026	2610.36166	v1	Sirera	2026	The Symbiosis of Vainshtein and Chameleon Screening	results
-Verhoeve2026	2607.26945	v1	Verhoeve	2026	An efficient one-loop EFTofLSS framework for Vainshtein-screened Horndeski gravity	method
-GarciaGarcia2026	2607.07777	v2	García-García	2026	The Status of Single Scalar Field Dark Energy	review
+Sirera2026	2610.36166	v2	Sirera	2026	The Symbiosis of Vainshtein and Chameleon Screening	results
+Verhoeve2026	2607.26945	v2	Verhoeve	2026	An efficient one-loop EFTofLSS framework for Vainshtein-screened Horndeski gravity	method
+GarciaGarcia2026	2607.07777	v4	García-García	2026	The Status of Single Scalar Field Dark Energy	review
 deRham2014	1401.4173	v2	de Rham	2014	Massive Gravity	review
 deRham2026	2607.15507	v2	de Rham	2026	Massive Gravity @ 15	review
 deRham2011	1011.1232	v2	de Rham	2010	Resummation of Massive Gravity	foundation
@@ -64,7 +64,7 @@ BeltranJimenez2017	1710.03116	v2	Beltran Jimenez	2017	Coincident General Relativ
 Gomes2023	2311.04201	v2	Aguiar Gomes	2023	Pathological Character of Modifications to Coincident General Relativity: Cosmological Strong Coupling and Ghosts in $f(\Q)$ Theories	critique
 GanzSpinelli2025	2511.19101	v2	Ganz	2025	Ghost instabilities and strong coupling in quadratic non-metricity theories	critique
 Golovnev2024	2405.14184	v2	Golovnev	2024	Degrees of Freedom in modified Teleparallel Gravity	critique
-Zheng2026fT	2610.20002	v1	Zheng	2026	Testing Departures from the $Λ$CDM model in f(T) Gravity with DESI DR2	constraint
+Zheng2026fT	2610.20002	v2	Zheng	2026	Constraints on $f(T)$ gravity from DESI DR2 BAO with Pantheon+, DES-Dovekie, or Union3	constraint
 Kumar2026fQ	2608.24676	v2	Kumar	2026	Testing $f(Q)$ Gravity with DESI DR2 and Strong-Lensing Time Delays	constraint
 DeserWoodard2007	0706.2151	v2	Deser	2007	Nonlocal Cosmology	foundation
 Woodard2014	1401.0254	v1	Woodard	2014	Nonlocal Models of Cosmic Acceleration	review

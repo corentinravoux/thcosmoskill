@@ -55,11 +55,11 @@ Saga2025	2509.18971	v1	Saga	2025	Post-collapse Lagrangian perturbation theory in
 Heisler2025	2512.07396	v2	Heisler	2025	Phase-space perturbation theory for cosmic large-scale structure	method
 Cerardi2025	2512.11795	v1	Cerardi	2025	Solving the Cosmological Vlasov-Poisson Equations with Physics-Informed Kolmogorov-Arnold Networks	method
 DelPopolo2026	2611.16026	v1	Del Popolo	2026	Shear, vorticity, and $f(R)$ theories	model
-Teuscher2026	2607.16152	v1	Teuscher	2026	Large deviations for halos and voids: beyond perturbative non-gaussianities	method
+Teuscher2026	2607.16152	v2	Teuscher	2026	Large deviations for halos and voids: beyond perturbative non-gaussianities	method
 BryanNorman1998	astro-ph/9710107	v1	Bryan	1997	Statistical Properties of X-ray Clusters: Analytic and Numerical Comparisons	foundation
 AmonEfstathiou2022	2206.11794	v1	Amon	2022	A non-linear solution to the $S_8$ tension?	critique
 Ludlow2019	1908.05019	v3	Ludlow	2019	Numerical convergence of hydrodynamical simulations of galaxy formation: the abundance and internal structure of galaxies and their cold dark matter haloes	method
-Han2026	2603.02852	v2	Han	2026	The many boundaries of the stratified dark matter halo	review
+Han2026	2603.02852	v3	Han	2026	The many boundaries of the stratified dark matter halo	review
 BriedenTipp2026	2607.21334	v2	Brieden	2026	Web-Halo Model Peak-Background Split (WHM-PBS): halo bias as a distribution, not a number	model
 Noorikuhani2026	2611.24632	v1	Noorikuhani	2026	Stratonovich approximation for halo bias: An efficient framework within excursion set theory	method
 Abel2012	1111.3944	v3	Abel	2011	Tracing the Dark Matter Sheet in Phase Space	method

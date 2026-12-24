@@ -73,7 +73,7 @@ Snapshot: 2026-12-08
 ## Single power-law core–halo relation
 <!-- key: single-power-law-core-halo-relation -->
 
-- **Assumes:** $M_{c}\propto a^{-1/2}M_{h}^{1/3}$ from the scaling symmetry and a virial condition (arXiv:1407.7762) [src: Eq. 4 and text before Eq. 6].
+- **Assumes:** $M_{c}\propto a^{-1/2}M_{h}^{1/3}$, which "all collapsed objects approximately follow" in their structure-formation simulations and which the paper calls "empirical" (arXiv:1407.7762) [src: Eq. 4 and text before it; text before Eq. 6]; its physical meaning is then argued from the scaling symmetry and a virial condition (arXiv:1407.7762) [src: text before Eq. 6].
 - **Validated:** "well-tested only over a limited range of halo mass: $\sim 10^{9}-10^{11}{\,\rm M_{\odot}}$" (arXiv:2101.11735) [src: Sect. 4.5, inline, footnote 22].
 - **Fails:** dispersion growing with halo mass (arXiv:2110.11882) [src: abstract]; concentration-dependent, non-power-law relations (arXiv:2208.06562) [src: abstract].
 - **Cite:** Schive et al. (arXiv:1407.7762); Chan et al. (arXiv:2110.11882); Taruya & Saga (arXiv:2208.06562).

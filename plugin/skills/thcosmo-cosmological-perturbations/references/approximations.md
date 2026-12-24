@@ -40,8 +40,8 @@ Snapshot: 2026-11-20
 <!-- key: fluid-approximations-for-non-cold-relics -->
 
 - **Assumes:** solvers evolve non-cold relics on a momentum grid and often switch "to a fluid approximation on small scales for efficiency" (Nasiri et al. 2026, arXiv:2610.40275) [src: abstract].
-- **Validated:** within the standard ncdm module of CLASS, the dispersive fluid approximation "significantly outperforms the default CLASS fluid approximation in the cross and neutrino power spectra" and reduces CDM power-spectrum errors "by up to an order of magnitude", adding 1–4 % to the runtime; combined with the generalized Boltzmann hierarchy for massive neutrinos and tested on massive neutrinos, it reproduces the matter power spectrum "to better than permille accuracy" (arXiv:2610.40275) [src: abstract].
-- **Limits:** within the standard ncdm module, the default fluid approximation of CLASS is outperformed by the dispersive one in the spectra named above (arXiv:2610.40275) [src: abstract]. The massive-neutrino hierarchy itself is in `thcosmo-neutrinos-light-relics`.
+- **Validated:** the dispersive fluid approximation, implemented in CLASS, "reduces errors in the cold dark matter power spectrum by up to an order of magnitude relative to the default CLASS fluid approximation"; combined with it and "tested on massive neutrinos", the generalized Boltzmann hierarchy reproduces the matter power spectrum "to better than permille accuracy", "at a computational cost comparable to that of the standard implementation" (arXiv:2610.40275) [src: abstract].
+- **Limits:** the default fluid approximation of CLASS has the larger error in the spectrum named above (arXiv:2610.40275) [src: abstract]. The massive-neutrino hierarchy itself is in `thcosmo-neutrinos-light-relics`.
 
 ## Newtonian limit and the gauge of simulations
 <!-- key: newtonian-limit-and-the-gauge-of-simulations -->

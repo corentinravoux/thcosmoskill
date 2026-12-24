@@ -17,7 +17,7 @@ an equation or a number enters a manuscript.
 
 | Question | Load |
 |---|---|
-| Conventions; ionisation equilibrium and heating; temperature–density relation; filtering scale; Gunn–Peterson depth and damping wing; FGPA, forest bias and effective field theory; ultraviolet background; spin temperature and Wouthuysen–Field coupling; Lyα and X-ray heating, global signal; minimum halo mass for Population III stars; 21 cm power spectrum; 21 cm forest and minihalos; filling-factor equation and clumping; bubble models and semi-numerical codes | `references/formalism.md` |
+| Conventions; ionisation equilibrium and heating; temperature–density relation; filtering scale; Gunn–Peterson depth and damping wing; FGPA, forest bias and effective field theory; ultraviolet background; spin temperature and Wouthuysen–Field coupling; Lyα and X-ray heating, global signal; relative velocity of baryons and dark matter; minimum halo mass for Population III stars; 21 cm power spectrum; 21 cm forest and minihalos; filling-factor equation and clumping; bubble models and semi-numerical codes | `references/formalism.md` |
 | Cards: background synthesis, helium reionisation by quasars, FGPA, forest effective field theory, standard 21 cm signal, excess radio background, Population III stars, Zeus21, photon counting, outside-in, excursion sets and 21cmFAST, SCRIPT, AMBER, late reionisation | `references/models.md` |
 | Post-front temperatures, smoothing scale, forest and background effects, heating floors, accuracy of perturbative 21 cm models, 21 cm forest absorbers, effect of Population III stars, clumping values, history of key results | `references/results.md` |
 | When each approximation holds and how it fails; convention traps; referee checklist | `references/approximations.md` |
@@ -91,7 +91,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; approximations 6k; formalism 23k; models 7k; open 7k; results 6k; deep/excursion-set-reionisation-and-photon-conservation 13k; deep/forest-bias-and-one-loop-eft 15k; deep/lyman-alpha-coupling-and-heating 15k.
+Sizes, in thousands of tokens: L1 5k; approximations 6k; formalism 24k; models 7k; open 7k; results 6k; deep/excursion-set-reionisation-and-photon-conservation 13k; deep/forest-bias-and-one-loop-eft 15k; deep/lyman-alpha-coupling-and-heating 15k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 

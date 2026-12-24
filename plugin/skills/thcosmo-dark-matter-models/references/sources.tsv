@@ -26,7 +26,7 @@ Correia2026	2609.20801	v1	Correia	2026	The axion mass in the post-inflationary s
 Chathirathas2025	2511.15790	v2	Chathirathas	2025	How light can ALP dark matter be?	results
 Gorghetto2026	2608.27553	v1	Gorghetto	2026	Imperfect axions with no domain wall problem	model
 Hu2000	astro-ph/0003365	v2	Hu	2000	Cold and Fuzzy Dark Matter	foundation
-Eberhardt2025	2507.00705	v1	Eberhardt	2025	Ultralight fuzzy dark matter review	review
+Eberhardt2025	2507.00705	v2	Eberhardt	2025	Ultralight fuzzy dark matter review	review
 Rogers2020	2007.12705	v3	Rogers	2020	Strong bound on canonical ultra-light axion dark matter from the Lyman-alpha forest	constraint
 May2025	2509.02781	v1	May	2025	Updated bounds on ultra-light dark matter from the tiniest galaxies	constraint
 Liu2026	2604.26393	v2	Liu	2026	Tidal Heating of Stellar Clusters in Fuzzy Dark Matter Halos	critique
@@ -74,7 +74,7 @@ Binder2021	2103.01944	v2	Binder	2021	DRAKE: Dark matter Relic Abundance beyond K
 AlaMattinen2019	1912.02870	v2	Ala-Mattinen	2019	Precision calculations of dark matter relic abundance	method
 Saikawa2020	2005.03544	v2	Saikawa	2020	Precise WIMP Dark Matter Abundance and Standard Model Thermodynamics	systematics
 Bringmann2018	1802.03399	v2	Bringmann	2018	DarkSUSY 6 : An Advanced Tool to Compute Dark Matter Properties Numerically	code
-Belanger2026	2606.06645	v2	Belanger	2026	micrOMEGAs 7: Beyond standard cosmology	code
+Belanger2026	2606.06645	v3	Belanger	2026	micrOMEGAs 7: Beyond standard cosmology	code
 DiLuzio2020	2003.01100	v4	Di Luzio	2020	The landscape of QCD axion models	review
 Visinelli2009	0903.4377	v2	Visinelli	2009	Dark Matter Axions Revisited	method
 Borsanyi2016	1606.07494	v2	Borsanyi	2016	Lattice QCD for Cosmology	foundation
@@ -88,3 +88,4 @@ Ballesteros2020	2011.13458	v2	Ballesteros	2020	How warm are non-thermal relics? 
 VogelAbazajian2022	2210.10753	v2	Vogel	2022	Entering the Era of Measuring Sub-Galactic Dark Matter Structure: Accurate Transfer Functions for Axino, Gravitino & Sterile Neutrino Thermal Warm Dark Matter	critique
 Schutz2026	2608.24990	v1	Schutz	2026	What would it take for dark matter to be literally warm?	critique
 Benabou2024	2412.08699	v1	Benabou	2024	Axion mass prediction from adaptive mesh refinement cosmological lattice simulations	results
+PassagliaHu2022	2201.10238	v2	Passaglia	2022	Accurate effective fluid approximation for ultralight axions	results

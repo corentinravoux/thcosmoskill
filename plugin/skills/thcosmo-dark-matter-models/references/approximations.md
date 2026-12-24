@@ -63,8 +63,8 @@ Snapshot: 2026-11-03
 <!-- key: the-fuzzy-dark-matter-transfer-function-fit -->
 
 - What it assumes: a single free scalar that is all the dark matter; the fit was found "numerically" (arXiv:astro-ph/0003365) [src: text before Eq. 8].
-- How it fails: mixed, self-interacting or multi-field models (arXiv:2507.00705) [src: abstract]; precise work uses axionCAMB, axionECAMB or AxiCLASS (arXiv:2507.00705) [src: Sect. V.B].
-- Trap: the 2025 review prints the fit with $T^{2}$ and $m_{22}^{-1/18}$ (arXiv:2507.00705, Eq. 78); the original is $T_{\rm F}$ with $m_{22}^{1/18}$ (arXiv:astro-ph/0003365, Eq. 8). See `formalism.md`.
+- How it fails: mixed, self-interacting or multi-field models (arXiv:2507.00705) [src: abstract]; precise work uses axionCAMB, axionECAMB or AxiCLASS (arXiv:2507.00705) [src: Sect. V.B.1].
+- Trap: the review of Eberhardt & Ferreira assigns the fit to $T^{2}$ in both versions (arXiv:2507.00705, Eq. 78 of v1, Eq. 34 of v2), and v1 also has $m_{22}^{-1/18}$; the originals are $T_{\rm F}$ with $m_{22}^{1/18}$ (arXiv:astro-ph/0003365, Eq. 8) and $T_{\rm rel}$ (arXiv:2201.10238, Eq. 44). See `formalism.md`.
 
 ### Interacting dark matter as a fluid
 <!-- key: interacting-dark-matter-as-a-fluid -->
