@@ -59,6 +59,7 @@ From the repository root, before opening a pull request:
 ```bash
 python3 tools/assign_keys.py
 python3 tools/sync_blocks.py
+python3 tools/build_coverage.py
 python3 plugin/skills/theoretical-cosmology/scripts/verify_sources.py plugin/skills/<skill>
 python3 tools/check_keys.py --against <last release tag>
 python3 tools/check_numbers.py --skill <skill> --list
@@ -68,6 +69,12 @@ python3 tools/check_places.py --skill <skill>
 python3 tools/check_shape.py --skill <skill>
 python3 -m unittest discover -s tests
 ```
+
+The paper index also carries arXiv metadata (which papers: see the head of
+`tools/harvest_arxiv.py`). Before a release, refresh it with
+`python3 tools/harvest_arxiv.py --from <date of the last harvest>` (a full
+harvest, without `--from`, takes about an hour), then run
+`tools/build_coverage.py` again.
 
 `check_numbers.py --list` and `check_equations.py --list` must print
 nothing; `check_transcription.py` must report no mismatch. The gate run by

@@ -1,6 +1,6 @@
 ---
 name: theoretical-cosmology
-description: Use when reviewing, deriving, planning or fact-checking theoretical-cosmology content that spans several areas or whose area is not yet clear — inflation, primordial correlators, dark energy, modified gravity, dark-matter models, perturbation theory, early-universe physics — and for sign, unit and normalisation conventions, to find which thcosmo-* skill covers a topic, or to update the thcosmo-* skills from the recent literature, and when asked which tools or adapters thcosmoskill can use (its status).
+description: Use when reviewing, deriving, planning or fact-checking theoretical-cosmology content that spans several areas or whose area is not yet clear — inflation, primordial correlators, dark energy, modified gravity, dark-matter models, perturbation theory, early-universe physics — when checking whether cited cosmology papers (arXiv IDs) support what a text says of them (equations, conventions, values, conclusions, which paper said it), and for sign, unit and normalisation conventions, to find which thcosmo-* skill covers a topic, or to update the thcosmo-* skills from the recent literature, and when asked which tools or adapters thcosmoskill can use (its status).
 ---
 
 # Theoretical cosmology working knowledge
@@ -8,7 +8,7 @@ description: Use when reviewing, deriving, planning or fact-checking theoretical
 ## State of the suite
 <!-- key: state-of-the-suite -->
 
-Version 1.0.0 <!-- num: not a value -->: the hub and eighteen domain skills are built,
+Version 1.1.0 <!-- num: not a value -->: the hub and eighteen domain skills are built,
 `thcosmo-lss-perturbation-theory`, `thcosmo-inflation`,
 `thcosmo-primordial-correlators`, `thcosmo-modified-gravity`,
 `thcosmo-dark-energy`, `thcosmo-dark-matter-models`,
@@ -18,9 +18,9 @@ Version 1.0.0 <!-- num: not a value -->: the hub and eighteen domain skills are 
 `thcosmo-relativistic-cosmology`, `thcosmo-fundamental-theory`,
 `thcosmo-cosmic-dawn-igm` and `thcosmo-tensions-model-building` (all with
 dossiers), `thcosmo-thermal-history` and `thcosmo-cmb-physics` (no dossiers yet);
-`thcosmo-theory-codes` is not built. Until a domain is built, say that the suite holds no material on
-it, answer from general knowledge only if the asker accepts that, label such
-an answer as unsourced, and never present it as coming from the suite.
+`thcosmo-theory-codes` is not built. For a domain that is not built, say that the suite holds no material on
+it, answer as you would without the skills, marked `memory, not read`, and
+never present the answer as coming from the suite.
 
 ## Which skill holds what
 <!-- key: which-skill-holds-what -->
@@ -123,17 +123,47 @@ can answer, and go deeper only when it cannot.
   `[sec: <place>]` came from a named secondary source, `[doc: <page>,
   <date>]` is a code fact read on an official page on that date, `[der]`
   marks reasoning in words and carries no number and no equation.
-- **L4 is mandatory** before endorsing an equation or a number for a
-  manuscript, a proposal or a referee report. Read the paper with
-  `python3 "${CLAUDE_SKILL_DIR}"/scripts/fetch_paper.py <arXiv id>`. If the script
+- **L4 is mandatory** before an equation or a number is written as checked
+  into a manuscript, a proposal or a referee report. Read the paper with
+  `python3 "${CLAUDE_SKILL_DIR}"/scripts/fetch_paper.py <arXiv id>` (abstract, outline,
+  one section, or the paragraphs containing a term). If the script
   reports that the paper has no HTML rendering, and a tool named
   `get_paper_latex` or `read_paper` is among your tools (loaded or
   deferred), read the paper with that tool. Otherwise, if the script
   cannot run, or reports that arXiv cannot be reached, do not run it again:
   read `https://arxiv.org/abs/<id>` or `https://arxiv.org/html/<id>` with a
-  web tool if you have one. If the paper cannot be read, say that L4 was
-  required and not done; never give its content from memory. A skill file is
-  never the verification.
+  web tool if you have one. If the paper cannot be read, say that L4 was not
+  done; an equation or a value from memory goes into those texts only as "to
+  check against <paper>". A skill entry flagged `[src: …]` settles a check
+  at its level (L1–L3), named with its file and key, and L4 confirms it; an
+  entry flagged `[sec: …]` or `[der]` does not.
+- **Look up.** Grep a paper's arXiv ID in the directory
+  `references/coverage/` of this skill before answering from memory. A line
+  gives the paper (ID, first author, year, title), then the places of the
+  skills that cite it, lowest level first.
+- **Check the ID.** If the line's title, first author or year show that the
+  ID is not the paper the text describes, the citation is wrong, whatever
+  you recall of the result. The line tells which paper an ID is, not what
+  the paper found.
+- **Missing is silent.** A line without places, or no line, means the
+  skills do not cite the paper, which is no evidence about it (the index
+  holds the papers the skills cite, every astro-ph.CO paper, and the hep-th,
+  hep-ph and gr-qc papers cross-listed to astrophysics; of the astro-ph
+  papers from before 2009, only those cross-listed to these three). Answer as you would
+  without the skills: what you know of the paper, marked `memory, not read`,
+  with how sure you are as a percentage, and what to read to settle it. If
+  you do not know the paper, say you cannot verify it; a guess is not a
+  verdict. An arXiv ID recalled from memory is often wrong: be less sure of
+  the ID than of the result. If the asker wants strict provenance, give no
+  content from memory.
+- **Conventions before errors.** An equation from memory is given with the
+  conventions it assumes. Before calling an equation of a text wrong,
+  compare its conventions with the source's (`references/conventions.md`): a
+  sign or a factor may come from the metric signature, the curvature sign,
+  the Planck mass or the Fourier normalisation.
+- **Checking claims.** Give each verdict its source (L1–L3 with the file and
+  key, L4 with the paper and place, or `memory, not read`) and how sure you
+  are.
 - **Deriving for the asker.** Carrying out a derivation or applying a
   formula to the asker's case is allowed; label every step that is not in a
   cited source as derived, and state the conventions used.
@@ -156,7 +186,8 @@ can answer, and go deeper only when it cannot.
    or a derivation is a finding; an equation transcribed from a paper with
    other conventions is checked term by term.
 3. **Never invent results.** Coefficients, predictions, bounds and paper
-   numbers come from a fetched source or the author. If unverified, say so.
+   numbers come from a fetched source or the author; what comes from memory
+   is marked so and left to check.
 4. **Separate the claim from the evidence.** "Ruled out", "favoured",
    "natural", "fine-tuned" need the dataset, the confidence level and the
    paper behind them, or they are opinion.
@@ -172,9 +203,9 @@ Answer at the lowest level that answers the question, then stop.
 | L1 | this file only | the headline equations and values, the state of the domain, the checks a referee makes, the errors that recur |
 | L2 | one file of `references/` | what this file does not hold: the formalism and its conventions, the model landscape, other results and their history, the validity of each approximation, open questions |
 | L3 | one dossier of `deep/` | none in this skill yet: say so and answer at L2 |
-| L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
+| L4 | the cited paper itself | what L1 to L3 quote; required before an equation or a number is written as checked into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 5k; adapters 3k; conventions 13k; field-state-2026 11k; methods-index 10k; review-checklists 6k; review-rubric 13k; stale-claims 27k; suite-conventions 4k.
+Sizes, in thousands of tokens: L1 7k; adapters 3k; conventions 13k; field-state-2026 11k; methods-index 10k; review-checklists 6k; review-rubric 13k; stale-claims 27k; suite-conventions 4k.
 
 Not swept for newer papers since the snapshot of the suite.
 
@@ -191,15 +222,48 @@ Not swept for newer papers since the snapshot of the suite.
   if the script cannot run, or reports that arXiv cannot be reached, do not
   run it again: read `https://arxiv.org/abs/<id>` or
   `https://arxiv.org/html/<id>` with a web tool if you have one. If the paper
-  cannot be read, say that L4 was required and not done; never give its
-  content from memory.
+  cannot be read, say that L4 was not done.
+- Look up a paper: Grep its arXiv ID in the directory
+  `"${CLAUDE_SKILL_DIR}"/../*theoretical-cosmology/references/coverage/`
+  before answering from memory. A line gives the paper (ID, first author,
+  year, title), then the places of the skills that cite it, lowest level
+  first: read the one the question needs. An entry flagged `[src: …]`
+  settles a check at its level, named with its file and key, and L4 confirms
+  it. An entry flagged `[sec: …]` (read in another paper) or `[der]` does
+  not: say so, and read the paper itself.
+- Check the ID against its line: if the title, first author or year show
+  that the ID is not the paper the text describes, the citation is wrong,
+  whatever you recall of the result. The line tells which paper an ID is,
+  not what the paper found.
+- A line without places, or no line: the skills do not cite the paper,
+  which is no evidence about it (the index holds the papers the skills cite,
+  every astro-ph.CO paper, and the hep-th, hep-ph and gr-qc papers
+  cross-listed to astrophysics; of the astro-ph papers from before 2009, only
+  those cross-listed to these three). Answer as you would without the skills:
+  what you know of the paper, marked `memory, not read`, with how sure you
+  are (50–100 %), and what to read to settle it. If you do not know the
+  paper, say you cannot verify it; a guess is not a verdict. An arXiv ID
+  recalled from memory is often wrong: be less sure of the ID than of the
+  result.
+- An equation from memory is given with the conventions it assumes. Before
+  calling an equation of a text wrong, compare its conventions with the
+  source's: a sign or a factor may come from the metric signature, the
+  curvature sign, the Planck mass or the Fourier normalisation.
+- An equation or a value from memory never goes into a manuscript, a
+  proposal or a referee report as checked: write it there as "to check
+  against <paper>". If the asker wants strict provenance, give no content
+  from memory.
+- When you check claims, give each verdict its source (L1–L3 with the file
+  and key, L4 with the paper and place, or `memory, not read`) and how sure
+  you are.
 - Papers newer than the sweep date above, papers that cite a given paper,
   and papers not on arXiv are outward tasks. Only when the question asks for
   them, follow `references/adapters.md` of the hub `theoretical-cosmology`.
   Never name a tool that is not among your tools.
 - Quote a number or an equation only with its paper and the place it was
   read (an equation with its equation number), or, for a code fact, its
-  `[doc]` page and read date, as the skill gives them; the skill holds no
+  `[doc]` page and read date, as the skill gives them, or mark it `memory,
+  not read`; the skill holds no
   number and no equation of its own making. State the conventions the
   equation assumes (metric signature, units, Fourier and normalisation
   conventions) when the skill gives them. A formula may be applied, or a
@@ -222,5 +286,6 @@ name of the reference file without extension:
 `[thcosmoskill L<level> · <base, personal, project, or several joined by +> · theoretical-cosmology/<file>#<key>]`
 The key is the comment under the heading of the section used; leave `#<key>`
 out if you did not read that heading. At L4, put the paper and the place
-read instead: `arXiv:<id>, <abstract or section>`.
+read instead: `arXiv:<id>, <abstract or section>`. For an answer from
+memory, write `[thcosmoskill — not cited by the skills; memory, not read]`.
 <!-- thcosmoskill:block:end -->

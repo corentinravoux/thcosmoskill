@@ -12,7 +12,7 @@ each model, the range of validity of each approximation, and the statements
 still in circulation that are out of date. When it matters, Claude reads the
 paper again rather than trusting the skill.
 
-**Release 1.0.0.** A hub and eighteen domain skills, from inflation and
+**Release 1.1.0.** A hub and eighteen domain skills, from inflation and
 fundamental theory to the responses to the cosmological tensions, with 1769
 distinct sources checked against arXiv. Sixteen domains also have dossiers (54) on
 derivations and methods; thermal history and CMB physics do not. Snapshots
@@ -130,7 +130,7 @@ which one it used:
 | L1 | the skill's `SKILL.md` | where a domain stands, the headline equations and results, what to watch for |
 | L2 | one reference file | the formalism and its conventions, a model, a result and its history, the validity of an approximation |
 | L3 | a dossier in `deep/` | a derivation step by step as the sources give it, how to choose a method or a model |
-| L4 | the cited paper | an equation or a number about to go into a manuscript, a proposal or a referee report |
+| L4 | the cited paper | an equation or a number about to be written as checked into a manuscript, a proposal or a referee report |
 
 Each answer ends with a line such as
 `[thcosmoskill L2 · base · thcosmo-inflation/models#plateau-models]`.
@@ -143,6 +143,14 @@ Each answer ends with a line such as
   the conventions of their source, which are named; the files hold no
   derivation of the model's own making.
 - **Every citation is checked** against arXiv (`verify_sources.py`).
+- **A paper index** (`theoretical-cosmology/references/coverage/`) lists
+  91,802 arXiv papers (ID, first author, year, title; arXiv metadata, CC0,
+  harvested 2026-12-24): every paper the skills cite, with the places that
+  cite it, every astro-ph.CO paper, and the hep-th, hep-ph and gr-qc papers
+  cross-listed to astrophysics. Claude looks up an arXiv ID there before
+  answering: a cited ID that is not the paper a text describes is a wrong
+  citation. A paper the skills do not cite is answered as without the
+  skills, marked `memory, not read`.
 - **A model's status names its evidence**: dataset, confidence level and
   paper for "excluded"; the paper making the objection, and the reply, for
   a theoretical problem.
@@ -193,7 +201,7 @@ Build and refresh domains never from memory: the procedure is in
 `plugin/skills/theoretical-cosmology/references/suite-conventions.md`. After editing:
 
 ```bash
-python3 tools/assign_keys.py && python3 tools/sync_blocks.py
+python3 tools/assign_keys.py && python3 tools/sync_blocks.py && python3 tools/build_coverage.py
 python3 plugin/skills/theoretical-cosmology/scripts/verify_sources.py plugin/skills/thcosmo-<domain>
 python3 tools/check_numbers.py --skill thcosmo-<domain> --list   # must print nothing
 python3 -m pytest -q

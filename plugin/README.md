@@ -18,7 +18,7 @@ none yet.
 | L1 | the skill's `SKILL.md` | where a domain stands, the headline equations and results |
 | L2 | one reference file | the formalism, a model, a result, an approximation |
 | L3 | a dossier in `deep/` | a derivation as the sources give it, a choice of method |
-| L4 | the cited paper | an equation or a number about to go into a manuscript |
+| L4 | the cited paper | an equation or a number about to be written as checked into a manuscript |
 
 ## Install
 

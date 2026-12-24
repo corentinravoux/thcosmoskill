@@ -5,6 +5,38 @@ and the record of every gate (the gate log) are kept by the maintainers
 outside the repository since 2026-11-20; paths under `docs/` in the entries
 below refer to the repository before that move.
 
+## 1.1.0 — 2026-12-24
+
+A paper the skills do not cite no longer stops the answer, and a paper index lets the model
+check that a cited arXiv ID is the paper a text describes. Port of cosmoskill 1.2 and 1.3,
+adapted to theory; not yet benchmarked for thcosmoskill. The content of the domains is unchanged.
+Manifest `releases/1.1.0.tsv` (23 sections changed, 0 added, 0 moved, 0 retired, against `v1.0.0`).
+
+- **Paper index.** `theoretical-cosmology/references/coverage/`: 91,802 arXiv papers, one line
+  each (ID, first author, year, title), with the places of the skills that cite it, lowest level
+  first. It holds every paper the skills cite, every astro-ph.CO paper, the hep-th, hep-ph and
+  gr-qc papers cross-listed to astrophysics, and the older astro-ph papers cross-listed to one of
+  these three (arXiv metadata, CC0, harvested 2026-12-24). `tools/harvest_arxiv.py` harvests,
+  `tools/build_coverage.py` writes. Compared with arXiv's search for three periods (2005, 2018,
+  2026; 619 papers): none missing.
+- **Look up, then check the ID.** The skills look an arXiv ID up in the index before answering
+  from memory. If the title, author or year is not that of the paper a text describes, the
+  citation is wrong. The line tells which paper an ID is, not what the paper found.
+- **A paper the skills do not cite is silent, not negative.** The rule "say that L4 was required
+  and not done; never give its content from memory" is gone. The model answers as it would without
+  the skills, marked `memory, not read`, with how sure it is and what to read, or says it cannot
+  verify. An equation or a value from memory still never goes into a manuscript, a proposal or a
+  referee report as checked. Strict provenance when the asker wants it.
+- **Conventions before errors.** An equation from memory is given with the conventions it
+  assumes, and a sign or a factor is compared for a difference of convention before an equation
+  is called wrong.
+- **What settles a check.** An entry read in its own paper (`[src]`) settles a check at its level,
+  and L4 confirms it; an entry read in another paper (`[sec]`) or reasoned (`[der]`) does not.
+  Each verdict gives its source and how sure the model is.
+- **Hub.** The description names citation checks, so that they load the hub. On a topic not
+  covered, the model answers from its own knowledge and says so, without asking first.
+- Tests: `test_coverage.py`, `test_rule_text.py`.
+
 ## 1.0.0 — 2026-12-24
 
 First full release: a hub and eighteen domain skills, 54 dossiers, 1769

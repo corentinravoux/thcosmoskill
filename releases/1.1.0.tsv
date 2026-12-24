@@ -1,0 +1,24 @@
+skill	file	key	change	replaced_by	fingerprint
+thcosmo-baryogenesis-phase-transitions	skill	levels-and-layers	changed		ad1d549d09c4
+thcosmo-cmb-physics	skill	levels-and-layers	changed		cf6f2220a4c8
+thcosmo-cosmic-dawn-igm	skill	levels-and-layers	changed		f5389646fd0f
+thcosmo-cosmological-gravitational-waves	skill	levels-and-layers	changed		7c88c87ff99b
+thcosmo-cosmological-perturbations	skill	levels-and-layers	changed		9bf25d58a938
+thcosmo-dark-energy	skill	levels-and-layers	changed		10aa20919603
+thcosmo-dark-matter-models	skill	levels-and-layers	changed		a9da0dddbc2a
+thcosmo-fundamental-theory	skill	levels-and-layers	changed		0d749dce6cb5
+thcosmo-inflation	skill	levels-and-layers	changed		4665f800e02e
+thcosmo-lss-perturbation-theory	skill	levels-and-layers	changed		519684b65017
+thcosmo-modified-gravity	skill	levels-and-layers	changed		7b917d1b58ec
+thcosmo-neutrinos-light-relics	skill	levels-and-layers	changed		e0df4f76d244
+thcosmo-nonlinear-structure	skill	levels-and-layers	changed		a86b2a2388d0
+thcosmo-pbh-defects	skill	levels-and-layers	changed		d608b1658661
+thcosmo-primordial-correlators	skill	levels-and-layers	changed		de6ba4f709f3
+thcosmo-relativistic-cosmology	skill	levels-and-layers	changed		183b7d8bf261
+thcosmo-tensions-model-building	skill	levels-and-layers	changed		695f7f0c4fe5
+thcosmo-thermal-history	skill	levels-and-layers	changed		5b27ebd2ec8c
+theoretical-cosmology	adapters	routes-by-task	changed		369e430caa1b
+theoretical-cosmology	skill	choosing-the-level	changed		39a51390d05d
+theoretical-cosmology	skill	how-to-use-this-in-review	changed		27b425c821ae
+theoretical-cosmology	skill	levels-and-layers	changed		2eb4fccfd249
+theoretical-cosmology	skill	state-of-the-suite	changed		0864166be219
