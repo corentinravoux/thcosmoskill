@@ -5,6 +5,43 @@ and the record of every gate (the gate log) are kept by the maintainers
 outside the repository since 2026-11-20; paths under `docs/` in the entries
 below refer to the repository before that move.
 
+## 1.0.0 — 2026-12-24
+
+First full release: a hub and eighteen domain skills, 54 dossiers, 1769
+distinct sources checked against arXiv. Since 0.8.0 the work went into the
+quality of what was there. Manifest `releases/1.0.0.tsv` (1 section added,
+215 changed, none moved or retired, against `v0.8.0`).
+
+- **Original papers credited.** In gravitational waves, baryogenesis and
+  cosmological perturbations, about 230 edits, most of which name the paper
+  that prints a result where a review alone was cited. The most cited first
+  author went from 23 to 16 %, from 18 to 13 % and from 19 to 15 % of the
+  citations. Six skills keep a first author slightly to clearly above 15 %
+  (thermal history 23 %, CMB physics 21 %, the others about 16 % or less).
+- **Errors corrected on the way**, among them: the relation between two
+  second-order definitions of ζ, which the skill said no paper gives; the
+  range of validity of the gravitational-wave amplitude from an axion
+  coupled to gauge fields, and the powers of H in its non-Gaussianity; the
+  one-flavour condition of the neutrino-mass bound from leptogenesis.
+- **Newer versions of cited papers.** 30 papers compared with their latest
+  arXiv version. The no-go claim for phantom crossing of arXiv:2610.14354
+  was withdrawn by its author and is no longer given as a result.
+- **New.** Relative velocity of baryons and dark matter (cosmic dawn); the
+  2022 fit of the fuzzy-dark-matter cut-off by Passaglia & Hu; eleven more
+  entries in the register of printed slips and superseded claims.
+- **Places.** Section numbers that came from arXiv's web version replaced by
+  the printed ones for about ten more papers.
+- **Hub.** Every citation of the hub now has its row in `sources.tsv` (331
+  were missing).
+- **Icon** for the plugin listing (`tools/make_icon.py`).
+- **Check.** Every changed line was re-read in the cited paper by an
+  independent reviewer: 9 rows wrong of 473, then 7 of 187, fixed. Most were
+  wording, scope or section numbers, so a few of that kind are likely to
+  remain elsewhere: read the paper before an equation or a number goes into
+  a manuscript.
+- **Not covered.** Theory codes; dossiers for thermal history and CMB
+  physics.
+
 ## 0.8.0 — 2026-12-23
 
 Wave 6: the last planned domain, and the hub completed for it. Manifest

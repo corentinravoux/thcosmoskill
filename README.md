@@ -1,5 +1,7 @@
 # thcosmoskill
 
+<img src="plugin/.claude-plugin/icon.png" alt="" width="140" align="right">
+
 **Theoretical-cosmology skills for Claude: they work in Claude Code and in
 the Claude app (web, Desktop, Cowork), from this one repository.**
 
@@ -10,16 +12,13 @@ each model, the range of validity of each approximation, and the statements
 still in circulation that are out of date. When it matters, Claude reads the
 paper again rather than trusting the skill.
 
-**Status: release 0.8.0.** The hub and eighteen domain skills are built.
-Sixteen have dossiers: LSS perturbation theory, inflation, primordial
-correlators, modified gravity, dark energy, dark-matter models, neutrinos
-and light relics, cosmological gravitational waves, baryogenesis and phase
-transitions, primordial black holes and defects, cosmological
-perturbations, nonlinear structure, relativistic cosmology, fundamental
-theory, cosmic dawn and the intergalactic medium, responses to the
-cosmological tensions. Thermal history and CMB physics have no dossiers
-yet. 1738 distinct sources checked against arXiv. `thcosmo-theory-codes`
-is not built. Until a domain exists, the hub says that the suite holds no material on it.
+**Release 1.0.0.** A hub and eighteen domain skills, from inflation and
+fundamental theory to the responses to the cosmological tensions, with 1769
+distinct sources checked against arXiv. Sixteen domains also have dossiers (54) on
+derivations and methods; thermal history and CMB physics do not. Snapshots
+date from 2026-10-31 to 2026-12-23: each file names its own. A skill on
+theory codes (`thcosmo-theory-codes`) is not built, and the hub says so when
+a question calls for it.
 
 The package is the theory companion of
 [cosmoskill](https://github.com/corentinravoux/cosmoskill), the
@@ -151,30 +150,27 @@ Each answer ends with a line such as
 
 ## Domains
 
-In build order; the last but one is not built.
-
 | Skill | Covers |
 |---|---|
-| `theoretical-cosmology` | hub: routes to the others; conventions atlas; methods index; stale-claims register; review rubric and checklists; field-state-2026 digest (built) |
-| `thcosmo-lss-perturbation-theory` | SPT, LPT, EFTofLSS, bias, redshift space, velocity statistics, intrinsic alignments, large deviations (pilot: built, six dossiers) |
-| `thcosmo-inflation` | inflationary dynamics and models, reheating, stochastic and eternal inflation (built) |
-| `thcosmo-primordial-correlators` | in-in, EFT of inflation, non-Gaussianity, collider, bootstrap, decoherence, QFT in de Sitter (built) |
-| `thcosmo-modified-gravity` | Horndeski and beyond, f(R), massive gravity, screening, EFT of dark energy (built) |
-| `thcosmo-dark-energy` | Λ problem, quintessence, phantom crossing, interacting and early dark energy (built) |
-| `thcosmo-dark-matter-models` | production mechanisms, candidates, signatures (built) |
-| `thcosmo-neutrinos-light-relics` | N_eff, massive neutrinos, dark radiation (built) |
-| `thcosmo-cosmological-gravitational-waves` | primordial tensors, stochastic backgrounds, propagation (built) |
-| `thcosmo-baryogenesis-phase-transitions` | baryogenesis, leptogenesis, phase transitions, magnetogenesis (built) |
-| `thcosmo-pbh-defects` | primordial black holes, cosmic strings and other defects (built) |
-| `thcosmo-cosmological-perturbations` | FLRW background, relativistic perturbations, gauges, ζ, δN, Einstein–Boltzmann hierarchy (built) |
-| `thcosmo-thermal-history` | thermodynamics, freeze-out, BBN theory, recombination (built) |
-| `thcosmo-cmb-physics` | acoustic physics, polarisation, secondary anisotropies, spectral distortions (built) |
-| `thcosmo-nonlinear-structure` | collapse, mass function, halo model, Vlasov–Poisson, baryonic effects (built) |
-| `thcosmo-relativistic-cosmology` | relativistic observables, lensing formalism, backreaction, numerical relativity (built) |
-| `thcosmo-fundamental-theory` | string cosmology, de Sitter, swampland, quantum cosmology, alternatives to inflation (built) |
-| `thcosmo-cosmic-dawn-igm` | IGM, Lyα forest theory, 21 cm, reionisation modelling (built) |
-| `thcosmo-theory-codes` | Boltzmann codes and forks, PT codes, solvers (built only if the evaluation asks for it) |
-| `thcosmo-tensions-model-building` | theory responses to H0, S8, DESI dark energy and other anomalies (built) |
+| `theoretical-cosmology` | hub: routes to the others; conventions atlas; methods index; stale-claims register; review rubric and checklists; field-state-2026 digest |
+| `thcosmo-lss-perturbation-theory` | SPT, LPT, EFTofLSS, bias, redshift space, velocity statistics, intrinsic alignments, large deviations |
+| `thcosmo-inflation` | inflationary dynamics and models, reheating, stochastic and eternal inflation |
+| `thcosmo-primordial-correlators` | in-in, EFT of inflation, non-Gaussianity, collider, bootstrap, decoherence, QFT in de Sitter |
+| `thcosmo-modified-gravity` | Horndeski and beyond, f(R), massive gravity, screening, EFT of dark energy |
+| `thcosmo-dark-energy` | Λ problem, quintessence, phantom crossing, interacting and early dark energy |
+| `thcosmo-dark-matter-models` | production mechanisms, candidates, signatures |
+| `thcosmo-neutrinos-light-relics` | N_eff, massive neutrinos, dark radiation |
+| `thcosmo-cosmological-gravitational-waves` | primordial tensors, stochastic backgrounds, propagation |
+| `thcosmo-baryogenesis-phase-transitions` | baryogenesis, leptogenesis, phase transitions, magnetogenesis |
+| `thcosmo-pbh-defects` | primordial black holes, cosmic strings and other defects |
+| `thcosmo-cosmological-perturbations` | FLRW background, relativistic perturbations, gauges, ζ, δN, Einstein–Boltzmann hierarchy |
+| `thcosmo-thermal-history` | thermodynamics, freeze-out, BBN theory, recombination |
+| `thcosmo-cmb-physics` | acoustic physics, polarisation, secondary anisotropies, spectral distortions |
+| `thcosmo-nonlinear-structure` | collapse, mass function, halo model, Vlasov–Poisson, baryonic effects |
+| `thcosmo-relativistic-cosmology` | relativistic observables, lensing formalism, backreaction, numerical relativity |
+| `thcosmo-fundamental-theory` | string cosmology, de Sitter, swampland, quantum cosmology, alternatives to inflation |
+| `thcosmo-cosmic-dawn-igm` | IGM, Lyα forest theory, 21 cm, reionisation modelling |
+| `thcosmo-tensions-model-building` | theory responses to H0, S8, DESI dark energy and other anomalies |
 
 Each domain skill has the same shape: a `SKILL.md`, five reference
 files (`formalism`, `models` with one card per model, `results`,

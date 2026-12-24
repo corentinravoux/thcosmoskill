@@ -8,7 +8,7 @@ description: Use when reviewing, deriving, planning or fact-checking theoretical
 ## State of the suite
 <!-- key: state-of-the-suite -->
 
-Version 0.8.0 <!-- num: not a value -->: the hub and eighteen domain skills are built,
+Version 1.0.0 <!-- num: not a value -->: the hub and eighteen domain skills are built,
 `thcosmo-lss-perturbation-theory`, `thcosmo-inflation`,
 `thcosmo-primordial-correlators`, `thcosmo-modified-gravity`,
 `thcosmo-dark-energy`, `thcosmo-dark-matter-models`,
@@ -25,32 +25,32 @@ an answer as unsourced, and never present it as coming from the suite.
 ## Which skill holds what
 <!-- key: which-skill-holds-what -->
 
-This skill is the hub of a suite. Each domain below is, once built, its own
+This skill is the hub of a suite. Each domain below marked "built" is its own
 skill with dated results, provenance flags and a bibliography checked against
 arXiv. For a question inside one domain, load that skill and follow its file
 map; its content supersedes this hub.
 
 | Topic | Skill | Status |
 |---|---|---|
-| SPT, LPT, EFTofLSS, IR resummation, bias expansion, redshift-space theory, consistency relations, primordial non-Gaussianity in LSS, velocity statistics and the momentum power spectrum, intrinsic alignments and shape bias, large-deviation and one-point statistics | `thcosmo-lss-perturbation-theory` | built (pilot, with six dossiers) |
-| Inflationary dynamics and model landscape, slow roll, attractors, multi-field, reheating, initial conditions, eternal and stochastic inflation | `thcosmo-inflation` | built (first milestone) |
-| Quantum fluctuations, in-in formalism, EFT of inflation, non-Gaussianity shapes, consistency relations, cosmological collider, bootstrap, features, loop corrections, decoherence, QFT in de Sitter and infrared effects | `thcosmo-primordial-correlators` | built (first milestone) |
-| Scalar–tensor (Horndeski, beyond Horndeski, DHOST), f(R), vector–tensor, massive gravity, teleparallel and other theories, screening, consistency (ghosts, instabilities, positivity), EFT of dark energy, parameterised frameworks, speed of tensors | `thcosmo-modified-gravity` | built (first milestone) |
-| Cosmological-constant problem, quintessence, k-essence, phantom crossing, interacting dark energy, early dark energy, dark-energy model building after DESI | `thcosmo-dark-energy` | built (W1) |
-| Dark-matter production (freeze-out, freeze-in, misalignment, gravitational), candidates (WIMP, axion and ultralight, sterile neutrino, self-interacting, dark sectors), linear and non-linear signatures | `thcosmo-dark-matter-models` | built (W1) |
-| Neutrino decoupling and N_eff in the Standard Model, massive-neutrino perturbations, dark radiation, interacting neutrinos | `thcosmo-neutrinos-light-relics` | built (W1) |
-| Primordial tensors, stochastic backgrounds from inflation, phase transitions, defects and scalar-induced sources, gravitational-wave propagation in cosmology | `thcosmo-cosmological-gravitational-waves` | built (W2) |
-| Baryogenesis and leptogenesis, electroweak and QCD transitions, first-order phase transitions and bubble dynamics, primordial magnetogenesis | `thcosmo-baryogenesis-phase-transitions` | built (W2) |
-| Primordial black-hole formation and abundance, cosmic strings and other topological defects | `thcosmo-pbh-defects` | built (W2) |
-| FLRW backgrounds, Friedmann equations, distances and horizons, curvature; relativistic linear and second-order perturbations, gauges and gauge-invariant variables, ζ and R, separate universe and δN, Einstein–Boltzmann hierarchy, adiabatic and isocurvature initial conditions | `thcosmo-cosmological-perturbations` | built (W3) |
-| Equilibrium thermodynamics, Boltzmann equation in an expanding universe, freeze-out, BBN theory, recombination physics and codes, dark ages | `thcosmo-thermal-history` | built (W3) |
-| Acoustic physics, Thomson scattering, polarisation, damping, reionisation imprint, ISW, SZ and CMB-lensing theory, spectral distortions | `thcosmo-cmb-physics` | built (W3) |
-| Spherical and ellipsoidal collapse, excursion sets, mass-function theory, halo model, Vlasov–Poisson and N-body theory, wave dark-matter dynamics, baryonic effects on the matter power spectrum | `thcosmo-nonlinear-structure` | built (W4) |
-| Relativistic effects in observables, light propagation and the lensing formalism, backreaction and averaging, inhomogeneous exact solutions, numerical relativity and relativistic N-body | `thcosmo-relativistic-cosmology` | built (W4) |
-| String cosmology, moduli, de Sitter constructions, swampland conjectures, trans-Planckian questions, quantum cosmology, holography, alternatives to inflation (bounces, ekpyrosis, emergent) | `thcosmo-fundamental-theory` | built (W5) |
-| IGM thermal state, Lyα forest theory, 21 cm brightness temperature, 21 cm forest, Population III stars and their feedback, reionisation modelling | `thcosmo-cosmic-dawn-igm` | built (W5) |
+| SPT, LPT, EFTofLSS, IR resummation, bias expansion, redshift-space theory, consistency relations, primordial non-Gaussianity in LSS, velocity statistics and the momentum power spectrum, intrinsic alignments and shape bias, large-deviation and one-point statistics | `thcosmo-lss-perturbation-theory` | built |
+| Inflationary dynamics and model landscape, slow roll, attractors, multi-field, reheating, initial conditions, eternal and stochastic inflation | `thcosmo-inflation` | built |
+| Quantum fluctuations, in-in formalism, EFT of inflation, non-Gaussianity shapes, consistency relations, cosmological collider, bootstrap, features, loop corrections, decoherence, QFT in de Sitter and infrared effects | `thcosmo-primordial-correlators` | built |
+| Scalar–tensor (Horndeski, beyond Horndeski, DHOST), f(R), vector–tensor, massive gravity, teleparallel and other theories, screening, consistency (ghosts, instabilities, positivity), EFT of dark energy, parameterised frameworks, speed of tensors | `thcosmo-modified-gravity` | built |
+| Cosmological-constant problem, quintessence, k-essence, phantom crossing, interacting dark energy, early dark energy, dark-energy model building after DESI | `thcosmo-dark-energy` | built |
+| Dark-matter production (freeze-out, freeze-in, misalignment, gravitational), candidates (WIMP, axion and ultralight, sterile neutrino, self-interacting, dark sectors), linear and non-linear signatures | `thcosmo-dark-matter-models` | built |
+| Neutrino decoupling and N_eff in the Standard Model, massive-neutrino perturbations, dark radiation, interacting neutrinos | `thcosmo-neutrinos-light-relics` | built |
+| Primordial tensors, stochastic backgrounds from inflation, phase transitions, defects and scalar-induced sources, gravitational-wave propagation in cosmology | `thcosmo-cosmological-gravitational-waves` | built |
+| Baryogenesis and leptogenesis, electroweak and QCD transitions, first-order phase transitions and bubble dynamics, primordial magnetogenesis | `thcosmo-baryogenesis-phase-transitions` | built |
+| Primordial black-hole formation and abundance, cosmic strings and other topological defects | `thcosmo-pbh-defects` | built |
+| FLRW backgrounds, Friedmann equations, distances and horizons, curvature; relativistic linear and second-order perturbations, gauges and gauge-invariant variables, ζ and R, separate universe and δN, Einstein–Boltzmann hierarchy, adiabatic and isocurvature initial conditions | `thcosmo-cosmological-perturbations` | built |
+| Equilibrium thermodynamics, Boltzmann equation in an expanding universe, freeze-out, BBN theory, recombination physics and codes, dark ages | `thcosmo-thermal-history` | built |
+| Acoustic physics, Thomson scattering, polarisation, damping, reionisation imprint, ISW, SZ and CMB-lensing theory, spectral distortions | `thcosmo-cmb-physics` | built |
+| Spherical and ellipsoidal collapse, excursion sets, mass-function theory, halo model, Vlasov–Poisson and N-body theory, wave dark-matter dynamics, baryonic effects on the matter power spectrum | `thcosmo-nonlinear-structure` | built |
+| Relativistic effects in observables, light propagation and the lensing formalism, backreaction and averaging, inhomogeneous exact solutions, numerical relativity and relativistic N-body | `thcosmo-relativistic-cosmology` | built |
+| String cosmology, moduli, de Sitter constructions, swampland conjectures, trans-Planckian questions, quantum cosmology, holography, alternatives to inflation (bounces, ekpyrosis, emergent) | `thcosmo-fundamental-theory` | built |
+| IGM thermal state, Lyα forest theory, 21 cm brightness temperature, 21 cm forest, Population III stars and their feedback, reionisation modelling | `thcosmo-cosmic-dawn-igm` | built |
 | Theory codes: Boltzmann solvers and their forks, perturbation-theory codes, inflation solvers, phase-transition and BBN codes, relativistic and modified-gravity N-body (built only if the evaluation asks for it) | `thcosmo-theory-codes` | conditional |
-| Theory responses to tensions and anomalies (H0, S8, DESI dark energy, neutrino mass, lensing amplitude, optical depth; sterile neutrinos and Majorons as responses; birefringence, large-angle and ISW anomalies, lithium and dipoles in brief): which models survive which data, by whom, and on what grounds; tension metrics and local priors | `thcosmo-tensions-model-building` | built (W6) |
+| Theory responses to tensions and anomalies (H0, S8, DESI dark energy, neutrino mass, lensing amplitude, optical depth; sterile neutrinos and Majorons as responses; birefringence, large-angle and ISW anomalies, lithium and dipoles in brief): which models survive which data, by whom, and on what grounds; tension metrics and local priors | `thcosmo-tensions-model-building` | built |
 
 Topics shared by several skills have one home; the others point to it. The
 boundaries, and five rules for topics that fit two skills, are in

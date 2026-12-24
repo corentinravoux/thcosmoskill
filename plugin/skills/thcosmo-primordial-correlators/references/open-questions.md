@@ -24,7 +24,7 @@ Snapshot: 2026-11-02
 ### Weak or strong mixing in the cosmological collider
 <!-- key: weak-or-strong-mixing-in-the-cosmological -->
 - Weak mixing gives Boltzmann- and slow-roll-suppressed amplitudes (arXiv:2203.08128) [src: Sect. 3.1, inline, text after Eq. 3.8].
-- Strong mixing: the weak-mixing assumption is incompatible with current data except at the smallest masses (Philcox 2026, arXiv:2607.18369) [src: abstract]; at strong mixing the signal carries half the usual Boltzmann suppression (arXiv:2608.23243) [src: abstract], while Philcox finds the oscillatory contributions heavily suppressed and Planck constraints much tighter than the theoretical bounds (arXiv:2607.18369) [src: abstract]. <!-- num: not a value -->
+- Strong mixing: the weak-mixing assumption is incompatible with current data except at the smallest masses (Philcox 2026, arXiv:2607.18369, reporting a "companion study") [src: abstract]; at strong mixing the signal carries half the usual Boltzmann suppression (arXiv:2608.23243) [src: abstract], while Philcox finds the oscillatory contributions heavily suppressed and Planck constraints much tighter than the theoretical bounds (arXiv:2607.18369) [src: abstract]. <!-- num: not a value -->
 - With many fields, an almost-local squeezed limit is generic and an enhanced squeezed limit with few fields is fine-tuned (Werth 2026, arXiv:2609.37570) [src: abstract].
 - What decides it: templates that span weak and strong mixing in the same search, and the next CMB and LSS bispectra.
 

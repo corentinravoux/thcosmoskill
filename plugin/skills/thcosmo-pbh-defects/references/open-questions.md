@@ -15,7 +15,7 @@ Snapshot: 2026-11-13
 
 ### Which statistics turn $\mathcal P_\zeta$ into an abundance?
 <!-- key: which-statistics-turn-mathcal-p-zeta-into-an -->
-- Press–Schechter and peak theory agree for monochromatic spectra but "differ for a broad primordial power spectrum" (arXiv:2603.23025) [src: abstract]; the PS factor 2 does not carry over from haloes to PBHs (arXiv:2509.25871) [src: abstract].
+- For Gaussian primordial curvature perturbations, the constraints from Press–Schechter and peak theory "remain largely similar for the monochromatic case" but "differ in the case of a broad primordial power spectrum" (arXiv:2603.23025) [src: abstract]; the PS factor 2 does not carry over from haloes to PBHs (arXiv:2509.25871) [src: abstract].
 - Spiky stochastic profiles: "The results call for redoing collapse simulations to determine the collapse criterion for spiky profiles", and "convergence issues for the mass function remain" (arXiv:2510.09303) [src: abstract]. The public code pbhstat "Currently" handles only "nearly Gaussian initial conditions" (Cole & Fumagalli 2025, arXiv:2509.14326) [src: abstract].
 
 ### Can PBHs form in single-field inflation without spoiling CMB scales?

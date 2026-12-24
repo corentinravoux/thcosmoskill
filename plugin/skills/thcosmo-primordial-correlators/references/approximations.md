@@ -35,7 +35,7 @@ Snapshot: 2026-11-02
 ### Weak mixing with massive fields (cosmological collider)
 <!-- key: weak-mixing-with-massive-fields-cosmological -->
 - **Assumes:** the coupling between the massive field and the Goldstone is treated perturbatively, which gives the amplitude estimate $f_{\mathrm{NL}}^{\mathrm{ex}}\sim\varepsilon\mu^{n}\mathrm{e}^{-\pi\mu}$ (Achúcarro et al. 2022, arXiv:2203.08128) [src: Sect. 3.1, inline, text after Eq. 3.8].
-- **Fails:** Philcox 2026 shows the weak-mixing assumption is incompatible with current datasets except at the smallest masses (arXiv:2607.18369) [src: abstract]; at strong mixing the Boltzmann suppression is halved (arXiv:2608.23243) [src: abstract]. <!-- num: not a value -->
+- **Fails:** Philcox 2026 reports, from a "companion study", that the weak-mixing assumption is incompatible with current datasets except at the smallest masses (arXiv:2607.18369) [src: abstract]; at strong mixing the Boltzmann suppression is halved (arXiv:2608.23243) [src: abstract]. <!-- num: not a value -->
 - **Cite:** arXiv:2607.18369; arXiv:2608.23243.
 
 ### Factorisable templates
