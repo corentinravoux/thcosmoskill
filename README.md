@@ -156,6 +156,46 @@ Each answer ends with a line such as
   a theoretical problem.
 - **Each file lists what could not be verified**, under "Not verified".
 
+## Evaluation
+
+**Measured so far, the gain is small and limited to work without access to the
+papers. When Claude can read the paper, no gain was measured.** Both tests use
+[cosmobench](https://github.com/corentinravoux/cosmobench) with thcosmoskill
+1.1.0 and Claude Code 2.1.337 (December 2026, one run per setting).
+
+**Checking what a paper says** (Haiku 5.5). Claims about given papers, true or
+altered: a value, a convention, a conclusion. Right / wrong answers, the rest
+being "cannot verify"; in brackets, the score per claim when a wrong answer
+costs 1, 3 or 9 times what a right one earns:
+
+| Papers | Claims | No plugin | thcosmoskill |
+|---|---|---|---|
+| Cited by the skills, 2020–2025 | 129 | 3 / 1 (+0.02, 0.00, −0.05) | 25 / 3 (+0.17, +0.12, −0.02) |
+| Cited by the skills, since July 2026 | 79 | 0 / 0 (0, 0, 0) | 9 / 2 (+0.09, +0.04, −0.11) |
+| The same, with a script that reads the paper | 79 | 77 / 2 (+0.95, +0.90, +0.75) | 77 / 1 (+0.96, +0.94, +0.86) |
+| Not cited by the skills | 54 | 2 / 1 (+0.02, −0.02, −0.13) | 0 / 0 (0, 0, 0) |
+
+The main pre-registered test (recent papers) did not pass: right answers rose,
+but an increase in wrong answers above the 5 % margin could not be excluded.
+Claims about whether an arXiv ID is the right paper are scored apart and are
+not in the table.
+
+**Finding errors in a theory text** (prototype: 12 short passages, 16 wrong
+sentences, 44 right ones; papers readable in every setting):
+
+| Model | Setting | Errors found for the right reason | False alarms | Runs that opened the plugin |
+|---|---|---|---|---|
+| Opus 5.5 | no plugin | 16 of 16 | 0 | – |
+| Opus 5.5 | thcosmoskill | 16 of 16 | 0 | 0 of 12 |
+| Haiku 5.5 | no plugin | 15 of 16 | 1 | – |
+| Haiku 5.5 | thcosmoskill | 14 of 16 | 2 | 1 of 12 |
+| Haiku 5.5 | thcosmoskill, told to use it | 13 of 16 | 3 | 12 of 12 |
+
+Read with care: 16 errors, each in one sentence, are too few to rank the
+settings, and Opus was at the ceiling without the plugin and never opened it.
+Not tested: Opus on the first set, equations in the first set, long texts,
+planning a project, and finding the relevant papers.
+
 ## Domains
 
 | Skill | Covers |
